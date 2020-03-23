@@ -57,7 +57,7 @@ let de_bruijn env tm = match tm with
     let body' = de_bruijn (add_name name env) body
     in Lambda {name = name, body = body'}
   | Var {name} =
-    Var {name = name, dbidx = lookup_dbidxsmap env name}
+    Var {name = name, dbidx = lookup_dbidx env name}
   | _ = smap (de_bruijn env) tm
 ```
 
