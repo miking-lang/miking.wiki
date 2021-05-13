@@ -195,7 +195,7 @@ Note-taker: Viktor Palmkvist
 
 
 ***
-## Meeting Notes 2020-04-31
+## Meeting Notes 2020-03-31
 Note-taker: Daniel Lundén 
 
 Pull requests
@@ -218,4 +218,51 @@ Discussions
     Oscar will look at it.
 - Merging semantic functions with nested patterns
   - Discussions lead by Viktor. Viktor and Elias will look at it further? (edited) 
+
+
+
+***
+## Meeting Notes 2020-04-02
+Note-taker: Elias Castegren
+
+Pull requests
+- Pull request https://github.com/miking-lang/miking/pull/65
+  - Viktor has updated since last meeting. We like it, merge.
+  - John tested the PR and saw that it solves his problem. This
+    means that his PR (https://github.com/miking-lang/miking/pull/63)
+    can also be merged.
+- Pull request https://github.com/miking-lang/miking/pull/25 was
+  already merged by Elias. In the future, PRs should be merged (or
+  closed) by David in connection to Miking meetings. We liked it,
+  posthumously.
+
+Discussions
+- Elias’ issue https://github.com/miking-lang/miking/issues/67
+  regarding matching on primitives and sequences in semantic
+  functions
+  - Some of the features asked for has already been implemented
+    for MExpr (matching on sequences and primitives). Viktor
+    writes a reply to the issue mentioning this. It still needs
+    a translation from MLang though.
+  - Viktor pointed out that this is very similar to the problems
+    encountered when doing extensible lexing and parsing. The
+    solution we come up with (whether it is a compiler feature or
+    a programming pattern) should be applicable to both.
+- Oscar’s experiments with Finger Trees, from Batteries
+  - Should provide faster random access and concatenation
+    (compared to lists).
+  - Needs exposing more constant functions to be efficient.
+    - We went through the interface and decided on which functions
+      to have.
+  - Oscar would like to have a Map type, since Finger Trees does
+    not help with this. We might add a special case for Oscar’s
+    use-case, to allow us to punt on design decisions regarding,
+    e.g., type classes.
+- Discussion on Git(Hub) hygiene
+  - We decided to use the “Squash and merge” feature of GitHub.
+    This makes the heading of the resulting commit the title of
+    the PR, and the body the concatenation of the commits. This
+    means we should be careful to write informative PR titles (and
+    ideally also informative commit messages). 
+
 
