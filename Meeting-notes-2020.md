@@ -192,3 +192,30 @@ Note-taker: Viktor Palmkvist
             - We like it, but Viktor needs to look at a bug that this PR exposes
             - Name the library ast-builder
 
+
+
+***
+## Meeting Notes 2020-04-31
+Note-taker: Daniel Lundén 
+
+Pull requests
+- Pull request https://github.com/miking-lang/miking/pull/66
+  - We like it, merge.
+- Pull request https://github.com/miking-lang/miking/pull/65
+  - We like it, merge after adding test case.
+- Pull request https://github.com/miking-lang/miking/pull/63
+  - We like it (from last time), merge after Viktor's fix.
+- Pull request https://github.com/miking-lang/miking/pull/25
+  - Elias and John will discuss this further.
+- Pull request https://github.com/miking-lang/miking/pull/21
+  - Elias will check with Klas.
+
+Discussions
+- Lists/sequences/vectors/universal collections
+  - John needs fast concat.
+  - Oscar needs fast random access.
+  - Temporary solution: finger trees or other more efficient data structure?
+    Oscar will look at it.
+- Merging semantic functions with nested patterns
+  - Discussions lead by Viktor. Viktor and Elias will look at it further? (edited) 
+
