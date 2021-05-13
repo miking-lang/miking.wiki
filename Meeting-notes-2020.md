@@ -110,7 +110,7 @@ PRs
 
 
 ***
-## Meeting Notes 2020-03-19
+## Meeting Notes 2020-03-18
 Note-taker: Linnea Ingmar
 
 - From next week and onward: we will have two 1 hour meetings per week. Tuesdays and Thursdays 15-16 by default.
@@ -132,4 +132,43 @@ Note-taker: Linnea Ingmar
 - Follow up discussion on whether to remove CSeq. Agreed to do so!
 - Follow up discussion on column in board: agreed to remove pull-request column.
 - Next meeting: Linnea and Viktor go through thoughts on benchmarking framework. Use merge sort as example. (edited) 
+
+
+
+***
+## Meeting Notes 2020-03-24
+Note-taker: John Wikman
+
+Attendees: David Broman, Viktor Palmkvist, Linnea Ingmar, Daniel Lundén, Oscar Eriksson, Klas Segeljakt, John Wikman
+Pull requests
+- Review and discussion postponed to next meeting due to time shortage.
+
+Code formatting conventions
+- Try to keep to 80 characters per line until further notice. Can exceed 80 characters if it aid readability.
+- Scope indentation should be 2 spaces. Formally voted in favor of by 6 out of 7 attendees.
+- This will be handled by an automatic formatter in the end.
+
+Remove the Const from the AST
+- An idea brought forward was to remove the Const type from the AST and replace all removed functionality by Expr constructs. E.g. TmConst (CInt) would become TmInt and TmConst (CAddi) would become TmIntrinsic (Addi).
+- This idea was positively received by the attendees.
+- Also discussed how to keep gti, lti, neqi, eqi (etc.) in the environment, but in the end that these could be mapped differently to the builtin intrinsics.
+
+Option to output desugared program in boot
+- It would be nice to have the option in boot to output the program as it looks after the MLang flattening and desugaring has been applied. Would be passed an an argument option.
+- We like it, Daniel will implement it if it doesnt take up too much time.
+
+Factor out convenience functions
+- Take the convenience functions from lamlift.mc that are used to create an AST without a parser and move them to a separate file under the stdlib/mexpr.
+- We like it, John will implement it.
+
+Benchmarks
+- Viktor and Linnea presented their current progress on the benchmark setup.
+- The benchmarks will be kept in a separate repository from the miking repository. This will contain benchmarks written in MCore as well as the same tests implemented in other languages for comparison.
+- Two approaches of how to organize the benchmarks were presented: A flat structure or a hierachical structure where datasets and test configuration can be inherited from the higher level.
+- The discussion leaned towards using some form of hierachy for the structure, but not too hierarchical as some benchmarks might be very specific and not share much configuration or datasets with other benchmarks.
+- The tool to manage these testcases would be developed by ourselves. Go was brought up as a candidate language to develop the tool in due to its cross-platform support, but Rust was brought up as a preferrable alternative.
+- Some remarks brought forth was that this setup should take into account factors such as architectures, compilers, and compiler flags.
+- The benchmark system will be split into 3 separate repostirories: one for the benchmarks, one for the tool, and one for the results.
+- Will start sketching on the benchmark structure until next meeting.
+
 
