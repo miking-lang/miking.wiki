@@ -1,5 +1,29 @@
+# Meeting Notes 2020-02-19
+1. Reviewing policy:
+   - Write in Slack when PR ready, ask for review.
+2. New PRs:
+   - [Accept] #36 Pretty printer for MExpr.
+   - [Accept] #43 Replace environment with a context and add float arithmetic.
+3. Recursion schemes:
+   - Read up and discuss on future meeting (Viktor lead?)
+4. Term equivalence:
+   - Write separate eq checks for own types.
+   - Have as a semantic function (+ ordering).
+5. k-CFA:
+   - Seems like a good idea in general, will discuss further on future meeting (Daniel lead?)
+6. Mutability:
+   - Implement everything with immutable data structures for now.
+7. Syntactic sugar (record with):
+   - To be continued. Merge operator?
+8. Default values, types:
+   - Will be discussed on Slack.
 
-## Meeting 2020-02-25
+###Upcoming meetings
+2020-02-25, 13:00-15:00
+- Recursion schemes
+- k-CFA (edited) 
+
+## Meeting Notes 2020-02-25
 Summary on the recursion part of the meeting today:
 - Have a semantic function for a single generic step, and a semantic function for a generic fold
 - `smap : (focus -> a) -> term -> term[focus -> a]` (The square brackets mean substitution, but we haven't really solved how this looks in the type system, since we don't have a typesystem) (For the example, replace `term` with `Statement` and `focus` with `Expression`)
