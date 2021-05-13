@@ -386,3 +386,32 @@ Discussions
 - We discussed if let _ = ... in ... should be valid or not. We
   decided to punt on the decision.
 
+
+***
+## Meeting Notes 2020-04-30
+Note-taker: Viktor Palmkvist
+
+PRs
+    - David: mention of removal of de bruijn indices in boot, which might be merged in-between meetings.
+    - Oscar: https://github.com/miking-lang/miking/pull/83
+        - We like it, merge
+    - Daniel: look at https://github.com/miking-lang/miking/pull/86, though it's not intended to be merged at this point
+- Discussion
+    - WebAssembly: not really looked at yet, but definitely an interesting target. Analogues to John's compilation to GPU.
+    - Daniels questions: see response by Elias above, but briefly: things are in progress and those questions are explicitly in the case studies we're considering. 
+
+
+***
+## Meeting Notes 2020-05-05
+Note-taker: Oscar Eriksson
+
+- PRs
+** https://github.com/miking-lang/miking/pull/88
+  - We like it, merge
+  - TODO: Possibly change patterns to prefix only
+** https://github.com/miking-lang/miking/pull/86
+  - We like it, merge
+** https://github.com/miking-lang/miking/pull/87
+  - We like it, merged
+
+
