@@ -1,4 +1,4 @@
-# Meeting Notes 2020-02-19
+## Meeting Notes 2020-02-19
 1. Reviewing policy:
    - Write in Slack when PR ready, ask for review.
 2. New PRs:
@@ -18,10 +18,13 @@
 8. Default values, types:
    - Will be discussed on Slack.
 
-###Upcoming meetings
+### Upcoming meetings
 2020-02-25, 13:00-15:00
 - Recursion schemes
 - k-CFA (edited) 
+
+
+***
 
 ## Meeting Notes 2020-02-25
 Summary on the recursion part of the meeting today:
