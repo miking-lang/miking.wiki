@@ -1,3 +1,4 @@
+***
 ## Meeting Notes 2020-02-19
 Note-taker: Daniel Lundén 
 
@@ -40,6 +41,7 @@ Summary on the recursion part of the meeting today:
 ***
 ## Meeting Notes 2020-03-04
 Note-taker: Viktor Palmkvist
+
 PRs:
 - Oscar: change type of argument to eval https://github.com/miking-lang/miking/pull/43
   - we like it
@@ -74,3 +76,36 @@ Followup questions:
 - Add Linnea to core team
 - We cannot set labels for issues, I assume only David and Elias can?
 - Changed column "Done and merged" to "Done" in miking project board. Do we want two columns "Done and merged" and "Done and won't be merged"?
+
+***
+## Meeting Notes 2020-03-11
+Note-taker: Oscar Eriksson
+
+PRs
+- Add lambda lifting in MCore
+  https://github.com/miking-lang/miking/pull/46
+   We like it - merge
+   Going forward:
+   - To be able to handle partial applications over constants we can use
+     eta-expansion.
+   - Add test: evaluate lifted to non-lifted.
+- Add missing parenthesis in pretty printer for TmApp
+   https://github.com/miking-lang/miking/pull/56
+   We like it - merge
+- Implemented non-observable unique symbols
+   https://github.com/miking-lang/miking/pull/54
+   Fix: Change gensymb to gensym
+   then: We like it - merge
+- Failed const app error point to app rather than arg declaration
+   https://github.com/miking-lang/miking/pull/55/commits
+   We like it - merge
+- From Last time
+- CSeq in Const contains Expr, do we want to only have TmSeq instead? (it's in Expr)
+   We want operators over consts to be closed. We have to look at this further and we do not want this duplication in the CSeq case.
+- Put editor support in separate repositories? Under miking organization?
+   Yes, add as task. Name repo as miking-<editor>.
+- Columns in board
+   We suggest that we keep done and remove pull-request column so that done
+   includes tasks that have an associated PR. (edited) 
+
+
