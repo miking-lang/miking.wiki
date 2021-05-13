@@ -405,13 +405,14 @@ PRs
 ## Meeting Notes 2020-05-05
 Note-taker: Oscar Eriksson
 
-- PRs
-** https://github.com/miking-lang/miking/pull/88
+PRs
+
+* https://github.com/miking-lang/miking/pull/88
   - We like it, merge
   - TODO: Possibly change patterns to prefix only
-** https://github.com/miking-lang/miking/pull/86
+* https://github.com/miking-lang/miking/pull/86
   - We like it, merge
-** https://github.com/miking-lang/miking/pull/87
+* https://github.com/miking-lang/miking/pull/87
   - We like it, merged
 
 
