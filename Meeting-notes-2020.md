@@ -109,3 +109,27 @@ PRs
    includes tasks that have an associated PR. (edited) 
 
 
+***
+## Meeting Notes 2020-03-19
+Note-taker: Linnea Ingmar
+
+- From next week and onward: we will have two 1 hour meetings per week. Tuesdays and Thursdays 15-16 by default.
+- Went through the board and discussed what everyone is working on
+- Created a Wiki to put documentation such as Recursion Cookbook. Anyone logged into GitHub can edit, but we assume this is not a problem.
+- PRs
+  -- General comment: Always check on GitHub that PRs can be rebased.
+  -- #57 Bug fix in lambda lifting.
+    https://github.com/miking-lang/miking/pull/57
+    We like it, merge!
+  -- #59 Reuse of generated arguments within the same scope.
+    https://github.com/miking-lang/miking/pull/59
+    We like it, merge!
+  -- #58: Forward mode auto diff.
+    https://github.com/miking-lang/miking/pull/58
+    Needs a review. David volunteers.
+- Oscar presented Forward Mode Auto Differentiation.
+- Documentation of code: at least, give an overview description in the top of the file. If relevant, include sources of implementation, e.g. reference to papers.
+- Follow up discussion on whether to remove CSeq. Agreed to do so!
+- Follow up discussion on column in board: agreed to remove pull-request column.
+- Next meeting: Linnea and Viktor go through thoughts on benchmarking framework. Use merge sort as example. (edited) 
+
