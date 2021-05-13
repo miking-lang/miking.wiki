@@ -298,3 +298,24 @@ So far, we have adopted the following conventions:
 - 80 char width (if possible)
 
 
+***
+## Meeting Notes 2020-04-09
+Note-taker: Viktor Palmkvist
+
+ - New convention in OCaml code base
+        - Snake case for variables, functions, and type names, camel case for constructors
+    - PRs
+        - Oscar: https://github.com/miking-lang/miking/pull/70
+            - We like it
+        - Daniel: https://github.com/miking-lang/miking/pull/72
+            - We do not want to have deprecated functions in the code base, make the change instead.
+            - Consistency on snake case vs. camel case.
+            - Return ustrings from the functions, but keep the optional configuration arguments.
+        - Linnea: https://github.com/miking-lang/miking/pull/75
+            - Refactor to use ast-builder
+            - Use lower-case for type variables
+            - After that: we like
+        - Linnea: https://github.com/miking-lang/miking/pull/74
+            - Not ready yet, but there was a general air of "we like"
+        - John: https://github.com/miking-lang/miking/pull/73
+            - We like it
