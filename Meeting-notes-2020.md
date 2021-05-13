@@ -266,3 +266,35 @@ Discussions
     ideally also informative commit messages). 
 
 
+***
+## Meeting Notes 2020-04-07
+Note-taker: Oscar Eriksson
+
+PRs
+
+https://github.com/miking-lang/miking/pull/71
+  - We like it, merge
+
+https://github.com/miking-lang/miking/pull/70
+- Replace patterns implementation data-structure with sequence.
+- Move init, head, tail, last to stdlib
+- Elias reviews
+
+https://github.com/miking-lang/miking/pull/72
+- Merge with `pprint.ml`
+- Viktor reviews
+
+https://github.com/miking-lang/miking/pull/21
+- Add andThen
+- replace Dyn with lower case parameters, then: accept
+
+Conventions
+
+Make conventions page at Wiki (Oscar)
+So far, we have adopted the following conventions:
+- Type parameters should be lower-case
+- CamelCase
+- 2 space indent
+- 80 char width (if possible)
+
+
