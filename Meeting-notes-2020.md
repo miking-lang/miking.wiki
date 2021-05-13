@@ -1,4 +1,6 @@
 ## Meeting Notes 2020-02-19
+Note taker: Daniel Lundén 
+
 1. Reviewing policy:
    - Write in Slack when PR ready, ask for review.
 2. New PRs:
@@ -27,6 +29,7 @@
 ***
 
 ## Meeting Notes 2020-02-25
+Note taker: Viktor Palmkvist
 Summary on the recursion part of the meeting today:
 - Have a semantic function for a single generic step, and a semantic function for a generic fold
 - `smap : (focus -> a) -> term -> term[focus -> a]` (The square brackets mean substitution, but we haven't really solved how this looks in the type system, since we don't have a typesystem) (For the example, replace `term` with `Statement` and `focus` with `Expression`)
