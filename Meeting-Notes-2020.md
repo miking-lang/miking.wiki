@@ -416,3 +416,118 @@ PRs
   - We like it, merged
 
 
+
+
+***
+## Meeting Notes 2020-05-12
+Note-taker: Linnea Ingmar
+
+PRs
+  - MExpr simplifications https://github.com/miking-lang/miking/pull/89
+    - Proposal: remove unit keyword (@vipa volunteered to fix)
+    - We like it (merged during meeting)
+- We will move Miking meetings to 14
+- Discussion on benchmark ideas for decision points
+  - Viktor: pattern matching: use memoization or not
+  - Oscar: Sorting of equations and variables, and representation of data
+  - Klas: window aggregation algorithms
+  - John: choice to run on a GPU or CPU
+  - Daniel: choice of inference algorithms
+  - Use refinement types for performance (choice of AVX instructions)
+  - Compile javascript to webassembly or not
+  - Some related works suggested by Elias
+
+
+***
+## Meeting Notes 2020-05-14
+Note-taker: Elias Castegren
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/90 (David)
+  - Constructors are no longer first-class (they need to be fully
+    applied). Constructor definitions statically define a unique
+    symbol, rather than it being handled dynamically. Constructor
+    and variable names now live in the same namespace.
+  - David will revert the change regarding namespaces. Variables
+    and constructors will be syntactically distinct.
+  - Viktor will finish his review.
+  - We will revisit this PR next week.
+- https://github.com/miking-lang/miking/pull/91 (Viktor)
+  - Semantic functions now have nested, order-independent
+    patterns. There is also support for and-patterns, or-patterns
+    and not-patterns. Ambiguous patterns (where two patterns are
+    unordered by specificity but are still overlapping) are
+    considered a compilation error.
+  - Viktor will write a few more test cases.
+  - Elias will have a look at the PR.
+  - We will revisit this PR next week.
+
+Discussions
+- We need a story for writing test cases which fail due to
+  compilation errors, or test cases that depend on a specific
+  output.
+- We should put Linnea’s lstlisting under
+  github.com/miking-lang/
+
+
+
+***
+## Meeting Notes 2020-05-19
+Note-taker: Daniel Lundén
+
+Pull requests
+- https://github.com/miking-lang/miking/pull/90
+  We like it, merge.
+- https://github.com/miking-lang/miking/pull/91
+  We like it, merge. Some more test cases are required, however.
+- https://github.com/miking-lang/miking/pull/92
+  We like it, merge.
+- https://github.com/miking-lang/miking/pull/93
+  - Define inf as division with 0 in stdlib instead
+  - Add CmpFloatEval + test cases
+  - Add CmpFloatLamlift as a comment only in lamlift.mc
+- https://github.com/miking-lang/miking/pull/94
+  We like it, merge after adding unit tests and after Viktor's PR is merged.
+
+Discussions
+- We will start implementing many things in MCore from now on, rather than in boot.
+- We will not add Ragnar stuff to boot parser because of bootstrapping issues.
+- Postpone comment discussion; Elias will create issue on Github.
+
+
+
+***
+## Meeting Notes 2020-05-26
+Note-taker: Oscar Eriksson
+
+ https://github.com/miking-lang/miking/pull/94
+  Change to nested patterns, then we like it, merge
+* https://github.com/miking-lang/miking/pull/93
+  float.mc -> math.mc, then we like it, merge
+* Project board grooming
+  It was groomed
+* Issue grooming
+* Add labels in Github
+* Ensure that everyone can add labels to issues etc.
+
+
+***
+## Meeting Notes 2020-05-28
+Note-taker: Elias Castegren
+
+Pull Requests
+- No pull requests today!
+
+Discussions
+- We discussed the syntax of comments.
+  - We decided to punt on decisions regarding the precise syntax
+    for documentation, etc., but we noted that we should keep it
+    in mind for the decision.
+  - We said that whatever we pick should ideally also be
+    compatible with Ragnar in the future.
+  - We discussed whether we should optimize for free-standing
+    block comments or for commenting out code inline. Most people
+    agreed that the latter is done rarely.
+  - Some more suggestions were put forth, summarized in the GitHub
+    issue: https://github.com/miking-lang/miking/issues/95
+
