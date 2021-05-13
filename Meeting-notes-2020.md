@@ -29,6 +29,7 @@ Note-taker: Daniel Lundén
 ***
 ## Meeting Notes 2020-02-25
 Note-taker: Viktor Palmkvist
+
 Summary on the recursion part of the meeting today:
 - Have a semantic function for a single generic step, and a semantic function for a generic fold
 - `smap : (focus -> a) -> term -> term[focus -> a]` (The square brackets mean substitution, but we haven't really solved how this looks in the type system, since we don't have a typesystem) (For the example, replace `term` with `Statement` and `focus` with `Expression`)
@@ -37,5 +38,39 @@ Summary on the recursion part of the meeting today:
 - with these we can write, e.g., bottom-up fold as `foldbu f = smap (foldbu f) >>> f` (using `>>>` for left-to-right function composition), or counting the number of nodes as `countNodes = foldbu (sfold (+) 1)`
 
 ***
-
-##
+## Meeting Notes 2020-03-04
+Note-taker: Viktor Palmkvist
+PRs:
+- Oscar: change type of argument to eval https://github.com/miking-lang/miking/pull/43
+  - we like it
+- Oscar: library functions https://github.com/miking-lang/miking/pull/48
+  - we like it
+- Oscar: mcore-mode syntax highlighting bugfix https://github.com/miking-lang/miking/pull/50
+  - we like it
+- Oscar: smap + sfold https://github.com/miking-lang/miking/pull/49
+  - only for Expr_Expr, and not the things in eval.mc
+  - we like it
+- John: pretty-printing sequences of characters as strings https://github.com/miking-lang/miking/pull/51
+  - we like it
+- John: add language fragments for types to the main composed language https://github.com/miking-lang/miking/pull/53
+  - we like it
+  - potential merge conflict (though easily solved) with https://github.com/miking-lang/miking/pull/49
+- John: lambda-lifting https://github.com/miking-lang/miking/pull/46
+  - works for entire ast.mc
+  - caveat: removes types for now
+  - no peer-review yet
+  - adds constructors for toplevel defintions to Expr, maybe add to another syn?
+  - merge after constructor reuse PR
+- Viktor: reuse constructors across language https://github.com/miking-lang/miking/pull/52
+  - we like it
+Other points
+- David: benchmarks
+  - Linnea and Viktor in working group
+- Viktor: [[Recursion Cookbook]]
+  - Probably put in GitHub wiki for the project
+Followup questions:
+- CSeq in Const contains Expr, do we want to only have TmSeq instead? (it's in Expr)
+- Put editor support in separate repositories? Under miking organization?
+- Add Linnea to core team
+- We cannot set labels for issues, I assume only David and Elias can?
+- Changed column "Done and merged" to "Done" in miking project board. Do we want two columns "Done and merged" and "Done and won't be merged"?
