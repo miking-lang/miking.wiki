@@ -319,3 +319,30 @@ Note-taker: Viktor Palmkvist
             - Not ready yet, but there was a general air of "we like"
         - John: https://github.com/miking-lang/miking/pull/73
             - We like it
+
+
+
+
+***
+## Meeting Notes 2020-04-14
+Note-taker: Linnea Ingmar
+
+- PRs
+  - Klas: Add functions for options to the stdlib  #21 https://github.com/miking-lang/miking/pull/21:
+    - We like it
+  - Elias: Replace stub Option modules with module from Batteries #77 https://github.com/miking-lang/miking/pull/77
+    - We like it
+  - Daniel: Improved pretty printing in boot #72 https://github.com/miking-lang/miking/pull/72
+    - Some fixes from last meeting
+    - We like it
+  - Oscar:  Exposed Ida functions related to interpolating solution #78 https://github.com/miking-lang/miking/pull/78
+    - We like it
+  - Oscar: Set prettify-symbols-alist for mcore-mode #76 https://github.com/miking-lang/miking/pull/76
+    - We should place the Emacs mcore mode in a separate repository. Elias volunteered. Then Oscar makes this PR to that repo.
+  - Linnea: graph library.
+    - We like, except Linnea will update uniq function and add type definition to digraph. Will ping David after doing so.
+ - Discussion about generating unique variable names
+   - Three alternatives: 1. “Locally Nameless”, 2. a mapping from AST with strings->AST with symbols, or 3. the AST nodes have both a string and a symbol.
+   - We will probably go with the last alternative, unless any problems arise.
+   - Elias and David will think more about consequences on the type system etc. of this.
+   - Daniel’s problem solved by fresh function in eval.mc for now.
