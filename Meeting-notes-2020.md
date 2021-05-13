@@ -172,3 +172,23 @@ Benchmarks
 - Will start sketching on the benchmark structure until next meeting.
 
 
+
+***
+## Meeting Notes 2020-03-27
+Note-taker: Viktor Palmkvist
+
+- Status update
+    - Decision on library naming style: lower case, words separated by dash (-)
+    - PRs
+        - Oscar: https://github.com/miking-lang/miking/pull/62 and/or https://github.com/miking-lang/miking/pull/64
+            - Go with the first, except have only one new target that uses all external libraries
+            - We like it (after minor renaming)
+        - David: https://github.com/miking-lang/miking/pull/61
+            - Likely merge conflict with https://github.com/miking-lang/miking/pull/62
+            - We like it
+        - John: https://github.com/miking-lang/miking/pull/60
+            - We like it
+        - John: https://github.com/miking-lang/miking/pull/63
+            - We like it, but Viktor needs to look at a bug that this PR exposes
+            - Name the library ast-builder
+
