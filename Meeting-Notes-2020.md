@@ -346,3 +346,43 @@ Note-taker: Linnea Ingmar
    - We will probably go with the last alternative, unless any problems arise.
    - Elias and David will think more about consequences on the type system etc. of this.
    - Daniel’s problem solved by fresh function in eval.mc for now.
+
+
+
+***
+## Meeting Notes 2020-04-23
+Note-taker: Elias Castegren
+
+Pull Requests
+- #85 (https://github.com/miking-lang/miking/pull/85).
+  - Add new term never for impossible cases. Refactor records.
+    Plan for the future is to use pattern matching for projection
+    and to replace tuples by records (syntax remains the same for
+    both). We like it! Merge.
+- #83 (https://github.com/miking-lang/miking/pull/83).
+  - Simple vector and matrix library. Draft, open for comments.
+    Oscar will update names to follow existing conventions. Do not
+    merge yet.
+- #82 (https://github.com/miking-lang/miking/pull/82).
+  - Loosen restrictions for pattern matching and fixing parsing
+    bugs. Viktor wants to remake parts of the implementation. Do
+    not merge yet.
+- #81 (https://github.com/miking-lang/miking/pull/81).
+  - Add atan and pi. We like it! Merge.
+- #80 (https://github.com/miking-lang/miking/pull/80).
+  - Add CTAGS files to .gitignore. We like it! Merge.
+- #79 (https://github.com/miking-lang/miking/pull/79).
+  - Removed the Emacs mode from the Miking repo. We like it!
+    Merge.
+
+Discussions
+- We decided to introduce a construct #label (symmetric to
+  #var and #con) for specifying record labels which are not
+  syntactically correct (e.g. numeric values).
+- We decided to have maintainers for the repos of different
+  editing modes, for updating them when the language evolves.
+  Elias takes the Emacs mode, Daniel takes the Vim mode and John
+  takes the Sublime mode.
+- We discussed if let _ = ... in ... should be valid or not. We
+  decided to punt on the decision.
+
