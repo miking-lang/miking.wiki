@@ -853,3 +853,257 @@ Next steps:
 - IPM getting input from the webpage back to the source
 - Jupyter integrating models into notebook
 
+
+***
+## Meeting Notes 2020-08-04
+Note-taker: Linnea Ingmar 
+
+PRs
+* #9: NFA, BTree, digraph and graph https://github.com/miking-lang/miking-ipm/pull/9
+  - The team will fix some comments on the PR, then it can be merged.
+  - More documentation should be added, but this will be in next PR.
+Linnea would like to have the dfa.mc and nfa.mc included the main repo
+* #120: Jupyter kernel https://github.com/miking-lang/miking/pull/120
+  - We decided to move the Jupyter kernel to its own repo.
+  - This PR will become one PR for the main repo (about restructuring boot etc) and one for the Jupyter kernel repo.
+  - The team will respond to the comments in the PR and make sure they’re fixed.
+* #123 Json parser https://github.com/miking-lang/miking/pull/123
+  - The team will add more corner cases to the test cases, then David will merge.
+* #124 Start of the MCore compiler. Includes a new main function and argument
+   parsing. https://github.com/miking-lang/miking/pull/124
+   - We like, merge.
+Discussions
+* Status of the type system?
+  - A lot of progress has been done but some parts are still being worked on.
+* Long-term plans for handling name collisions between included files?
+  - This is a bigger question regarding how the module system should be designed.
+  - John creates an issue where people can brain storm on the topic
+Demos
+* Jupyter+Visualisation
+  - Will be extended to communicate via sockets, not just via files
+* Language server
+  - Started implementing RPC protocol in miking-lsp repo
+Next time
+* OCaml server and REST API
+
+
+***
+## Meeting Notes 2020-08-06
+Note-taker: Anders Ågren Thuné
+
+PRs
+ - #127: Python intrinsics
+   We like, after adding a few more tests.
+   Things that are not tested should be documented.
+ - #128: Repl improvements
+   We like.
+ - #131: Project restructure
+   We like, after renaming src/boot/boot.
+   People will take a look at the PR, if no additional concerns pop up, David will merge.
+   The mechanics of the optional dependencies are changed in a way that may be surprising to users, this should be documented properly in the PR and in the relevant dune file.
+   Should be rebased onto master after #128 is merged.
+- miking-jupyter: #3: OCaml kernel based on boot
+   We like.
+   Should be merged after #131 is merged into the main repo.
+- #132: Restructure nfa
+  We like.
+  Should be merged before #130.
+- miking-ipm: #11: OCaml server to replace Node version
+   Should print the port used, and select another port if the default is unavailable.
+   We like, after adressing the above.
+   In the end, the webclient should not be polling. Instead a websocket should be used.
+- #130: Regular expressions in stdlib
+  We like.
+  This breaks things for the IPM group.
+  Should be merged after #132. 
+
+
+***
+## Meeting Notes 2020-08-11
+Note-taker: Theo Puranen Åhfeldt
+
+PR:s
+
+- https://github.com/miking-lang/miking/pull/134
+  - We like, but move lambdas to beginning of function body.
+- https://github.com/miking-lang/miking/pull/129
+  - We like, but rename arguments and factor out minor function.
+- https://github.com/miking-lang/miking-ipm/pull/13
+  - We like, but should be tested.
+- https://github.com/miking-lang/miking/pull/133
+  - We like, but should be tested.
+- https://github.com/miking-lang/miking-jupyter/pull/4
+  - We like, merge.
+- https://github.com/miking-lang/miking/pull/135
+  - Fix special characters.
+
+Other:
+- Convention to prefix identifiers that should not be exposed with underscore.
+- Create issue for discussing short-circuiting of “and” and “or” statements.
+- Installation of ipm-server using environment variable “MI_IPM” to reference the path to the directory.
+- Rename “MCORE_STDLIB” to “MI_STDLIB”.
+- Create new repo “miking-lsp” for the language server.
+
+
+***
+## Meeting Notes 2020-08-13
+Note-taker: Viktor Palmkvist
+
+- IPM
+    - Calin: https://github.com/miking-lang/miking-ipm/pull/14
+        - Need to document the protocol. This will be merged as a part of 15
+    - Calin: https://github.com/miking-lang/miking-ipm/pull/15
+        - We like
+    - Moa: https://github.com/miking-lang/miking-ipm/pull/16
+        - We like, but it will need to be updated after 15 is merged
+- Jupyter
+    - Anders: https://github.com/miking-lang/miking-ipm/pull/17
+        - We like, but will need to be updated after 16 is merged
+    - Anders: https://github.com/miking-lang/miking-jupyter/pull/6
+        - Make it check for the ipm-server executable, then only run on first use of %%visualize, after that we like.
+    - Anders: https://github.com/miking-lang/miking-jupyter/pull/5
+        - We like
+    - Anders: https://github.com/miking-lang/miking/pull/138
+        - We like
+    - Anders: https://github.com/miking-lang/miking/pull/140
+        - Fix typo, then we like
+    - Anders: https://github.com/miking-lang/miking-lsp/pull/1
+        - We like
+- Others
+    - Joey: https://github.com/miking-lang/miking-dppl/pull/4
+        - Daniel is the main maintainer, so he will do the merging, not David
+        - We like (in a nebulous fashion for most of us)
+    - John: https://github.com/miking-lang/miking/pull/139
+        - We like
+    - Linnea: https://github.com/miking-lang/miking/pull/137
+        - Update the README, then we like
+    - Linnea: https://github.com/miking-lang/miking/pull/141
+        - Change to use Unix.gettimeofday instead of an extra dependency, and update the README, then we like
+    - David: https://github.com/miking-lang/miking/pull/142
+        - Viktor is annoying and complaining about the constructor names, but otherwise we like
+        - Daniel will start updating the mexpr interpreter to match boot
+
+
+***
+## Meeting Notes 2020-08-18
+Note-taker: Moa Andersson
+
+PRs
+
+https://github.com/miking-lang/miking-jupyter/pull/6 (from last time). Environment variable removed
+- Has error with visualization sometimes (websockets). This could be an error with ipm also
+- Relies on IPM #17
+- We like
+https://github.com/miking-lang/miking-ipm/pull/17
+- We like 
+- Has conflict with 16 which is now merged
+https://github.com/miking-lang/miking-ipm/pull/18
+- Remove tree, only have more general description of the files
+- David will look more at it later
+https://github.com/miking-lang/miking/pull/144
+- We like
+https://github.com/miking-lang/syncon/pull/9
+- We like
+- Viktor is the maintainer so he merges (but still makes prs to the meetings)
+https://github.com/miking-lang/miking/pull/143
+- We like
+
+Other:
+- Linnea will look at seq/hashmap restructure
+- More documentation should be added to the functions in standard library
+
+
+***
+## Meeting Notes 2020-08-20
+Note-taker: Anders Nilsson
+
+Pull requests:
+
+- PR 20 (IPM) - IPM
+https://github.com/miking-lang/miking-ipm/pull/20
+  - We like, need to check compatibility with PR17. Ping David when it’s ready to be merged.
+- PR 147 - Daniel
+https://github.com/miking-lang/miking/pull/147
+  - We like!
+- PR 148 - Linnea
+https://github.com/miking-lang/miking/pull/148 
+  - We like but Linnea will make som changes and ping David when it’s ready to be merged.
+- PR 149 (draft) - Daniel
+https://github.com/miking-lang/miking/pull/149
+  - Elias updates the parser and makes a new PR including documentation and test cases.
+- PR 150 - Jupyter
+https://github.com/miking-lang/miking/pull/150
+  - We like but renaming is needed. Anders/Theo pings David when it’s ready to be merged.
+
+***
+## Meeting Notes 2020-08-25
+Note-taker: Linnea Ingmar
+
+PRs
+* Joey: https://github.com/miking-lang/miking-dppl/pull/6
+  - Daniel will review and then merge.
+  - We decided that separate dppl meetings will be held instead of including it
+    into this meeting.
+* Linnea: https://github.com/miking-lang/miking
+  - We like.
+  - Discussion on whether the current implementation with new constructors will
+    type check, but we decided to leave it as it is now.
+* IPM team: https://github.com/miking-lang/miking-ipm
+  - Some fixes of comments on the PR should be committed.
+  - Should be rebased.
+* Jupyter team: https://github.com/miking-lang/miking/pull/155
+  - We like
+* Jupyter team: https://github.com/miking-lang/miking/pull/154
+  - We like, but documentation will be extended before merge.
+* Jupyter team: https://github.com/miking-lang/miking-lsp/pull/2
+  - We like
+* Jupyter team: https://github.com/miking-lang/miking-jupyter/pull/7
+  - We like
+* Daniel: https://github.com/miking-lang/miking/pull/149
+  - We like (something small on char literals will be added before merge)
+
+Discussions
+* New meeting time from now on: 16-17
+* assoc.mc: whether we should change assocInsert to be constant time
+  (thereby penalizing e.g. assocRemove). We decided to not make any change
+  unless performance for assoc.mc becomes a problem.
+
+***
+## Meeting Notes 2020-08-27
+Note-taker: Daniel Lundén
+
+Pull requests
+- https://github.com/miking-lang/miking/pull/153
+  We discussed this PR a bit, but will wait for input from @david. sym2int is useful for John, Linnea, and Daniel (Daniel has already implemented it in parallel for symbolize).
+- https://github.com/miking-lang/miking/pull/149
+  @david Was there some problem merging this after last meeting?
+- https://github.com/miking-lang/miking/pull/157
+  Viktor did a brief review. Small fix of a type signature required, then merge.
+- https://github.com/miking-lang/miking/pull/156
+  We like, merge. In the future, when the framework is more mature, John suggested that we should find some way to (automatically?) notify editor plugin maintainers when syntax changes occur.
+- https://github.com/miking-lang/miking/pull/154
+  We like, merge (after 156).
+
+Discussions
+- https://github.com/miking-lang/miking-benchmarks/pull/1
+  Linnea and Viktor gave a brief progress update, followed by some questions and discussion.
+
+
+***
+## Meeting Notes 2020-09-01
+Note-taker: Oscar Eriksson
+
+- https://github.com/miking-lang/miking/pull/158
+  - sym2int needs to be discussed. We decided that
+  - ast-builder refactoring should be moved out into a separate PR.
+- https://github.com/miking-lang/syncon/pull/10
+  - we like, merge
+- https://github.com/miking-lang/syncon/pull/11
+  - depends on https://github.com/miking-lang/syncon/pull/10
+  - we like but needs rebase, hold off
+- https://github.com/miking-lang/miking/pull/159
+  - Wait until https://github.com/miking-lang/miking/pull/158 is merged and some more changes are made before merge. Linnea will give some comments on this.
+- We discussed issue https://github.com/miking-lang/miking/issues/136. Victor will append a summary to the issue.
+- A general comment was to try to aim for smaller PRs
+- Current definitions of equivalence for symbols gives some headaches when appearing in utest since symbols aren't referentially transparent. We discussed the possibility of a looser definition of equivalence for symbols in utest to remedy this. Possible solutions are alpha-equivalence or perhaps syntactical equivalence.
+
