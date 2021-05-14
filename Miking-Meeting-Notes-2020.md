@@ -1107,3 +1107,589 @@ Note-taker: Oscar Eriksson
 - A general comment was to try to aim for smaller PRs
 - Current definitions of equivalence for symbols gives some headaches when appearing in utest since symbols aren't referentially transparent. We discussed the possibility of a looser definition of equivalence for symbols in utest to remedy this. Possible solutions are alpha-equivalence or perhaps syntactical equivalence.
 
+
+***
+## Meeting Notes 2020-09-03
+Note-taker: Linnea Ingmar
+
+PRs
+* miking-benchmarks: https://github.com/miking-lang/miking-benchmarks/pull/1
+  - Linnea, Viktor and David will have separate discussion later.
+  - We mentioned that this repo should have its own issue board.
+* Viktor (syncon): https://github.com/miking-lang/syncon/pull/12
+  - We like, Viktor will merge.
+* John: https://github.com/miking-lang/miking/pull/153
+  - Discussion about symbols. We will not need sym2int when pretty printing
+    terms containing symbols.
+  - John will rename to sym2hash and then ping David.
+* John: https://github.com/miking-lang/miking/pull/160
+  - We discussed our philosophy on short-circuiting but didn’t really converge
+    on something concrete.
+- We like after also removing not as intrinsic.
+* Daniel: https://github.com/miking-lang/miking/pull/158
+  - We discussed some corner cases for pretty printing sombolized terms (later
+    PR?).
+  - Daniel and David will discuss some details.
+Topics we planned to cover but didn’t have time to discuss (if I forgot
+something you can comment on this post):
+- Utest of symbolized terms.
+- Go through Miking board.
+- Stack trace for boot.
+- Common list of Miking papers.
+- Merge ´ast-builder.mc´ and ´ast.mc´?
+Next meeting (Tuesday 8 Sep) the meeting time is 13-14!
+
+***
+## Meeting Notes 2020-09-08
+Note-taker: Daniel Lundén 
+
+Pull Requests
+- https://github.com/miking-lang/syncon/pull/13. Viktor presented. We like, merge.
+- https://github.com/miking-lang/syncon/pull/14.  Viktor presented. We like, merge.
+- https://github.com/miking-lang/miking/pull/58.  Oscar presented. We like, merge.
+- https://github.com/miking-lang/miking/pull/161.  We like, merge.
+
+Discussions
+- Miking board: try to keep relatively up to date in order to inform others about ongoing work.
+- Comment syntax: We agreed upon -- for one-line comments, and *- -* for block comments.
+
+For next meeting
+- Utest of symbolized terms.
+- Go through Miking board.
+- Stack trace for boot.
+- Common list of Miking papers.
+- Merge ´ast-builder.mc´ and ´ast.mc´?
+
+
+***
+## Meeting Notes 2020-09-10
+Note-taker: Viktor Palmkvist
+
+- PRs
+    - Linnea: https://github.com/miking-lang/miking/pull/163
+        - We like
+    - Elias: https://github.com/miking-lang/miking/pull/151
+        - CamelCase, then we like, @Elias will ping when changed
+    - Daniel: https://github.com/miking-lang/miking-vim/pull/1
+        - We like, but we probably won't run syntax updates in editor modes as full PRs for this meeting, but we still need to have the discussion on how we make sure maintainers are up-to-date on syntax changes.
+    - Daniel: https://github.com/miking-lang/miking/pull/165
+        - Need to update after 163 has been merged, @Daniel Lundén will ping when that is done
+    - Daniel: https://github.com/miking-lang/miking/pull/164
+        - We like
+    - https://github.com/miking-lang/miking/pull/162 (WIP)
+        - Discussion on the design, some on functional vs. imperative, some on compositional vs. flat. Nothing truly conclusive, but strong like on that this is happening. More comments would be nice.
+    - https://github.com/miking-lang/syncon/pull/15
+- Other
+    - Discussion on opaque datatypes vs using the underlying datatype. Mentions of universal collection types.
+    - Suggestion to add an Either (or Result, not yet decided), @Anders will start on one.
+    - We should take a pass and ensure names follow the stated conventions, @Anders will start to look at it
+    - Utest of symbolized terms.
+        - Conclusion: make it possible to configure the equivalence function used by utest: utest a with b using eq in body. The previous syntax should still be there and work as before. @Lars Hummelgren will look at it.
+- Remaining for a later discussion
+    - Stack trace for boot.
+    - Common list of Miking papers.
+    - Merge ´[ast-builder.mc](https://slack-redir.net/link?url=http%3A%2F%2Fast-builder.mc&v=3)´ and ´[ast.mc](https://slack-redir.net/link?url=http%3A%2F%2Fast.mc&v=3)´?
+
+***
+## Meeting Notes 2020-09-15
+Note-taker: Oscar Eriksson
+
+Agenda:
+- Stack trace for boot.
+- Common list of Miking papers.
+- Merge ´[ast-builder.mc](https://slack-redir.net/link?url=http%3A%2F%2Fast-builder.mc&v=3)´ and ´[ast.mc](https://slack-redir.net/link?url=http%3A%2F%2Fast.mc&v=3)´?
+- Split ext into sundials/elementary functions?
+- Argparser lib discussion.
+- Ocaml compiler taskforce.
+
+PRs:
+- https://github.com/miking-lang/miking/pull/173
+We like, merge.
+- https://github.com/miking-lang/syncon/pull/15
+We like, merge.
+- https://github.com/miking-lang/miking/pull/172
+Add refactored tests, then we like, merge.
+- https://github.com/miking-lang/miking/pull/171
+Hold until tested on different platforms and latest sundialsml version in opam.
+- https://github.com/miking-lang/miking/pull/169
+We like, merge (Daniel noted that its related to ANF).
+- https://github.com/miking-lang/miking/pull/168
+We like, merge.
+
+Notes:
+- David: Create syntax maintainers group.
+- David: Test sundials build on mac.
+- Oscar: Factor out elementary functions from ext.
+- Oscar: Test sundials build on ubuntu 20.04.
+- Ocaml compiler taskforce: Oscar, Lars, Viktor, Linnea, and David.
+- David (Or anyone really): Post relevant miking papers on slack.
+- Daniel: Add Stack trace for boot feature on issues and board.
+- Viktor: Move smap, sfold tests into separate file.
+- We genererally like Johns argparser and think it would be useful.
+
+Syntax Change:
+- https://github.com/miking-lang/miking/pull/172
+
+
+***
+## Meeting Notes 2020-09-17
+Note-taker: Daniel Lundén  
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/180
+  Daniel will review prior to next meeting.
+- https://github.com/miking-lang/miking/pull/179
+  We like, merge.
+- https://github.com/miking-lang/miking-benchmarks/pull/2/files
+  We like, merge.
+- https://github.com/miking-lang/miking/pull/177
+  We like, merge.
+- https://github.com/miking-lang/miking/pull/178
+  We like, merge.
+- https://github.com/miking-lang/miking/pull/176
+  We like, but postpone merging (might have conflicts with https://github.com/miking-lang/miking/pull/180).
+- https://github.com/miking-lang/miking/pull/175
+  Change to /- -/ for block comments, then merge. We need to discuss semantic comments further (Elias will open issue).
+
+Discussions
+- Avoid TODOs in code if possible. If needed, make sure to annotate TODOs with name and date. Comment from John: it would be nice with a compiler flag for warning about existing TODOs.
+
+***
+## Meeting Notes 2020-09-22
+Note-taker: Linnea Ingmar
+
+PRs
+
+Anders (snake_case->camelCase and type2type->typeTotype) https://github.com/miking-lang/miking/pull/183
+* We had some varying opinions about spelling of gensym and type2type functions, so we made a vote:
+* typeToType: 3 votes, type2type: 2 votes
+* gensym: 3 votes, genSym: 0 votes
+Oscar (remove exp intrinsic) https://github.com/miking-lang/miking/pull/184
+* We like, merge
+Viktor (syncon) https://github.com/miking-lang/syncon/pull/16
+* We like, Viktor will merge.
+Viktor https://github.com/miking-lang/miking/pull/180
+* We like after Viktor makes a change.
+* Discussion: Convention for pattern matching. Whether to always end with a
+`never`, or to have a “catch all” branch. We leaned towards the `never` option
+(explicit but more tedious to write). We raised the question of whether we want
+to change the match term to have a list of patterns instead of the if-then-else
+style. To be discussed next meeting as well.
+- We updated the Miking board.
+
+Issue #181: TODO notes
+* We like Viktor’s suggestion (TODO: *should* be done, OPT: *could* be done, NOTE: gives information).
+* We think option #2 (statistics bot) or #3 (automatically create issues from
+  TODOs) would be nice to have. Oscar volunteered to have a look at the options.
+
+EDIT: I accidentally switched place of the votes for type2type/typeToType in the first post, now corrected.   
+
+***
+## Meeting Notes 2020-09-24
+Note-taker: Elias Castegren
+
+Pull Requests
+- No new pull requests
+
+Discussions
+- snake_case vs. camelCase.
+  - Last meeting there was a discussion and votes regarding
+    genSym vs gensym and type2type vs typeToType.
+  - We reiterated that we shouldn’t push camelCase too hard, for
+    example we prefer gensym over genSym, just like we write
+    foldl and not foldL.
+  - There is still some controversy regarding type2type vs
+    typeToType. We had another vote with following results
+    - To: 4
+    - 2: 5
+    - Both: 1
+    - Additionally, we had a discussion on the conventions of
+      functions named like this, for example that a function of
+      the shape foo2bar should be a total, invertible function.
+    - We decided to keep the naming as is right now, but that the
+      rest of PR #183 should be merged. We conjectured that we
+      would revisit this later...
+  - The decision should go into the conventions document.
+- The discussion on the style of pattern matching (from last
+  meeting) was punted on to the next meeting.
+
+***
+## Meeting Notes 2020-09-29
+Note-taker: Gizem Caylak
+
+Pull Requests
+
+Daniel: Alpha Equivalence for MExpr + additional cleanups https://github.com/miking-lang/miking/pull/189
+- We liked but fix according to naming conventions (camelCase)
+David: Mcore parsing https://github.com/miking-lang/miking/pull/190
+- No merging yet. First the problems in parser.mc [Victor’s comment], token problem will be fixed. After fixes, it will be presented on next Tuesday .
+- Discussion: Instead of comparing strings, can do utest with using (or do both) [mexpr.mc]
+- Future discussions:
+  - We may want to parametrise language fragments.
+  - Language composition of fragments of patterns: Difference between wild card and named wild card
+
+Discussion
+
+- Problem with Language fragments: it depends on order and gives no pattern match error.
+- Suggested TODO convention: TODO(vipa, 2020-09-17): this is something that should be done. These should not live [https://github.com/miking-lang/miking/issues/181]
+
+Remaining Discussions
+
+- Linnea’s PR
+- Discussion of match.
+
+***
+## Meeting Notes 2020-10-01
+Note-taker: Daniel Lundén
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/191. We like, merge.
+- https://github.com/miking-lang/miking/pull/192. We like, merge.
+- https://github.com/miking-lang/miking/pull/193. Fix items discussed during meeting, then merge.
+
+Issues
+- We discussed the last comment by John for the issue https://github.com/miking-lang/miking/issues/96, but didn't really reach a conclusion. It's probably best to wait until implementing the compiler.
+- We discussed https://github.com/miking-lang/miking/issues/136 a bit more, but again did not reach a conclusion.
+- We closed https://github.com/miking-lang/miking/issues/97.
+- We closed https://github.com/miking-lang/miking/issues/119.
+
+Backlog
+- Discussion of match
+
+***
+## Meeting Notes 2020-10-06
+Note-taker: Lars Hummelgren
+
+Pull requests
+- https://github.com/miking-lang/miking/pull/194
+  - Need to add test cases with names that are equal/not equal. Then we like, merge.
+- https://github.com/miking-lang/miking/pull/195
+  - Add record syntax. Then we like, merge
+- https://github.com/miking-lang/miking/pull/190
+  - Update ASCII codes. Then we like, merge
+- https://github.com/miking-lang/miking-dppl/pull/8
+  - We like, merge
+- https://github.com/miking-lang/miking/pull/196
+  - We like, merge
+- https://github.com/miking-lang/syncon/pull/17
+  - We like, merge
+- https://github.com/miking-lang/syncon/pull/18
+  - We like, merge
+
+We updated the Miking board.
+
+Still need to have a discussion of matches.
+
+***
+## Meeting Notes 2020-10-08
+Note-taker: Daniel Lundén
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/197. We like, merge.
+- https://github.com/miking-lang/miking/pull/198. We like, merge.
+- https://github.com/miking-lang/miking/pull/194. Viktor will write some independent test. Afterwards, we like, merge.
+
+Notes
+- It would be nice to allow "use Lang1 + Lang2 in" and similar.
+
+Discussions
+- Is "lang" the correct keyword to use for language fragments?
+- Discussion of match. For now, no change to how we write matches. In general, we want changes to be very well-motivated before applying them.
+
+***
+## Meeting Notes 2020-10-13
+Note-taker: Viktor Palmkvist
+
+- PRs
+    - Oscar presenting: https://github.com/miking-lang/miking/pull/188
+        - We like
+    - Ernst: https://github.com/miking-lang/miking/pull/200
+        - We like
+    - Viktor: https://github.com/miking-lang/syncon/pull/19
+        - We like (Viktor merges)
+    - Gizem: https://github.com/miking-lang/miking/pull/194
+        - We like
+- Other stuff
+    - We went through issues and looked at the board
+    - New issue: seems like top-level tests in an external file are run when they are included in another file, i.e., tests will be run multiple times in the standard test suite.
+
+***
+## Meeting Notes 2020-10-15
+Note-taker: Oscar Eriksson
+
+* https://github.com/miking-lang/miking-ipm/pull/24
+We like.
+* Other
+Pro tip from John: Github actions is a nice thing to use for automatic testing etc.,
+we should discuss it at a future meeting.
+
+***
+## Meeting Notes 2020-10-20
+Note-taker: Gizem Caylak
+
+Pull Requests
+- John: Add lexicographical comparison of strings to stdlib https://github.com/miking-lang/miking/pull/202
+       - We liked, merge
+- Oscar+Lars: Unification of symbol interface and refactoring of MSeq. https://github.com/miking-lang/miking/pull/203
+       - We liked, merge.
+- Oscar: Update dune to 2.0.  https://github.com/miking-lang/miking/pull/205
+       - We liked
+- Viktor: Option to not prune shrink trees + show number of productions https://github.com/miking-lang/syncon/pull/20
+       - We liked, merge
+- Daniel: Update ANF to avoid double bindings https://github.com/miking-lang/miking/pull/204
+       - (Adding utest cases for this PR then) We liked, merge
+
+Proposals
+- [Oscar] ocamlformat: https://github.com/miking-lang/miking/pull/206
+  - Voting
+  - default[conventional]: 1
+  - ocamlformat: 4
+  - compact: 0
+  - janestreet: 2
+  - Final decision: ocamlformat :tada:
+- Issues + Discussions: 
+- [@Oscar Eriksson] Create an issue on these questions:
+  - Should we use compare function? (i.e ltsrting, gtstring vs compare)
+  - If so, common signature for compare functions?
+- [@Daniel Lundén] Create an issue on adding test cases for ANF
+
+For Thursday meeting, if there is no PR then we can cancel it. 
+
+
+***
+## Meeting Notes 2020-10-27
+Note-taker: Gizem Caylak
+
+Pull Requests
+- John: Expand option.mc with equality and zipWith functionality https://github.com/miking-lang/miking/pull/211
+       - We liked, merge
+- Oscar:
+          - Setup automatic code formatting using ocamlformat. https://github.com/miking-lang/miking/pull/209
+             We liked, merge
+          - Migrate code style https://github.com/miking-lang/miking/pull/210
+             Based on the previous one. We liked, merge
+        - @Daniel Lundén will test it.
+
+
+***
+## Meeting Notes 2020-11-03
+Note-taker: Lars Hummelgren
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/212 We like, merge.
+
+Discussions
+- Type collisions in language fragments. @Daniel Lundén will create an issue on this.
+- Current status of types and type annotations in the interpreter. @Daniel Lundén will go through this.
+
+Will have a look at https://github.com/miking-lang/syncon/pull/21 in another meeting.
+
+***
+## Meeting Notes 2020-11-10
+Note-taker: Viktor Palmkvist
+
+- Daniel: https://github.com/miking-lang/miking/pull/215
+    - We like, but @david should look at the removal of types in closures in particular (we think it makes sense to not have them since we shouldn't need types at runtime). Might also be good with someone to review it, no one has had time to do that yet.
+- Oscar et al: https://github.com/miking-lang/miking/pull/216
+    - Draft, but we mostly like. Fail more nicely if the boot package is not installed, and return a cleanup function so that you can remove the temporary executable.
+
+
+***
+## Meeting Notes 2020-11-12
+Note-taker: Oscar Eriksson
+
+* https://github.com/miking-lang/miking/pull/215
+  We like, merge
+* https://github.com/miking-lang/miking/pull/216
+  We like, merge
+* Unknown Type
+  @Daniel Lundén Creates an issue on this discussion.
+* Overriding semantic functions
+  @Elias Creates an issue on this discussion.
+
+***
+## Meeting Notes 2020-11-17
+Note-taker: Linnea Ingmar
+
+PR: Compiler task force: https://github.com/miking-lang/miking/pull/219
+- Discussion about reusing of AST nodes: TmVar assumes that all strings are
+valid. This assumption should be preserved. This means that the escaping of
+identifiers should be moved to a separate pass. Trio will do this in a
+subsequent PR, or create an issue about it if it’s too hard.
+- We like except some minor comments from Viktor.
+- Discussion about issue #201, Viktor will add a comment to the issue.
+
+
+***
+## Meeting Notes 2020-11-19
+Note-taker: Viktor Palmkvist
+
+- Daniel: https://github.com/miking-lang/miking/pull/220
+    - We like, but wait to merge. Daniel will remove the C compilation from the PR and keep working on it separately.
+
+***
+## Meeting Notes 2020-11-24
+Note-taker: Lars Hummelgren
+
+Pull requests
+- https://github.com/miking-lang/miking/pull/219 Updated since last time. Authors will create an issue regarding the handling of module names. We like, merge.
+- https://github.com/miking-lang/miking/pull/223 We like, merge.
+- https://github.com/miking-lang/miking/pull/222 We like, but wait with merge until other stuff is merged.
+
+***
+## Meeting Notes 2020-11-26
+Note-taker: Daniel Lundén
+
+Previous Pull Requests
+- https://github.com/miking-lang/miking/pull/219. Ready for merge.
+- https://github.com/miking-lang/miking/pull/223. Ready for merge.
+
+When the above two have been merged, ping @Daniel Lundén (actually, I will get notifications by mail either way).
+
+Discussions
+- We discussed the semantics of partial symbolization. For now, we will go with the approach in which already symbolized names are ignored.
+- We briefly discussed the type AST proposed by @Daniel Lundén.
+
+
+***
+## Meeting Notes 2020-12-03
+Note-taker: Daniel Lundén
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/224. We like, merge.
+- https://github.com/miking-lang/miking/pull/225. We like, merge.
+- https://github.com/miking-lang/miking/pull/226. We like, merge.
+
+Discussions
+- Discussion of Lars's future work. Lars will have separate meetings with @Daniel Lundén and @vipa + @Linnea Ingmar (correct me if I got this wrong).
+- We discussed future work on a front-end (parsing, syntax, etc.) tool in Miking.
+- Viktor presented compilation of pattern matching to OCaml. 
+
+
+***
+## Meeting Notes 2020-12-08
+Note-taker: Linnea Ingmar
+
+PRs
+- OCaml compiler trio: https://github.com/miking-lang/miking/pull/227
+  We like but needs to be rebased before merging. Trio should also check whether `readBytesAsString` is used in Jupyter repo.
+- Viktor briefly presented (https://github.com/miking-lang/miking/pull/228) but we will look at it again on Thursday
+
+***
+## Meeting Notes 2020-12-10
+Note-taker: Oscar Eriksson
+
+* PRs
+** https://github.com/miking-lang/miking/pull/228
+prefix introduced variables with `_` when generating ocaml code to avoid warnings, then we like! merge.
+* Discussion
+- We discussed if there is a point to move matching to multiple cases compared to `match ... then ... else ...`, to make compilation easier (specifically to ocaml). We concluded that this is probably not worth it since we have more advanced
+patterns.
+- We might want to have a `and` construct to sequence patterns (issue @vipa).
+- Regular (language) patterns in `mexpr` will be changed to prefix patterns when we have Ragnar (issue @vipa).
+- Add warning parameter to `ocamlCompile` (issue @Oscar Eriksson if necessary)
+
+
+***
+## Meeting Notes 2020-12-17
+Note-taker: Viktor Palmkvist
+
+- PRs
+    - Oscar: https://github.com/miking-lang/miking/pull/229
+        - There was a rename of a local min that should not have been renamed, but after that we like. @Oscar Eriksson will ping when updated.
+    - Trio: discussion on draft, performance problems. Possible things to look at:
+        - bind_all in ast-builder.mc might be quadratic
+        - assocmap has linear insertion since it maintains the invariant that there is at most one pair per key
+        - The environment is threaded through the entirety of pprint.mc, as opposed to only passed down the tree, meaning that the environment will contain all symbols in the entire program, as opposed to only those currently in scope.
+- Other
+    - We tentatively have the next miking meeting on [[January 12th, 2021]]
+
+
+***
+## Meeting Notes 2021-01-14
+Note-taker: Daniel Lundén
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/233. We like, merge.
+
+Discussions
+- We will use prefix syntax for patterns.
+- Use the keywords andp, orp, notp. These will be binary. Syntactic sugar for variadic versions could be an option if needed.
+- PatSeqEdge = concatp , PatSeqTot = [].
+
+TODO
+- Move meeting notes to GitHub
+
+Postponed discussions
+- Something about sequences (Lars, Oscar, David).
+- Performance problems in pprint.
+
+***
+## Meeting Notes 2021-01-19
+Note-taker: Linnea Ingmar
+
+- We looked at performance issues (see this thread). We came up with a plan with
+  a few things to try: 1) avoid some iterations through the environment by
+  essentially merging pprintEnvLookup and pprintEnvFree, and 2) replace the
+ AssocMaps in the environment by HashMaps.
+- Lars and Oscar briefly talked about the Rope data structure (to be used as
+  the internal sequence data structure).
+- The meeting trailed off into a discussion about universal collection types.
+  Viktor will maybe write down some ideas somewhere.
+
+
+***
+## Meeting Notes 2021-01-26
+Note-taker: Lars Hummelgren
+
+Pull Requests
+
+https://github.com/miking-lang/miking/pull/234
+- Update README
+- Fix cyclic references in printing
+- Then we like, merge
+
+Discussions
+- Status of release tasks
+1. Not relevant anymore, we will use Boot parsing library instead
+2. A list of requirements have been established
+3. -
+4. Will start working on this next week
+5. For the release, make sure that the Boot version is in good shape
+6. Plan on compilation of records & data types to OCaml
+7. -
+8. -
+9. Wait until next release
+10. -
+11. -
+
+Type annotations
+- We discussed whether to add type tags to every AST node or use let ascriptions
+- Lars will add type tags to AST nodes
+
+Discussion on container types
+- Sequences
+  - Immutable
+  - Uses ropes internally
+  - Bigarrays when element type is ints and floats
+  - Arrays otherwise
+- Tensors
+  - Mutable
+  - Supports variable number of dimensions (1-16)
+  - Only supports ints and floats for now
+
+***
+## Meeting Notes 2021-01-28
+Note-taker: Oscar Eriksson
+
+* Drafts
+** https://github.com/miking-lang/miking/pull/235
+Brings down the time from 20s to 4s.
+Looking at the performance plot for `expr2str` it seems that the runtime
+complexity is quadratic, we expected it to be O(nlogn). Linnea will run another test to check this.
+
+The next steps:
+Guarantee uniqueness in the current scope only (free variables still need to be unique globally).
+** https://github.com/miking-lang/miking/pull/236
+
+Looks good but probably attach types to each node and not just let expressions.
