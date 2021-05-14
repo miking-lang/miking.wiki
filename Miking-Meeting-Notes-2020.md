@@ -531,3 +531,325 @@ Discussions
   - Some more suggestions were put forth, summarized in the GitHub
     issue: https://github.com/miking-lang/miking/issues/95
 
+
+***
+## Meeting Notes 2020-06-02
+Note-taker: Viktor Palmkvist
+
+PRs
+    - Oscar: https://github.com/miking-lang/miking/pull/98
+        - Offshoot: probably want utest in mlang to be used as doctests
+        - Offshoot: naming conventions for functions that error vs. functions that return an Option.
+        - Offshoot: convention for how to encode functions with optional arguments in mcore.
+        - negi apparently already exists, no detailed code review, and should add a few more tests, but otherwise we like
+
+Discussion
+    - Daniel: transformations between disparate languages, how do we write them?
+        - Case: two language fragments A and B describing separate languages. Want to implement functions A -> A, A -> B, B -> String. The middle function is the significant one
+        - Part of the issue: `syn`s with the same name are merged, even if that's accidental
+        - Workaround: rename syn in target language, write transformation as a language fragment
+        - Offshoot: Daniel's C/CUDA target language and ANF transform should be merged into main, and the compilation should be shown and discussed as input into the design process of mlang
+        - Offshoot: C expressions and Mexpr expressions share some semantics, it would be nice to be able to reuse implementation work between them without necessarily saying they belong to the same language or extend the same language.
+
+
+***
+## Meeting Notes 2020-06-09
+Note-taker: John Wikman
+
+PRs
+- https://github.com/miking-lang/miking/pull/99 (Oscar) Undirected graph library. A wrapper around Linnea's digraph library. We like it, but should probably change the mnemonic on the graph functions to clarify that it is undirected. Waiting to merge until having decided on the mnemonic to use.
+- https://github.com/miking-lang/miking/pull/101 (Daniel) C language fragments for expressions, statements, and a top level. Reusing much of the MExpr AST syntax. We like it, merge. Think about restructuring language fragments in the standard library in the future.
+
+Discussions
+- "How up to date it the interpreter with boot?" Things such as record patterns are missing from the interpreter, but are present in boot. Most changes planned for boot have already been implemented, should start switching focus to the interpreter. Daniel will look at porting boot functionality to the interpreter.
+- 4 assistant positions available, summerjobs for 3 months. One job is to integrate Jupyter with MCore. The other is to integrate JavaScript and Node with MCore. Set up mentor groups of 3 people to help the assistants during the summer. Update introduction to MCore help new students come into Miking.
+- Discussion about Miking organization is postponed to Thursday.
+
+
+***
+## Meeting Notes 2020-06-11
+Note-taker: Linnea Ingmar
+
+PRs:
+- Oscar: calculation of consistent initial values using Ida
+  https://github.com/miking-lang/miking/pull/103. We like, merge!
+
+Discussion:
+- David: Plan to start a non-profit Miking association. Main reason copyright
+  issues, but also for creating a community around Miking. Expenses for domain
+  names/servers etc will be supported by Joel. Everyone in today’s meeting will
+  be a member.
+- David: Plan to initiate an award in Christian Schulte’s name. For work related
+  to compilers, domain-specific languages, combinatorial optimisation or
+  programming languages. Details to be decided. Miking association would be
+  responsible for the award (we don’t necessarily have to be the committee).
+- Klas: Reading group? Sounds like a good idea for the future, we will think
+  about it.
+
+
+***
+## Meeting Notes 2020-06-25
+Note-taker: Daniel Lundén 
+
+Pull requests
+- https://github.com/miking-lang/miking/pull/106
+  Additions to README in repo. We like it, merge when done.
+- https://github.com/miking-lang/miking/pull/104
+  Viktor will review.
+
+Other items
+- 5 new students will start tomorrow. There are 2 new repos in miking-lang which they will use: miking-jupyter and miking-ipm. The miking-jupyter repo will contain support for Miking together with python (for visualization) in Jupyter. The miking-ipm repo will contain support for live programming in Miking, with automatic model and data visualization. There will be a Zoom meeting with the new students 8:30-10:00 tomorrow.
+- Linnea gave a presentation on decision points.
+
+***
+## Meeting Notes 2020-06-30
+Note-taker: Viktor Palmkvist
+
+Agenda
+- Introductions for new members and procedures.
+- PRs
+    - David/Daniel: https://github.com/miking-lang/miking/pull/109
+        - We like
+        - Discussion on possible improvements. The regular patterns do not have good examples, Viktor will look at it.
+    - Anders Thuné: https://github.com/miking-lang/miking/pull/108
+        - We like
+        - Sidenote: some functions call error with a not very informative error message, we would like this to be better. Putting it on the board for now, we'll look at it more carefully later.
+- Discussion on whether to use the same PR process for other miking repos. We'll do this, for the smaller repos this essentially just becomes a matter of keeping everyone else informed of what's happening.
+- Discussion on where to keep the autodiff stuff: in PPL-repo, in the main repo, or in a separate repo. No decision yet.
+- Written instructions on the PR procedure, David will write a draft
+- Status of IPM and Jupyter projects
+    - IPM: understanding the paper and planning work thus far
+    - Jupyter: work has begun on a REPL and a simple kernel is working
+
+***
+## Meeting Notes 2020-07-02
+Note-taker: Oscar Eriksson
+
+- PR 113
+   https://github.com/miking-lang/miking/pull/113 We like, merge! Going forward
+   we should think about the scope of mexpr in the repl.
+- PR 112
+   https://github.com/miking-lang/miking/pull/112
+   We like it, merge!
+- PR 111
+   https://github.com/miking-lang/miking/pull/111
+   We like it, merge!
+
+Jupyter
+- PR 1
+   https://github.com/miking-lang/miking-jupyter/pull/1
+   We like, merge!
+IPM
+- PR 1
+   https://github.com/miking-lang/miking-ipm/pull/1 Fix hardcoded filepath. Then we like, merge. Going forward (much later) we should investigate using an Ocaml server implementation to allow two-way communication.
+
+Executable name discussion
+  Change executable name miking to mi. Boot will temporarily be installed as mi.
+
+***
+## Meeting Notes 2020-07-07
+Note-taker: Daniel Lundén 
+
+Pull requests
+- https://github.com/miking-lang/miking/pull/116
+  We like, but before merge: remove ">>" in front of commands and add bash syntax.
+- https://github.com/miking-lang/miking/pull/114
+  We like, merge.
+- https://github.com/miking-lang/miking/pull/115
+  We like, merge.
+- https://github.com/miking-lang/miking-jupyter/pull/2
+  We like, merge.
+- https://github.com/miking-lang/miking-ipm/pull/6
+  * Fix accepting states
+  * Send dfa object as a whole to visualization function.
+  * Fix hard-coded path and other minor comments from Oscar.
+  * Use identifiers and names for nodes consistently in javascript code.
+  David takes a look at it and merges tomorrow if ready, otherwise we look at it again and merge at next meeting.
+
+Other items
+- We discussed co-authoring of PRs. Viktor posted a link about this above. It seems that squashed PRs retain all authors.
+
+
+***
+## Meeting Notes 2020-07-09
+Note-taker: Theo Puranen Åhfeldt
+
+Pull requests
+- https://github.com/miking-lang/miking/pull/117
+  We like, merge.
+- https://github.com/miking-lang/miking/pull/118
+  - Add ‘test all’ command
+  - Name change of ext to sundials and test that it still works
+  - Post review
+
+Other items
+We discussed how the Jupyter- and IPM-team will continue to work during the coming weeks when the seniors are taking leave. The Jupyter-team will work on
+creating a jupyter-kernel in OCaml using the boot interpreter. The IPM-team has a list of things to do in the slack channel. Both teams will review each others PRs. We will not merge PRs to develop during this time. We should try to do it so that we have multiple smaller PRs. This requires testing some strategies. In the worst case we can do one big PR instead.
+
+
+***
+## Meeting Notes 2020-07-14
+Note-taker: Daniel Lundén 
+
+Pull requests
+- https://github.com/miking-lang/miking-ipm/pull/7
+  * Fixed old comments from #6 above.
+  * Moved logic for checking input correctness to Miking.
+  * Added unique label check.
+  * Fixed comments from Jupyter group.
+- https://github.com/miking-lang/miking-ipm/pull/8
+  * New pull request for allowing more than one graph in the browser view.
+  * Since this PR also contains #7, we decided that these would be combined for now, since we have not yet established how to handle dependencies between unmerged PRs. We also decided to not do any squashing while working in the PR branches (instead, we do the squash when merging).
+
+Other items
+- The Jupyter group had no PRs, but are currently working on:
+  * Handling the combination of Python and Miking code.
+  * A standalone Miking Jupyter kernel. 
+
+***
+## Meeting Notes 2020-07-16
+Note-taker: Daniel Lundén 
+
+Pull requests
+- https://github.com/miking-lang/miking/pull/120
+  * Integrated python externals in miking jupyter kernel
+  * Moved stuff from boot.ml to avoid circular dependencies. More people should look at this before we accept and merge.
+
+Other items
+- No PRs from ipm group. They are working on handling more models.
+  * Comment from jupyter group: rename "parse" to "format".
+  * Remove #8 (since it has now been combined with #7)
+- Future work for jupyter group:
+  * Fix currently hard-coded paths (should resemble python kernel as closely as possible).
+  * Work on mixing python and miking code in jupyter.
+
+
+***
+## Meeting Notes 2020-07-21
+Note-taker: Moa Andersson
+
+ Pull requests
+- https://github.com/miking-lang/miking/pull/120/commits Added syntax highlighting, pyconvert function - takes result from python function to mcore value, can execute python code.
+Looks good but we need to look at the code.
+- https://github.com/miking-lang/miking/pull/121
+    - Top level utests
+- https://github.com/miking-lang/miking/pull/122 - make data constructors behave like first-class functions.
+Looks Good but more people should look at these changes.
+- https://github.com/miking-lang/miking-emacs/pull/3 fixed syntax highlighting for charecters in emacs.
+Looks good
+
+Other items
+- Future work for jupiter group: work on autocompletion
+- Future work IPM group: work on making code more efficient, update README, cleanup code etc.
+
+***
+## Meeting Notes 2020-07-23
+Note-taker: Anders Ågren Thuné
+
+* Pull requests
+  - Jupyter team:
+    https://github.com/miking-lang/miking/pull/120 has been extended with autocompletion and better error messages.
+    The kernel is now pretty much done, but needs feedback from David and others.
+  - IPM team:
+    Has a pull request mostly done which adds more model kinds, such as NFAs, at
+    https://github.com/capitanu/miking-ipm/pull/8, which will shortly be submitted
+    to the main repo.
+    Recent work has gone into reducing code duplication and making model generation more efficient.
+  - Other:
+    Improvements to the VSCode mode:
+    https://github.com/miking-lang/miking-vscode/pull/2
+    Looks good to us.
+
+* Next steps
+  - Jupyter
+    The Jupyter team will look into making an LSP language server for MCore
+  - IPM
+    The IPM team is working on improving the efficiency of their model generation.
+    It could be worth it to send models one by one as they are generated.
+    After that, they will look into generating LaTeX output.
+
+***
+## Meeting Notes 2020-07-28
+Note-taker: Anders Nilsson 
+
+Pull request (data constructors behave like first-class functions)
+https://github.com/miking-lang/miking/pull/122
+- Removed. See Davids comment.
+Pull request (utests)
+https://github.com/miking-lang/miking/pull/121
+- We like!
+Pull request (VScode mode)
+https://github.com/miking-lang/miking-vscode/pull/2
+- Calin communicates with Simone.
+Pull request (eMacs mode)
+https://github.com/miking-lang/miking-emacs/pull/3
+- Calin communicates with Elias.
+Pull request (Jupyter team)
+https://github.com/miking-lang/miking/pull/120
+- Syntax highlighting for all the basic constructs
+- Autocompletion for Jupyter notebook and repl
+- Conversion of python values into mcore values with “Pyconvert”. Supports tuples, records, sequences and other basic data types but not classes and objects. The Jupyter team will add a description of the accepted types in the documentation. 
+- Matplotlib plots automatically shows up in the notebook (specific to matplotlib).
+- Supports python code directly (%%python keyword)
+
+Comments:
+- Keep PR
+- Extend the documentation with the new features and with examples
+- Code review by others. (Anders and Theo will ping when the code is updated with the above)
+- Like it but one week more for testing and reviewing.
+
+TODO next Jupyter:
+- More comprehensive documentation
+- Work on the LSP.
+- Writing some wrapper code for mcore for matplotlib (low priority)
+- Integration with IPM. Ability to show the IPM generated models in Jupyter notebook.
+
+Pull request PR1/PR2 (IPM)
+https://github.com/miking-lang/miking-ipm/pull/7
+https://github.com/capitanu/miking-ipm/pull/8
+- Extended to handle several different types of models
+- Extended to handle several models at the same time
+- PDF/JPG conversion
+
+Comments:
+- Keep the NFA simulation as it is (for now). Non deterministic simulation is a bit tricky.
+- Change status from integers to strings.
+- Add optional label to the nodes.
+- Finalize one PR what can be merged next Tuesday.
+- (David gives instructions for differential equation simulation when he comes back.)
+
+IPM TODO next:
+- Work on the OCAML server.
+- Make the pdf/jpg converter more convenient and extend it with states/nodes highlighting.
+- A clear design of the IPM framework. REST API (commands and so on)
+- Review the Jupiter team.
+
+
+***
+## Meeting Notes 2020-07-30
+Note-taker: Calin Capitanu 
+
+Pull requests (Jupyter):
+
+https://github.com/miking-lang/miking/pull/120
+- Added documentation
+- Added a notebook full of examples
+
+IPM:
+- No pull requests
+- ocaml server works on linux, not on mac yet
+- Updating all the models to support displayName for specific display configurations
+
+TODO:
+- Check each others PRs
+- IPM: finish the PRs until tuesday
+
+Comments:
+- Anders recommended having a Client that handles the mcore file instead of the server handling it, and then have the text editor handle updates.
+- Delete unused files in PRs for IPM team
+- Discuss the IPM philosophy with David on what differences are between the paper and what has been done.
+
+Next steps:
+- IPM getting input from the webpage back to the source
+- Jupyter integrating models into notebook
+
