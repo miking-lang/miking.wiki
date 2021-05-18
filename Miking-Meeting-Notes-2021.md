@@ -239,16 +239,17 @@ Primitive tensor type: @Oscar Eriksson’s proposal bracket syntax, Tensor[Type]
 ## Meeting Notes 2021-04-01
 Note-taker: Oscar Eriksson
 
-* PRs
-** https://github.com/miking-lang/miking/pull/320
+PRs
+- https://github.com/miking-lang/miking/pull/320
    Recursive unwraping of types, then we like merge (as soon as possible).
-** https://github.com/miking-lang/miking/pull/321
+- https://github.com/miking-lang/miking/pull/321
    Run benchmarks before and after so see if we can observe any change in performance, then we like, merge.
-** https://github.com/miking-lang/miking-benchmarks/pull/7
+- https://github.com/miking-lang/miking-benchmarks/pull/7
    Change so that all implementations use the same pivot element, then we like, merge.
-** https://github.com/miking-lang/miking/pull/316
+- https://github.com/miking-lang/miking/pull/316
    Wait and try with sids instead of direct string comparisons.
-* Discussion
+
+Discussion
   Make test scripts run in parallel (dlunde)
 
 ***
