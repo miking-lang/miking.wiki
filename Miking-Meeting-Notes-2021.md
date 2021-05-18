@@ -33,17 +33,17 @@ PRs
 Note-taker: Oscar Eriksson
 
 * PRs
-** https://github.com/miking-lang/miking/pull/366
+- https://github.com/miking-lang/miking/pull/366
    Remove unnecessary type annotations (ping david), then we like, merge!
-** https://github.com/miking-lang/miking/pull/365
+- https://github.com/miking-lang/miking/pull/365
    We like, merge!
-** https://github.com/miking-lang/miking/pull/364
+- https://github.com/miking-lang/miking/pull/364
    We like, merge!
-** https://github.com/miking-lang/miking-dppl/pull/29
+- https://github.com/miking-lang/miking-dppl/pull/29
    We like, merge!
-** https://github.com/miking-lang/miking-dppl/pull/28
+- https://github.com/miking-lang/miking-dppl/pull/28
    We like, merge!
-** https://github.com/miking-lang/miking-benchmarks/pull/11
+- https://github.com/miking-lang/miking-benchmarks/pull/11
    Remove empty file (ping david), then we like, merge!
 
 ***
