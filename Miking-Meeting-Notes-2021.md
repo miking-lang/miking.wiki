@@ -86,3 +86,623 @@ Guarantee uniqueness in the current scope only (free variables still need to be 
 ** https://github.com/miking-lang/miking/pull/236
 
 Looks good but probably attach types to each node and not just let expressions.
+
+***
+## Meeting Notes 2021-02-02
+Note-taker: Viktor Palmkvist
+
+- PR, Linnea: https://github.com/miking-lang/miking/pull/235
+    - We like
+    - Lars will look at using ropes to optimize join in pprint
+- Ernst: presentation of master's thesis
+    - We like, even though it's not a PR :)
+    - https://github.com/ernstwi/tml
+
+***
+## Meeting Notes 2021-02-04
+Note-taker: Linnea Ingmar
+
+PRs
+* Poor man’s type checker (Viktor) https://github.com/miking-lang/miking/pull/237
+  - We like
+* New lexer (Viktor) https://github.com/miking-lang/miking/pull/238
+  - We like
+* Type annotations (Lars) https://github.com/miking-lang/miking/pull/236
+  - Annotate utest, reclet and never
+  - After that, we like
+* More map intrinsics (Linnea) https://github.com/miking-lang/miking/pull/239
+  - We like
+We also quickly went through status on items for release
+
+***
+## Meeting Notes 2021-02-09
+Note-taker: Lars Hummelgren
+
+Pull requests
+https://github.com/miking-lang/miking/pull/242 (Viktor)
+* Add prefix to functions with very short names
+* @Daniel Lundén will have a look at it
+* Then we like, merge
+https://github.com/miking-lang/miking/pull/241 (Anders)
+* Remove wildcard match pattern
+* Then we like, merge
+
+**Discussions**
+* Add intrinsic function for initializing sequences based on index (Array.init)
+* @Daniel Lundén will write test case for bimap problem, @Lars Hummelgren will fix
+* Continued discussions about universal collection types
+
+***
+## Meeting Notes 2021-02-11
+Note-taker: Gizem Caylak
+
+**Pull Requests**
+* ANF utests and some general cleanup https://github.com/miking-lang/miking/pull/244 (Daniel)
+  - We liked, merge.
+
+
+* Boot parser https://github.com/miking-lang/miking/pull/243 (David)
+  - Refactor Pat names (Viktor’s comments)
+  - Then, we liked.
+
+
+**Discussions**
+* Add comments on top of files ( what should be the convention? )
+* Where to put the tests?
+* Remove asc_ function.
+* Naming in boot and other ones should be the same ( e.g. Pat ). 
+
+***
+## Meeting Notes 2021-02-16
+Note-taker: Linnea Ingmar
+
+PRs
+* Ropes (Lars) https://github.com/miking-lang/miking/pull/245
+- We like, but replace intrinsic `makeSeq` with a `create` that initialises a sequence from a lambda
+- Also, add some explanation comments for the `Concat`/`Leaf` data structure to the source file
+- After that, we like
+(- The naming of the sequence intrinsics and stdlib functions will stay the same, tensors will be called `tensor...`.)
+* Breakable operators parser (Viktor) https://github.com/miking-lang/miking/pull/246
+- We like, but add `iter` to `seq.mc` before merge
+* Boot parser stuff (David) https://github.com/miking-lang/miking/pull/247
+- We like, but (1) should run poor man’s type checker and fix any errors, (2)
+  should fix typos (Lars’ comments), and (3) fix a test that fails.
+
+***
+## Meeting Notes 2021-02-18
+Note-taker: Oscar Eriksson
+
+* PRs
+** https://github.com/miking-lang/miking/pull/250
+- Refactor to use one constructor for each tensor type, i.e. int, float, tm, to
+remove need for Obj.t in ast.ml.
+- Use lambda to create tensors. Evaluate at first index (and keep) to be able to inspect the element type (needed to create the right kind of tensor).
+** https://github.com/miking-lang/miking/pull/249
+We like
+** https://github.com/miking-lang/miking/pull/248
+Change PR according to the discussion that resulted in the following conclusion:
+No _ in lambdas and lets. lam. 1. .. -> lam #var"". .... ; -> let #var"" = ....
+
+***
+## Meeting Notes 2021-02-23
+Note-taker: Daniel Lundén
+
+**Miking release**
+- We had a status update and discussion.
+**Pull Requests**
+- https://github.com/miking-lang/miking/pull/251. We like, replace sub with something else?
+- https://github.com/miking-lang/miking/pull/250. We like.
+- https://github.com/miking-lang/miking/pull/252. DRAFT discussion.
+
+***
+## Meeting Notes 2021-02-25
+Note-taker: Viktor Palmkvist
+
+- PRs
+    - Viktor: https://github.com/miking-lang/miking/pull/253
+        - Before change:
+  Executed in   16,93 secs   fish           external
+   usr time   16,60 secs    0,00 micros   16,60 secs
+   sys time    0,27 secs  974,00 micros    0,27 secs
+        - After change:
+  Executed in   16,70 secs   fish           external
+   usr time   16,51 secs  343,00 micros   16,51 secs
+   sys time    0,15 secs   96,00 micros    0,15 secs
+        - We like
+    - Linnea: https://github.com/miking-lang/miking/pull/252
+        - Copy-paste error, then we like
+    - Lars: https://github.com/miking-lang/miking/pull/251
+        - (discussed last week, but we didn't finalize the name)
+- Discussion on what PRs we're aiming to finish by next meeting
+    - subsequence 6
+    - subseq 2
+- Project board update
+
+***
+## Meeting Notes 2021-03-02
+Note-taker: Lars Hummelgren
+
+**Pull Requests**
+* Linnea https://github.com/miking-lang/miking/pull/254
+We like, merge
+https://github.com/miking-lang/miking/pull/255
+We like, merge
+https://github.com/miking-lang/miking/pull/258 (draft)
+We like, but add tests and ping David when ready
+https://github.com/miking-lang/miking/pull/263
+We like, merge
+* David
+https://github.com/miking-lang/miking/pull/259
+We like, merge
+* Oscar
+https://github.com/miking-lang/miking/pull/262
+We like, merge
+* Viktor
+https://github.com/miking-lang/miking/pull/256
+We like, merge
+https://github.com/miking-lang/miking/pull/257
+We like, rebase and ping David
+* Lars
+https://github.com/miking-lang/miking/pull/261
+We like, merge
+
+**Discussions**
+@Oscar Eriksson will remove Sundials tests from `make test-all` and ping David
+
+
+***
+## Meeting Notes 2021-03-04
+Note-taker: Daniel Lundén
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/266. We like, merge.
+- https://github.com/miking-lang/miking/pull/267. We like, merge.
+- https://github.com/miking-lang/miking/pull/258. Restrict atomicCAS to only operate on ints for now. Then merge.
+Discussions
+- OCaml prelude should be generated separately to speed up tests.
+
+
+***
+## Meeting Notes 2021-03-09
+Note-taker: Oscar Eriksson
+
+* https://github.com/miking-lang/miking/pull/269
+  - We like merge but merge 268 first.
+* https://github.com/miking-lang/miking/pull/260
+  - We like, merge.
+* https://github.com/miking-lang/miking/pull/268
+  - Replace length with call to cardinal. Rename Err suffix to Exn. Then we like,
+  merge before 269.
+* https://github.com/miking-lang/miking/pull/270
+  - We like, merge
+* https://github.com/miking-lang/miking/pull/271
+  - We like, merge
+* Discussion
+** The Prelude
+   Remove the prelude, rename preluce.mc to common.mc (David takes this task).
+** Bool intrinsics
+   We postpone this discussion
+** Should we always print the stacktrace
+   Add flag to print stacktraces (Daniel takes this task)
+** Naming boot
+   Change mi to call the interpreter by default. Name boot `mi-boot`.
+
+***
+## Meeting Notes 2021-03-11
+Note-taker: Linnea Ingmar
+
+PRs
+- https://github.com/miking-lang/trellis-dsl/pull/2
+  We like
+- https://github.com/miking-lang/miking/pull/272
+  Recurse through all types
+  Add the type signature of typeLift as a comment + explanation
+  Then we like
+Discussion about handling merge conflicts
+- We should do merge instead of rebase locally to keep merge history.
+
+
+***
+## Meeting Notes 2021-03-16
+Note-taker: Viktor Palmkvist
+
+- PRs
+    - Linnea: https://github.com/miking-lang/miking/pull/273
+        - We like
+    - Linnea: https://github.com/miking-lang/miking/pull/277
+        - We like
+    - Lars: https://github.com/miking-lang/miking/pull/276
+        - Merge 273, then Lars adds annotations for map intrinsics, then Linnea reviews, then we like.
+    - Lars: https://github.com/miking-lang/miking/pull/274
+        - Add printing of the info field of terms that lack types required for compilation, then we like
+    - Lars: https://github.com/miking-lang/miking/pull/275
+        - Merge after 274, but we like
+    - Viktor: https://github.com/miking-lang/miking/pull/278
+        - We like, but merge first in case of merge conflicts, since the author will become unresponsive for a while
+
+***
+## Meeting Notes 2021-03-18
+Note-taker: Lars Hummelgren
+
+https://github.com/miking-lang/miking/pull/279 
+* @Gizem Caylak will create issue on lexer bug found while testing
+* Add more corner-case tests, at least one with nested records
+* Then we like
+https://github.com/miking-lang/miking/pull/280 
+* Handle file permission problems
+* Then we like
+https://github.com/miking-lang/miking/pull/281
+* Remove commented-out print for passed tests
+* Then we like
+**Compilation tasks**
+* Adding builtins to mexpr/builtins.mc: David
+Add, but comment out intrinsics that are not supported
+Urgent push
+* Hook up the utest translator to src/main/run.mc and src/main/compile.mc
+mi run --test, mi compile --test, no mi test
+* Support more types in the utest translator
+* Add more intrinsics to the compilation
+* Script to list and run tests on all files (one for run and one for compile)
+Added points:
+* Translation of references to tensors & compile rank 0 tensors to OCaml references
+* Micro-benchmark test of OCaml compilation
+
+
+***
+## Meeting Notes 2021-03-22
+Note-taker: Gizem Caylak
+
+Pull requests
+* Linnea: https://github.com/miking-lang/miking/pull/284
+We liked, merge
+* Linnea: https://github.com/miking-lang/miking/pull/285
+We liked, merge 
+* Lars: https://github.com/miking-lang/miking/pull/286
+We liked, merge
+* Lars: https://github.com/miking-lang/miking/pull/288
+Contact David when you are done. Then we liked.
+* Gizem: https://github.com/miking-lang/miking/pull/287
+We liked, merge
+
+Order: First Linnea’s PRs should be merged before Lars’s.
+
+Discussion points
+
+* @Lars Hummelgren: There is a self-reference problem in all standard library files that include other standard library files (this includes almost all of them). I have not been able to figure out how to solve this, but maybe I’m just doing something wrong here. For example, when trying to compile stdlib/option.mc I get the following error message: FILE "stdlib/option.mc" 1:0-1:17 ERROR: File exists both locally and in standard library: stdlib/bool.mc.
+* @Lars Hummelgren: Type annotations of intrinsics do not work properly for programs that have been parsed using the boot parser, which may cause utest generation to fail (as it now requires types). This is because no environment is passed to the typeAnnot function to map intrinsic names to their AST nodes.
+* @Gizem Caylak TmUtests do not have a using term in the standard library. This is supported by the boot-parser on the OCaml side, so we need to update the TmUtest AST node to include a using term and update the boot-parser on the MCore side to make use of all given information.
+@Gizem Caylak Tests in stdlib/math.mc depend on a default comparison function for floats - there’s probably other places as well. I think tests on floats should be required to use an explicit comparison function. Perhaps we should provide a default one which takes an epsilon and two floats?
+* @Gizem Caylak The type signature of not in stdlib/bool.mc is inconsistent, as is reported by the type annotator. Its type is Bool -> Bool, but it is annotated as Bool -> Bool -> Bool.
+* @Lars Hummelgren : The compiler (src/main/compile.mi) currently places output files in the same directory as the source file, but I suppose it should be placed in the current working directory.
+Not assigned: Add support for more types in the utest translator.
+* @Oscar Eriksson: Translation of references to tensors & compile rank 0 tensors to OCaml references
+* @Linnea Ingmar Micro-benchmark test of OCaml compilation
+
+***
+## Meeting Notes 2021-03-23
+Note-taker: Daniel Lundén
+
+Pull Requests (miking)
+- https://github.com/miking-lang/miking/pull/289. We like, merge.
+- https://github.com/miking-lang/miking/pull/290. We like, merge.
+- https://github.com/miking-lang/miking/pull/291. We like, merge. (EDIT)
+- https://github.com/miking-lang/miking/pull/292. Includes 289, contact Lars before. We like, merge.
+- https://github.com/miking-lang/miking/pull/294. Add tyConst or similar to ast.mc, remove constant types in builtins, and tweak type-annot-mc accordingly. We then like, merge.
+- https://github.com/miking-lang/miking/pull/293. We like, merge.
+Pull Requests (ocaml2mcore)
+- https://github.com/miking-lang/ocaml2mcore/pull/1. We like, merge.
+Pull Requests (ocaml-multicore)
+- https://github.com/miking-lang/ocaml-multicore/pull/1. Make @Linnea Ingmar maintainer of this fork. We like, merge.
+Pull Requests (miking-benchmarks)
+- https://github.com/miking-lang/miking-benchmarks/pull/3. We like, merge.
+Meeting on Thursday is cancelled. We'll have unofficial meetings as needed.
+
+***
+## Meeting Notes 2021-03-25
+Note-taker: Linnea Ingmar
+
+miking:
+- #296 https://github.com/miking-lang/miking/pull/296: we like
+- #299 https://github.com/miking-lang/miking/pull/299: we like
+- #297 https://github.com/miking-lang/miking/pull/297: we like
+- #294 https://github.com/miking-lang/miking/pull/298: we like
+ocaml2mcore:
+- #2: https://github.com/miking-lang/ocaml2mcore/pull/2 we like
+miking-benchmarks:
+- #5 https://github.com/miking-lang/miking-benchmarks/pull/5: we like
+discussion
+- Fibonacci benchmark was really slow, we found that (<) was compiled into a
+  generic caml_lessthan, not int less-than. Solution is to type annotate (<)
+  with int -> int -> bool. Possibly other primitives need to be type annotated.
+Next steps for compiler
+- type annotate intrinsics: Lars
+- more benchmarks: Linnea
+  - constructors, e.g. binary tree
+- Compile/run file after file, focus on compile: Lars
+- utest translation of constructors: ?
+
+***
+## Meeting Notes 2021-03-29
+Note-taker: Daniel Lundén
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/307. We like, merge.
+- https://github.com/miking-lang/miking/pull/308. We like, merge.
+- https://github.com/miking-lang/miking/pull/309. Add test case, then we like, merge.
+- https://github.com/miking-lang/miking/pull/302. We should keep sh, and instead fix the script. Oscar will take a look at it.
+- https://github.com/miking-lang/miking/pull/304. We like, merge.
+- https://github.com/miking-lang/miking/pull/303. Change prelude.mc to common.mc. Merge after 308.
+- https://github.com/miking-lang/miking/pull/306. Discuss a bit more, and bring it up tomorrow again.
+
+***
+## Meeting Notes 2021-03-30
+Note-taker: Lars Hummelgren
+
+**Pull requests**
+Gizem
+* https://github.com/miking-lang/miking/pull/306 We like now, merge
+* https://github.com/miking-lang/miking/pull/311 We like, merge
+Lars
+* https://github.com/miking-lang/miking/pull/312 We like, merge
+* https://github.com/miking-lang/miking/pull/315 We like, merge
+Linnea
+* https://github.com/miking-lang/miking-benchmarks/pull/6 We like, merge
+* https://github.com/miking-lang/ocaml2mcore/pull/3 We like, merge
+* https://github.com/miking-lang/miking/pull/313 We like, merge
+* https://github.com/miking-lang/miking/pull/314 Add info to generated types, add dprint & error constants to boot-parser. Then we like, merge
+**Discussions**
+* Extra meeting tomorrow afternoon to discuss compilation
+
+***
+## Meeting Notes 2021-04-01
+Note-taker: Oscar Eriksson
+
+* PRs
+** https://github.com/miking-lang/miking/pull/320
+   Recursive unwraping of types, then we like merge (as soon as possible).
+** https://github.com/miking-lang/miking/pull/321
+   Run benchmarks before and after so see if we can observe any change in performance, then we like, merge.
+** https://github.com/miking-lang/miking-benchmarks/pull/7
+   Change so that all implementations use the same pivot element, then we like, merge.
+** https://github.com/miking-lang/miking/pull/316
+   Wait and try with sids instead of direct string comparisons.
+* Discussion
+  Make test scripts run in parallel (dlunde)
+
+***
+## Meeting Notes 2021-04-06
+Note-taker: Gizem Caylak
+
+**Pull Requests**
+Daniel: Naive parallel make and tests https://github.com/miking-lang/miking/pull/322
+* We liked, merge
+Lars: Pass more compilation tests https://github.com/miking-lang/miking/pull/323
+* We liked, merge
+Lars: Fix inconsistent constructor applications https://github.com/miking-lang/miking/pull/326
+* We liked, merge
+Linnea: Don’t generate OCaml code for empty variant types https://github.com/miking-lang/miking/pull/316
+* We liked, merge. 
+Linnea: Catch exception from error in generated OCaml code https://github.com/miking-lang/miking/pull/321
+* We liked, merge
+Linnea: Improve variant compilation and start of compilation of lists https://github.com/miking-lang/ocaml2mcore/pull/4
+* We liked, merge
+Oscar: Add tensors to run-all.sh https://github.com/miking-lang/miking/pull/327
+* We liked, merge
+David: Keyword maker https://github.com/miking-lang/miking/pull/328
+* Add header pattern then we liked, merge
+Anders: https://github.com/miking-lang/miking/pull/325
+* We liked, merge
+
+:point_down:Merge order for some PRs: 
+
+First
+* Daniel https://github.com/miking-lang/miking/pull/322
+* Linnea https://github.com/miking-lang/miking/pull/316
+* Linnea  https://github.com/miking-lang/miking/pull/321
+
+Then Lars’s PRs
+https://github.com/miking-lang/miking/pull/323
+https://github.com/miking-lang/miking/pull/326
+
+TODO 
+* @Daniel Lundén Add string map 
+* Decision points:
+Primitive tensor type: @Oscar Eriksson’s proposal bracket syntax, Tensor[Type], is accepted [maybe do a big refactoring later for prefix version in general].
+
+***
+## Meeting Notes 2021-04-08
+Note-taker: Linnea Ingmar
+
+PRs
+- https://github.com/miking-lang/miking/pull/329 We like, merge.
+- https://github.com/miking-lang/miking-benchmarks/pull/8 We like, merge.
+- https://github.com/miking-lang/ocaml2mcore/pull/5 We like, merge.
+- https://github.com/miking-lang/ocaml-multicore/pull/4 Linnea will merge.
+- https://github.com/miking-lang/miking/pull/330 We like, merge.
+Compiler tasks
+- Scan for use, remove fragments that are not used: Linnea
+- Use aliases for Obj.obj and Obj.repr?
+- Dead code elimination. Look at symbols. Remove lets (including recursive
+  lets) that have lambda in the rhs. lets that are not lambdas need to be kept
+  because of side-effects: David
+- Look at if we can shorten pattern compilation
+  - First step: Create small programs and understand what is happening. Meeting
+    Friday 13 to discuss: Oscar
+  - Record projection: is it a problem? Does it produce a lot of code? If so,
+  can we special case it in the compilation to reduce the amount of produced
+  code?
+- Add flag for compact pretty printing (remove whitespace)
+- Investigate Ropes performance, look for unnecessary copying. Add micro
+  benchmarks to miking-benchmarks.
+Note
+- Extra meeting tomorrow Friday at 13
+
+***
+## Meeting Notes 2021-04-13
+Note-taker: Daniel Lundén
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/331. Oscar updates some option documentation. Then we like, merge.
+- https://github.com/miking-lang/miking/pull/333. Add flag for turning on/off the optimization. Then we like, merge.
+- https://github.com/miking-lang/miking/pull/335. Linnea needs to check some things. Then Lars will review, and we can then merge.
+- https://github.com/miking-lang/miking/pull/334. Wait with merging until dead code elimination PR is merged.
+Discussion
+- We decided to refactor the boot lexer to directly add constants in the AST. Also, we should add a check after parsing to ensure constants are always fully applied. This will be helpful when compiling and when doing static analysis. We will not refactor the delta function in boot and the interpreter for now, since this does not affect compilation. We should later discuss if we should also have a different syntax for intrinsics. David will take responsibility for implementing the above.
+
+***
+## Meeting Notes 2021-04-15
+Note-taker: Lars Hummelgren
+
+Pull Requests
+* https://github.com/miking-lang/miking/pull/338 Add tensor as a keyword without square bracket. Then we like, merge
+* https://github.com/miking-lang/miking/pull/339 Fix naming of temp dir. Then we like, merge
+* https://github.com/miking-lang/miking/pull/340 We like, merge
+* https://github.com/miking-lang/miking/pull/341 Continue working on PR then we like, merge
+
+***
+## Meeting Notes 2021-04-19
+Note-taker: Oscar Eriksson
+
+* PRs
+** https://github.com/miking-lang/miking/pull/343
+   Remove symbolize and reduce in eval, then hurray! We like merge!
+** https://github.com/miking-lang/miking/pull/342
+   Test if we can always omit obj wrapping of array elements, then we like
+   merge!
+* FFI
+  We decided on a syntax for defining external functions as
+  `external name : ty in`
+  These should not be curried and will replace intrinsics eventually.
+  Oscar will implement this in the parser. We want a one to many mapping
+  between these names and implementations (with different signatures), where
+  the choice of implementation is made in a clever way during compilation. A
+  mapping between the name defined in MCore and names, as well as signatures,
+  in the implementation should be given as meta-data in some way and form.
+
+***
+## Meeting Notes 2021-04-20
+Note-taker: Daniel Lundén
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/344. We like. David will investigate an issue, then merge.
+- https://github.com/miking-lang/miking/pull/345. We like, merge.
+- https://github.com/miking-lang/miking-dppl/pull/20. We like, merge.
+- https://github.com/miking-lang/miking-dppl/pull/21. We like, ping Daniel after merge of #20 to fix conflicts before merge.
+
+***
+## Meeting Notes 2021-04-22
+Note-taker: Linnea Ingmar
+
+PRs
+- https://github.com/miking-lang/miking/pull/346. We like, merge.
+- https://github.com/miking-lang/miking/pull/348. We like, merge.
+- https://github.com/miking-lang/miking/pull/350. We like, merge.
+- https://github.com/miking-lang/miking/pull/349. We like, merge.
+- https://github.com/miking-lang/miking/pull/347. We like, merge.
+- https://github.com/miking-lang/miking/pull/351. We like after some minor changes. Merge after Oscar’s PR.
+
+Discussion about how to improve compilation speed and code size. Lars will
+investigate.
+
+***
+## Meeting Notes 2021-04-27
+Note-taker: Lars Hummelgren
+
+Pull Requests
+
+https://github.com/miking-lang/miking-benchmarks/pull/9 We like, merge after PR 353
+
+https://github.com/miking-lang/ocaml2mcore/pull/6 We like, merge after PR 353
+
+https://github.com/miking-lang/miking/pull/352 We like, merge
+
+https://github.com/miking-lang/miking/pull/353
+* Remove test command, then we like, merge
+* @Daniel Lundén will create issue discussing how others handle command-line arguments
+
+https://github.com/miking-lang/miking/pull/354 We like, merge
+
+https://github.com/miking-lang/miking/pull/356
+* Compiled version of compiler gets segmentation fault
+* We like, merge after solving this & passing all tests
+
+***
+## Meeting Notes 2021-04-29
+Note-taker: Gizem Caylak
+
+Pull Requests
+* Oscar: https://github.com/miking-lang/miking/pull/359
+  - We liked, merge
+* Gizem: https://github.com/miking-lang/miking-dppl/pull/22
+  - After Daniel’s PR #23 is merged and Gizem, pings then merge.
+* Daniel: https://github.com/miking-lang/miking/pull/360
+  - We liked, merge
+* Daniel: https://github.com/miking-lang/miking-dppl/pull/23
+  - We liked, merge after Daniel pings.
+* Linnea: https://github.com/miking-lang/miking-benchmarks/pull/10
+  - We liked, merge
+* Linnea: https://github.com/miking-lang/ocaml2mcore/pull/7
+  - We liked, merge 
+
+***
+## Meeting Notes 2021-05-04
+Note-taker: Gizem Caylak
+
+Pull Requests
+* Daniel: https://github.com/miking-lang/miking/pull/361
+  - Remove the sundials tests from Makefile + Lars will test it, then we liked, merge
+* Viktor: https://github.com/miking-lang/miking/pull/362
+  - We liked, merge
+* Gizem: https://github.com/miking-lang/miking-dppl/pull/24
+  - We liked, merge
+* Daniel: https://github.com/miking-lang/miking-dppl/pull/25
+  - We liked, merge 
+
+***
+## Meeting Notes 2021-05-06
+Note-taker: Oscar Eriksson
+
+* PRs
+** https://github.com/miking-lang/miking/pull/366
+   Remove unnecessary type annotations (ping david), then we like, merge!
+** https://github.com/miking-lang/miking/pull/365
+   We like, merge!
+** https://github.com/miking-lang/miking/pull/364
+   We like, merge!
+** https://github.com/miking-lang/miking-dppl/pull/29
+   We like, merge!
+** https://github.com/miking-lang/miking-dppl/pull/28
+   We like, merge!
+** https://github.com/miking-lang/miking-benchmarks/pull/11
+   Remove empty file (ping david), then we like, merge!
+
+***
+## Meeting Notes 2021-05-11
+Note-taker: Linnea Ingmar
+
+PRs
+- https://github.com/miking-lang/miking/pull/369, we like (merge before 368).
+- https://github.com/miking-lang/miking/pull/368, Oscar writes small section in README, then we like.
+- https://github.com/miking-lang/ocaml-multicore/pull/6, we like.
+- https://github.com/miking-lang/miking-benchmarks/pull/12, Daniel updates the README, then we like.
+- https://github.com/miking-lang/miking/pull/370, we like.
+- https://github.com/miking-lang/miking/pull/371, we like.
+- https://github.com/miking-lang/miking-dppl/pull/30, we like. 
+
+
+***
+## Meeting Notes 2021-05-18
+Note-taker: Linnea Ingmar
+
+PRs
+- https://github.com/miking-lang/miking/pull/372. More people should try it out
+and comment in the PR, then we like.
+- https://github.com/miking-lang/miking/pull/375. We like.
+- https://github.com/miking-lang/miking-benchmarks/pull/13. We like.
+- https://github.com/miking-lang/miking/pull/376. Lars will run the
+  micro-benchmarks using switches with/without `flambda`. We like.
+
+Discussions
+- Rest of the meeting notes should be moved to GitHub (Linnea will finish)
+- Daniel will reverse the order after they're migrated
+- `make test` is not defined, we will edit the README (Oscar)
