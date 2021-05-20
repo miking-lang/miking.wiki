@@ -1,4 +1,18 @@
 ***
+## Meeting Notes 2021-05-20
+Note-taker: Lars Hummelgren
+
+Pull Requests
+* https://github.com/miking-lang/miking-dppl/pull/33 We like
+* https://github.com/miking-lang/miking-benchmarks/pull/14 We like
+
+Discussions
+* Linnea will ask multicore OCaml about stack overflow error in multicore+flambda switch.
+* We will use the `multicore` switch as the default OCaml compiler. Linnea will update README accordingly.
+* When to use `ast-builder`. Conclusions: avoid using it when info field should be preserved.
+* Lars will create an issue on the performance of the compiled interpreter.
+
+***
 ## Meeting Notes 2021-05-18
 Note-taker: Linnea Ingmar
 
