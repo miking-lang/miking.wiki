@@ -1,4 +1,16 @@
 ***
+## Meeting Notes 2021-05-25
+Note-taker: Oscar Eriksson
+
+Pull Requests
+- https://github.com/miking-lang/miking/pull/380, we like, merge
+- https://github.com/miking-lang/miking/pull/372, @Oscar test on UBUNTU 20.04, @Lars test ocamlformat installation, then we like
+merge.
+- https://github.com/miking-lang/miking/pull/381, we like, merge
+- https://github.com/miking-lang/miking/pull/382, we like, merge
+- https://github.com/miking-lang/miking-dppl/pull/35, change to PR, then we like, merge
+
+***
 ## Meeting Notes 2021-05-20
 Note-taker: Lars Hummelgren
 
