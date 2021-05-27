@@ -1,4 +1,17 @@
 ***
+## Meeting Notes 2021-05-28
+Note-taker: Linnea Ingmar
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/386. Maybe over-engineered solution but we like, merge.
+- https://github.com/miking-lang/miking/pull/387. We like, merge.
+- https://github.com/miking-lang/miking-dppl/pull/37. We like, merge.
+- https://github.com/miking-lang/miking-benchmarks/pull/16. We like, merge.
+- https://github.com/miking-lang/miking-benchmarks/pull/17. We like, merge.
+- https://github.com/miking-lang/miking/pull/388. Draft. Should use external functions for multicore instead since sundials does not work with multicore switch
+- https://github.com/miking-lang/miking/pull/389. Draft. Linnea will present benchmarking numbers next time.
+
+***
 ## Meeting Notes 2021-05-25
 Note-taker: Oscar Eriksson
 
