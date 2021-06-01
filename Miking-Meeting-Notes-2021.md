@@ -1,4 +1,20 @@
 ***
+## Meeting Notes 2021-06-01
+Note-taker: Gizem Caylak
+
+**Pull requests**
+- Linnea: https://github.com/miking-lang/miking/pull/388
+    - We liked, but @Linnea will make changes in `thread.ext-ocaml.mc` and @Oscar will test it, then ping David
+- Linnea: https://github.com/miking-lang/miking/pull/389 
+    - We liked, but Linnea will add `fold` and `mapi` and add evaluate, then merge.
+- Daniel: https://github.com/miking-lang/miking/pull/394
+    -  Rename `maptoSeq` and `mapFromSeq`, then we liked and merge.
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/38
+    - We liked, merge.
+- Oscar: https://github.com/miking-lang/miking/pull/392
+    - Oscar will remove the extra things (which Linnea will add in her PR) then we liked and merge.
+
+***
 ## Meeting Notes 2021-05-28
 Note-taker: Linnea Ingmar
 
