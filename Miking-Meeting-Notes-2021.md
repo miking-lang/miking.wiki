@@ -1,4 +1,17 @@
 ***
+## Meeting Notes 2021-06-03
+Note-taker: Daniel Lundén
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/393: We may want to keep the direct implementations of `smap` and `sfold` if they result in better performance. David will discuss this with Viktor. After this, we like, merge.
+- https://github.com/miking-lang/miking/pull/395: We like, merge.
+- https://github.com/miking-lang/miking/pull/396: We like, merge.
+- https://github.com/miking-lang/miking-dppl/pull/39: We like, merge.
+- https://github.com/miking-lang/miking-benchmarks/pull/18: We like, merge.
+- https://github.com/miking-lang/miking/pull/397: We like, *merge this first (fixes tests currently failing in develop)*
+- https://github.com/miking-lang/miking/pull/398: We like, merge.
+
+***
 ## Meeting Notes 2021-06-01
 Note-taker: Gizem Caylak
 
