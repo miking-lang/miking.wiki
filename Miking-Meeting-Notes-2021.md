@@ -1,4 +1,16 @@
 ***
+## Meeting Notes 2021-06-15
+Note-taker: Lars Hummelgren
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/402. We like, but Linnea will create issue on `foldl`/`foldr` workarounds.
+- https://github.com/miking-lang/miking/pull/399. We like, merge.
+- https://github.com/miking-lang/miking/pull/393. We like, merge.
+- https://github.com/miking-lang/miking/pull/403. We like, merge.
+- https://github.com/miking-lang/miking/pull/400. We like, merge.
+- https://github.com/miking-lang/miking/pull/404. We like. Add test cases to show how it works, then ping David.
+
+***
 ## Meeting Notes 2021-06-15 (separate PPL paper meeting)
 Note-taker: Daniel Lundén
 
