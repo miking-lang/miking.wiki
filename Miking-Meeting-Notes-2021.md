@@ -1,4 +1,13 @@
 ***
+## Meeting Notes 2021-06-15 (separate PPL paper meeting)
+Note-taker: Daniel Lundén
+
+**Pull requests**
+- https://github.com/miking-lang/miking-dppl/pull/40. We like, merge.
+- https://github.com/miking-lang/miking-dppl/pull/27. Viktor (Senderov) updates description, and moves phylogenetic models to `miking-benchmarks` (leave an example CRBD model and things we're not benchmarking), then ping David.
+
+
+***
 ## Meeting Notes 2021-06-03
 Note-taker: Daniel Lundén
 
