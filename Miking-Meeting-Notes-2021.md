@@ -1,4 +1,15 @@
 ***
+## Meeting Notes 2021-06-17
+Note-taker: Daniel Lundén
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/408. We like, but tests must pass before we merge. Lars will test in addition to David.
+- https://github.com/miking-lang/miking-dppl/pull/42. We like. Fix print, then ping David for merge.
+- Merge https://github.com/miking-lang/miking/pull/400 and https://github.com/miking-lang/miking/pull/404 (from previous meeting).
+- https://github.com/miking-lang/miking/pull/409. We like, merge after 400 and 404.
+
+
+***
 ## Meeting Notes 2021-06-15
 Note-taker: Lars Hummelgren
 
