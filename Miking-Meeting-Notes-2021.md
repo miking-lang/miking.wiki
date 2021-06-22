@@ -1,4 +1,21 @@
 ***
+## Meeting Notes 2021-06-22
+Note-taker: Gizem Caylak
+
+**Pull requests**
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/43
+  - After removing `crbd` files under model, we liked and ping David.
+- Viktor: https://github.com/miking-lang/miking-dppl/pull/27
+  - We liked, merge.
+  - @Daniel and @Viktor Create an issue on miking-dppl 
+- Viktor: https://github.com/miking-lang/miking-benchmarks/pull/20
+  - Working progress. 
+  - @Daniel: Create an issue for JSON support (or another format that can handle big data)
+  - @Daniel: Create an issue on handling saving experiment in case of crash
+  - @Daniel: Create an issue on giving parameters, options, as lists in toml [app]
+
+
+***
 ## Meeting Notes 2021-06-17
 Note-taker: Daniel Lundén
 
