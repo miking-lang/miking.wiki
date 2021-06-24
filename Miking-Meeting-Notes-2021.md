@@ -1,4 +1,13 @@
 ***
+## Meeting Notes 2021-06-24
+Note-taker: Daniel Lundén
+
+**Pull requests**
+- https://github.com/miking-lang/miking-dppl/pull/45. We like, merge.
+- https://github.com/miking-lang/miking/pull/411. Remove fprint functions and put flush in printLn. Then we like, merge.
+
+
+***
 ## Meeting Notes 2021-06-22
 Note-taker: Gizem Caylak
 
