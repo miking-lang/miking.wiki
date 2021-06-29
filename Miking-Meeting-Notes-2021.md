@@ -1,4 +1,21 @@
 ***
+## Meeting Notes 2021-06-29
+Note-taker: Oscar Eriksson
+
+**Pull requests**
+
+- https://github.com/miking-lang/miking/pull/412. Document complexity and which data structure it is optimized for, then we like, merge.
+
+**Miking Meetings during the summer**
+
+- Last meeting for the summer on Thursday. Meetings resume w31.
+- Emergency contact via phone during vacation.
+
+**Tip from vipa**
+
+Stacked git https://stacked-git.github.io/ to handle multiple patches.
+
+***
 ## Meeting Notes 2021-06-24
 Note-taker: Daniel Lundén
 
