@@ -1,4 +1,19 @@
 ***
+## Meeting Notes 2021-07-01
+Note-taker: Lars Hummelgren
+
+**Pull requests**
+
+- https://github.com/miking-lang/miking/pull/414. We like 
+- https://github.com/miking-lang/miking-benchmarks/pull/25
+  - Rewrite absolute paths to relative paths
+  - Rebase and send message to David on Slack
+  - Make a separate PR with installation instructions
+
+**Discussion**
+- Should have a meeting in the future to discuss a common way to set up benchmarks.
+
+***
 ## Meeting Notes 2021-06-29
 Note-taker: Oscar Eriksson
 
