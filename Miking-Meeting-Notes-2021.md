@@ -1,4 +1,30 @@
 ***
+## Meeting Notes 2021-08-05
+Note-taker: Viktor Palmkvist
+
+**Pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/416
+  - We mostly like, but we'd like to switch the constructor-index function to an intrinsic
+  - `constructorTag : a -> Int`. We provide (only) the following guarantees:
+    - Two terms which are applications of the same constructor will produce the same tag.
+    - Two terms _in the same type_ which are applications of different constructors will produce _different_ tags.
+    
+    Applying the intrinsic to another kind of value will produce an unspecified int (perhaps `0`, perhaps not). Implementation likely goes via `Obj.tag` in OCaml, and via the constructor's symbol in `boot`
+- Linnea: https://github.com/miking-lang/miking/pull/415
+  - We like
+- Oscar: https://github.com/miking-lang/miking/pull/417
+  - Included in #418
+- Oscar: https://github.com/miking-lang/miking/pull/418
+  - We like, but explicitly test the mutability around tensor transposition
+- Oscar: https://github.com/miking-lang/miking/pull/419
+  - We like
+
+**Discussion**
+- We discussed #230
+  - `then` does not work as a separator between guards in LR(1)
+  - Viktor will look into how it would work to put something like guards inside patterns, whereby `match` would have the form `match <Pat> then <Expr> else <Expr>`, and the value to be matched is specified inside the pattern. Questions include syntax and scoping.
+
+***
 ## Meeting Notes 2021-07-01
 Note-taker: Lars Hummelgren
 
