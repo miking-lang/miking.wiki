@@ -16,7 +16,7 @@ PRs
 Discussion
   - Look through and document complexities of all sequence
     representations. Linnea, Lars and Viktor volunteered to have a session.
-  - Possible syntax for a `never`-match: `match a with (x, y) in ...`
+  - Possible syntactic sugar: instead of `match a with (x, y) then ... else never` write `match a with (x, y) in ...`
   - Problem with multicore switch, Batteries does not compile
     - Task: try to remove Batteries as a dependency (Linnea will start investigate)
 
