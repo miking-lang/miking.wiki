@@ -1,4 +1,29 @@
 ***
+## Meeting Notes 2021-08-17
+Note-taker: Linnea Ingmar
+
+PRs
+* https://github.com/miking-lang/miking/pull/421
+  - We like
+* https://github.com/miking-lang/miking/pull/423
+  - We like
+  - We will not add to `make test-all` but should be tested automatically.
+  - Indicates that there might be a problem with `MSeq` indirection.
+  - We should double check complexities in Rope implementation. E.g., `tail` is linear.
+* https://github.com/miking-lang/miking/pull/424
+  - We like
+
+Discussion
+  - Look through and document complexities of all sequence
+    representations. Linnea, Lars and Viktor volunteered to have a session.
+  - Possible syntax for a `never`-match: `match a with (x, y) in ...`
+  - Problem with multicore switch, Batteries does not compile
+    - Task: try to remove Batteries as a dependency (Linnea will start investigate)
+
+Next: Viktor presents possible syntax for match guards
+
+
+***
 ## Meeting Notes 2021-08-05
 Note-taker: Viktor Palmkvist
 
