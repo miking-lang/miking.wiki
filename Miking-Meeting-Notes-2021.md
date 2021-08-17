@@ -11,7 +11,7 @@ PRs
   - Indicates that there might be a problem with `MSeq` indirection.
   - We should double check complexities in Rope implementation. E.g., `tail` is linear.
 * https://github.com/miking-lang/miking/pull/424
-  - We like
+  - We like, ping Daniel when 421 has been merged.
 
 Discussion
   - Look through and document complexities of all sequence
