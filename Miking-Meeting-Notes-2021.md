@@ -1,4 +1,18 @@
 ***
+## Meeting Notes 2021-08-19
+Note-taker: Daniel Lundén
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/425. We like, merge.
+- https://github.com/miking-lang/miking/pull/426. We like, merge.
+
+**Discussion**
+- We discussed nested pattern guards. Viktor's idea is interesting, but requires further consideration due to the possibly quite severe changes required. We will let this sit for a while, and return to it at some later point (since it is not directly required by anyone).
+
+**Notes**
+- David checks dependency issue with Python for multicore, and updates README directly if necessary.
+
+***
 ## Meeting Notes 2021-08-17
 Note-taker: Linnea Ingmar
 
