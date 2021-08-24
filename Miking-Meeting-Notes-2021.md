@@ -1,4 +1,21 @@
 ***
+## Meeting Notes 2021-08-24
+Note-taker: Oscar Eriksson
+
+### PRs
+- https://github.com/miking-lang/miking-dppl/pull/47. We like, merge after addressing dlunde's comments.
+- https://github.com/miking-lang/miking-dppl/pull/48. We like, merge.
+- https://github.com/miking-lang/miking/pull/427. We like, merge.
+- https://github.com/miking-lang/miking/pull/429. We like, merge.
+- https://github.com/miking-lang/miking/pull/430. We like, merge.
+- https://github.com/miking-lang/miking/pull/428. We like, merge.
+
+### Discussion
+- @larshum will remove the bigarray part of rope interface in a easy to find PR (for future reference).
+- @vipa or @larshum adds additional rope implementation that slices better.
+- A thing to think on further down the line. Should we separate flattening of ropes from its operations.
+
+***
 ## Meeting Notes 2021-08-19
 Note-taker: Daniel Lundén
 
