@@ -1,19 +1,19 @@
 ***
-## Meeting Notes 2021-08-24
-Note-taker: Oscar Eriksson
+## Meeting Notes 2021-08-26
+Note-taker: Viktor Palmkvist
 
 ### PRs
-- https://github.com/miking-lang/miking-dppl/pull/47. We like, merge after addressing dlunde's comments.
-- https://github.com/miking-lang/miking-dppl/pull/48. We like, merge.
-- https://github.com/miking-lang/miking/pull/427. We like, merge.
-- https://github.com/miking-lang/miking/pull/429. We like, merge.
-- https://github.com/miking-lang/miking/pull/430. We like, merge.
-- https://github.com/miking-lang/miking/pull/428. We like, merge.
+- Daniel: https://github.com/miking-lang/miking/pull/433
+  - We like
+- Joey: https://github.com/miking-lang/miking-dppl/pull/49
+  - We like
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/50
+  - We like
+- Lars: https://github.com/miking-lang/miking/pull/431
+  - We like
+- Lars: https://github.com/miking-lang/miking/pull/432
+  - We would like some more performance experiments, to figure out why it's a few seconds slower in the first step of bootstrapping
 
-### Discussion
-- @larshum will remove the bigarray part of rope interface in a easy to find PR (for future reference).
-- @vipa or @larshum adds additional rope implementation that slices better.
-- A thing to think on further down the line. Should we separate flattening of ropes from its operations.
 
 ***
 ## Meeting Notes 2021-08-19
