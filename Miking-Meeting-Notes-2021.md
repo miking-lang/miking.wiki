@@ -59,6 +59,8 @@ PRs
   - We should double check complexities in Rope implementation. E.g., `tail` is linear.
 * https://github.com/miking-lang/miking/pull/424
   - We like, ping Daniel when 421 has been merged.
+* https://github.com/miking-lang/miking/pull/422
+  - We like
 
 Discussion
   - Look through and document complexities of all sequence
