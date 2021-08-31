@@ -1,4 +1,21 @@
 ***
+## Meeting Notes 2021-08-31
+Note-taker: Lars Hummelgren
+
+### PRs
+- Daniel: https://github.com/miking-lang/miking/pull/435
+  - We like
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/51
+  - We like
+- Lars: https://github.com/miking-lang/miking/pull/432
+  - Backtrack to simpler slice version, then ping David
+
+### Discussion
+- Oscar will replace broken link to batteries externals file in README with more pedagogical example, and update copyright year to 2021.
+- Anders will go through README to replace broken links and clarify text.
+- David will create `MikingDAE` repo under Miking organization, Oscar will add DAE solver in PR.
+
+***
 ## Meeting Notes 2021-08-26
 Note-taker: Viktor Palmkvist
 
