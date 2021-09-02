@@ -1,4 +1,30 @@
 ***
+## Meeting Notes 2021-09-02
+Note-taker: Gizem Caylak
+
+### PRs
+- Lars: https://github.com/miking-lang/miking/pull/436
+  - We liked, merge.
+- Lars: https://github.com/miking-lang/miking/pull/437
+  - After these fixes we liked: Remove the possibility of doing tail call, only instrument top-level function, currying [partial application], detailed documentation.
+- Linnea: https://github.com/miking-lang/miking/pull/438
+  - We liked, merge.
+- Oscar: https://github.com/miking-lang/miking/pull/439
+  - Update the license date at the bottom of the `README.md` file, then we liked, merge. 
+- Oscar: https://github.com/miking-lang/miking-dae/pull/1 
+  - We liked, merge.
+
+### Discussion
+- Issues that should be closed:
+  - https://github.com/miking-lang/miking/issues/35
+  - https://github.com/miking-lang/miking/issues/174
+  - https://github.com/miking-lang/miking/issues/187
+  - https://github.com/miking-lang/miking/issues/214
+  - https://github.com/miking-lang/miking/issues/324
+  - https://github.com/miking-lang/miking/issues/390
+- Viktor will create an issue on https://github.com/miking-lang/miking/issues/390 related to side effects not maps.
+
+***
 ## Meeting Notes 2021-08-31
 Note-taker: Lars Hummelgren
 
