@@ -1,4 +1,19 @@
 ***
+## Meeting Notes 2021-09-07
+Note-taker: Daniel Lundén
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/441. We like for now, merge. We might need a better way of handling this in the future, but it's not obvious what we should do at this point in time.
+- https://github.com/miking-lang/miking/pull/442. We like. Merge after the change to `find` (to using `foldl`) has been reverted.
+- https://github.com/miking-lang/miking/pull/443. We like. Add a bit more information regarding the various tests you can run (do not only include `test-all`, which runs an overwhelming number of tests) before merging. The intention is that `make test` should eventually run an appropriate number of tests for checking that everything has been installed correctly. Currently, `test` is an alias for `test-boot-base`.
+- https://github.com/miking-lang/miking/pull/444. We like, merge. Uncontroversial.
+- https://github.com/miking-lang/miking/pull/445. We like, merge. Uncontroversial.
+- https://github.com/miking-lang/miking/pull/446. We like, merge. Uncontroversial.
+
+**Discussion**
+- https://github.com/ocaml-multicore/ocaml-multicore/issues/639 Linnea will try to remove some obj-wrapping in the intrinsics provided to the multicore OCaml people, to assist with debugging.
+
+***
 ## Meeting Notes 2021-09-02
 Note-taker: Gizem Caylak
 
