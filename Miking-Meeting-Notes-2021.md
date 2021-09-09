@@ -11,6 +11,7 @@ Note-taker: Linnea Ingmar
 
 **Discussions**
 - Literals for negative integer and floats, to be able to pattern match on those. We think we should have that. An option is simply `-1` without a space. If we have a space, then the expression `a - 1` would be interpreted as "a minus 1" when it actually means "`a` applied to the argument minus one". Maybe we should require parentheses: `(-1)` in some cases? Then we could allow space: `(- 1)`.
+- Some of us stayed and figured out how to type the map intrinsics.
 
 ***
 ## Meeting Notes 2021-09-07
