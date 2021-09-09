@@ -1,3 +1,17 @@
+## Meeting Notes 2021-09-09
+Note-taker: Linnea Ingmar
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/447. We like the idea, but we propose decrease code duplication before merge. Also, we think David will have opinions so we should discuss at next meeting.
+- https://github.com/miking-lang/miking/pull/448. We like, after changing the name of the compiled target for the `make build-mi` rule.
+- https://github.com/miking-lang/miking-benchmarks/pull/28. We like, merge.
+- https://github.com/miking-lang/miking/pull/449. We like, merge.
+- https://github.com/miking-lang/miking/pull/450. We like, merge (includes #449).
+- https://github.com/miking-lang/miking-dae/pull/2. We like, merge.
+
+**Discussions**
+- Literals for negative integer and floats, to be able to pattern match on those. We think we should have that. An option is simply `-1` without a space. If we have a space, then the expression `a - 1` would be interpreted as "a minus 1" when it actually means "`a` applied to the argument minus one". Maybe we should require parentheses: `(-1)` in some cases? Then we could allow space: `(- 1)`.
+
 ***
 ## Meeting Notes 2021-09-07
 Note-taker: Daniel Lundén
