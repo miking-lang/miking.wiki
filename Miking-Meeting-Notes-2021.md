@@ -1,3 +1,36 @@
+## Meeting Notes 2021-14-09
+Note-taker: Gizem Caylak
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune
+
+**Pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/437 
+    - Add top-level limitation to documentation
+    - Add it to the readme.
+    - Then, we liked merge.
+- Lars: https://github.com/miking-lang/miking/pull/447   
+    - Three steps: `make` 
+    - Two steps: `make light` 
+    - Then, we liked merge.
+- Lars: https://github.com/miking-lang/miking/pull/461
+    -  Fix small things, e.g. remove commented code, then we liked merge.
+- Anders: https://github.com/miking-lang/miking/pull/448
+    - We liked, merge
+- Anders: https://github.com/miking-lang/miking/pull/458
+    - We liked, merge
+- Linnea: https://github.com/miking-lang/miking/pull/451
+    - Do not merge (try closing it)
+- Linnea: https://github.com/miking-lang/miking/pull/456
+    - We liked, merge
+- Linnea: https://github.com/miking-lang/miking/pull/457
+    - We liked, merge
+- Oscar: https://github.com/miking-lang/miking/pull/452
+    - We liked, merge
+- Oscar: https://github.com/miking-lang/miking/pull/453
+    - We liked, merge
+- David: https://github.com/miking-lang/miking/pull/453
+    - Fix on the Oscar's comment, then we liked merge
+
+***
 ## Meeting Notes 2021-09-09
 Note-taker: Linnea Ingmar
 
