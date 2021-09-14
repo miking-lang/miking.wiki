@@ -1,5 +1,6 @@
 ## Meeting Notes 2021-14-09
 Note-taker: Gizem Caylak
+
 Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune
 
 **Pull requests**
