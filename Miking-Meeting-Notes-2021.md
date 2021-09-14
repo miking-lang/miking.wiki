@@ -28,7 +28,7 @@ Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, L
     - We liked, merge
 - Oscar: https://github.com/miking-lang/miking/pull/453
     - We liked, merge
-- David: https://github.com/miking-lang/miking/pull/453
+- David: https://github.com/miking-lang/miking/pull/460
     - Fix on the Oscar's comment, then we liked merge
 
 ***
