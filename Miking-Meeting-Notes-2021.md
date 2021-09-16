@@ -1,7 +1,34 @@
-## Meeting Notes 2021-14-09
+## Meeting Notes 2021-09-16
+Note-taker: Viktor Palmkvist
+
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune, Gizem Caylak
+
+**Pull requests**
+- Oscar: https://github.com/miking-lang/miking/pull/453
+  - This may have affected non-developer related things, Oscar checks again, then pings David
+  - We like
+- Linnea: https://github.com/miking-lang/miking/pull/462
+  - The test should be moved to test-all, then we like
+
+**Discussion**
+
+Issues to be closed:
+- https://github.com/miking-lang/miking/issues/35
+- https://github.com/miking-lang/miking/issues/174
+- https://github.com/miking-lang/miking/issues/187
+- https://github.com/miking-lang/miking/issues/214
+- https://github.com/miking-lang/miking/issues/324
+- https://github.com/miking-lang/miking/issues/390
+
+Typesystem task force: https://github.com/orgs/miking-lang/projects/2
+
+We probably remove the project board, since we're not using it.
+
+
+## Meeting Notes 2021-09-14
 Note-taker: Gizem Caylak
 
-Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune, Gizem Caylak
 
 **Pull requests**
 - Lars: https://github.com/miking-lang/miking/pull/437 
