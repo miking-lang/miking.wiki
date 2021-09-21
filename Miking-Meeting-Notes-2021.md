@@ -1,3 +1,21 @@
+## Meeting Notes 2021-09-21
+Note-taker: Oscar Eriksson
+
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune, Gizem Caylak
+
+**Pull requests**
+- Viktor: https://github.com/miking-lang/miking/pull/465
+  - We like, merge before 464!
+- Lars: https://github.com/miking-lang/miking/pull/464
+  - We like, merge after 465!
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/53
+  - We like, merge!
+
+**Discussion**
+- Create an issue on the move from explicit `smap` and `sfold` implementations to `smapAccumL` (found here: https://github.com/miking-lang/miking/issues/466).
+- Daniel creates a PR fixing issues with `make lint`.
+- Create an issue on the documentation of how boot is installed (found here: https://github.com/miking-lang/miking/issues/468)
+
 ## Meeting Notes 2021-09-16
 Note-taker: Viktor Palmkvist
 
