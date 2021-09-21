@@ -10,6 +10,8 @@ Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, L
   - We like, merge after 465!
 - Gizem: https://github.com/miking-lang/miking-dppl/pull/53
   - We like, merge!
+- Daniel: https://github.com/miking-lang/miking/pull/467
+  - We like, merge!
 
 **Discussion**
 - Create an issue on the move from explicit `smap` and `sfold` implementations to `smapAccumL` (found here: https://github.com/miking-lang/miking/issues/466).
