@@ -1,7 +1,7 @@
 ## Meeting Notes 2021-09-23
 Note-taker: Gizem Caylak
 
-Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Linnea Ingmar, Daniel Lunden, Anders Agren Thune, Gizem Caylak
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Linnea Ingmar, Daniel Lundén, Anders Agren Thune, Gizem Caylak
 
 **Pull requests**
 - Anders: https://github.com/miking-lang/miking/pull/459
@@ -15,7 +15,7 @@ Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Linnea Ingmar, Dani
 ## Meeting Notes 2021-09-21
 Note-taker: Oscar Eriksson
 
-Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune, Gizem Caylak
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lundén, Anders Agren Thune, Gizem Caylak
 
 **Pull requests**
 - Viktor: https://github.com/miking-lang/miking/pull/465
@@ -35,7 +35,7 @@ Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, L
 ## Meeting Notes 2021-09-16
 Note-taker: Viktor Palmkvist
 
-Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune, Gizem Caylak
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lundén, Anders Agren Thune, Gizem Caylak
 
 **Pull requests**
 - Oscar: https://github.com/miking-lang/miking/pull/453
@@ -62,7 +62,7 @@ We probably remove the project board, since we're not using it.
 ## Meeting Notes 2021-09-14
 Note-taker: Gizem Caylak
 
-Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lunden, Anders Agren Thune, Gizem Caylak
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lundén, Anders Agren Thune, Gizem Caylak
 
 **Pull requests**
 - Lars: https://github.com/miking-lang/miking/pull/437 
