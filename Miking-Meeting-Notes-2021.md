@@ -1,3 +1,17 @@
+## Meeting Notes 2021-09-23
+Note-taker: Gizem Caylak
+
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Linnea Ingmar, Daniel Lunden, Anders Agren Thune, Gizem Caylak
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/459
+  - We liked most, but discuss further & **postpone** merging to next meeting.
+- Lars: https://github.com/miking-lang/miking/pull/470
+  - We liked, merge.
+- Linnea: https://github.com/miking-lang/miking/pull/469
+  - We liked, merge.
+
+***
 ## Meeting Notes 2021-09-21
 Note-taker: Oscar Eriksson
 
