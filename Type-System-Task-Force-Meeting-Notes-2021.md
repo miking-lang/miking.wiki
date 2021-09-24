@@ -25,6 +25,6 @@ We discussed the general goals of the type system in Miking.
 
 There are three main parts which require active work going forward.
 
-- Implementing FreezeML-style polymorphism in Miking. Primarily Viktor, Lars, and Anders will work on this.
-- Formalizing / researching row polymorphism for recursive sum types and records in combination with FreezeML. Primarily Viktor and Lars will work on this.
-- Investigating how to include dependent types (or some limited variant) to support our use cases. Primarily Lars and Oscar will work on this.
+- Implementing FreezeML-style polymorphism in Miking. Primarily Viktor, Lars, Anders, and David will work on this.
+- Formalizing / researching row polymorphism for recursive sum types and records in combination with FreezeML. Primarily Viktor, Lars and David will work on this.
+- Investigating how to include dependent types (or some limited variant focusing on indexed in tensors) to support our use cases. Primarily Oscar, Lars, and David will work on this.
