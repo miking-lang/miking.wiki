@@ -1,3 +1,37 @@
+## Meeting notes 2021-09-28
+Note-taker: Lars Hummelgren
+
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lundén, Anders Agren Thune, Gizem Caylak
+
+**Pull requests**
+- Daniel
+  - https://github.com/miking-lang/miking-dppl/pull/59
+  - https://github.com/miking-lang/miking-benchmarks/pull/29
+    - We like, but Daniel will try both PRs first and then ping David.
+- Oscar
+  - https://github.com/miking-lang/miking/pull/472
+    - The logging has non-zero overhead, so it should not be used in the compiler for now.
+    - We like, after Oscar adds note in file to not use this in the main repo.
+  - https://github.com/miking-lang/miking/pull/473
+  - https://github.com/miking-lang/miking-dae/pull/3
+    - We like
+- Lars
+  - https://github.com/miking-lang/miking/pull/474
+    - Update to return a triple containing return code, stdout and stderr, then we like
+- Anders
+  - https://github.com/miking-lang/miking/pull/475
+    - We like. Before merge, Viktor does thorough review, then Anders adds test cases and pings David.
+
+**Discussion**
+- Externals
+  - Rename `ident` to `expr` in external map
+  - Should continue discussion on syntax
+- Slack
+  - We will make the main channels public
+- Documentation
+  - Too few comments in existing code, both for individual functions and modules
+
+***
 ## Meeting Notes 2021-09-23
 Note-taker: Gizem Caylak
 
