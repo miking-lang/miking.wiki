@@ -1,4 +1,26 @@
 ## Meeting notes 2021-09-28
+Note-taker: Linnea Ingmar
+
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Linnea Ingmar, Daniel Lundén, Anders Ågren Thuné
+
+**Pull requests**
+- https://github.com/miking-lang/miking-dppl/pull/60. We like, merge.
+- https://github.com/miking-lang/miking/pull/476. We like, merge.
+
+**Discussion**
+We discussed the type checker PR (mainly syntax). Our proposal is to add the
+keyword `freeze` as the only new syntax, since everything can be expressed with
+that. If we see that the programs become too verbose we can always add more
+syntax later. But we didn't take any decision about this, it's only a proposal.
+
+Further, we think we should do "eliminator instantiation" to avoid explicitly
+having to instantiate expressions at function applications (later PR).
+
+We discussed test server setup. We need to fix some issues with the Makefile:
+- It should return non-zero exit code in case a test fails.
+- We should output the executable to something unique, so that parallel tests don't overwrite or remove each other. We should add an `-o` flag to the argument parser.
+
+## Meeting notes 2021-09-28
 Note-taker: Lars Hummelgren
 
 Participants: David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Linnea Ingmar, Daniel Lundén, Anders Agren Thune, Gizem Caylak
