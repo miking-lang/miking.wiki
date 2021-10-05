@@ -1,3 +1,18 @@
+## Meeting Notes 2021-10-05
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Viktor Palmkvist, Anders Ågren Thuné, David Broman
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/479. We like, merge.
+- https://github.com/miking-lang/miking/pull/477. We like, merge.
+- https://github.com/miking-lang/miking/pull/478. We like, merge.
+- https://github.com/miking-lang/miking/pull/475. We like, merge.
+
+**Discussion**
+- Freeze syntax discussion postponed.
+- Linnea showed OCaml code example with a performance anomaly. We suggested creating an issue in OCaml's GitHub repo for it.
+
 ## Meeting notes 2021-09-30
 Note-taker: Linnea Ingmar
 
