@@ -1,3 +1,23 @@
+## Meeting Notes 2021-10-19
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Viktor Palmkvist, Anders Ågren Thuné, David Broman, William Rågstad
+
+**Pull requests**
+- Oscar: https://github.com/miking-lang/miking/pull/480. After renaming 'withExn' to 'Exn', we like & merge.
+- David: https://github.com/miking-lang/miking/pull/481. After changing on PR reviews (ident -> expr, asyncSleep -> asyncSleepSec , tic -> tick), we like & merge.
+- Linnea: [DRAFT] https://github.com/miking-lang/miking/pull/482
+   - Create an issue on dependency on time-outs 
+   - Remove the test case with Some for timeout & fix the naming of mentioned functions.
+   - Add installation documentation in benchmarks on timeout options.
+- Linnea: https://github.com/miking-lang/miking/pull/483. We liked, merge. 
+- Linnea: [DRAFT] https://github.com/miking-lang/miking-benchmarks/pull/30. After fixing #482 and getting feedback from Daniel to test, Linnea will ping.
+- Anders: https://github.com/miking-lang/miking/pull/485. We liked, merge.
+
+**Discussion**
+- A point that will be solved by Unified Collection later: mapSize is linear.
+- test-all does not test all externals '.ext' in makefile. We should have a separate discussion on how to handle externals.
+
 ## Meeting Notes 2021-10-05
 Note-taker: Daniel Lundén
 
