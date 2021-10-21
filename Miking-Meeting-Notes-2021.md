@@ -1,3 +1,44 @@
+## Meeting Notes 2021-10-21
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Viktor Palmkvist, Anders Ågren Thuné, David Broman
+
+**Pull requests**
+- Oscar: The draft https://github.com/miking-lang/miking/pull/486. Conclusion, proceed with the proposed idea.
+
+**Discussion**
+- Freeze syntax, 
+  Options, use a special character such as `` ` `` since having a keyword, e.g. `freeze`
+  could falsely give the expression that `freeze f` is an application. On the
+  other hand we want to limit the use of special symbols in the core language.
+  
+  We vote against :
+  1. Keyword: `freeze`, e.g. `freeze x`.
+  2. Symbol: `` ` ``, e.g. `` `x`` (or other symbol, e.g. `$`).
+  3. Hashstring: `#frozen"x"`.
+
+  Result:
+  Against 1: IIII
+  Against 2: I
+  Against 3: 
+
+  Which boils down to 3.
+
+- Integer sizes,
+  We discussed how we should encode integer sizes. Broadly it boiled down to that
+  we would like to have:
+
+  an `Int` or `MachineInt` which we will guarantee that behaves correctly if its
+  below `53` bits, otherwise its undefined. Optionally you can specify the range
+  of the int, e.g. `Int<min, max>` where the range is encoded in the type system
+  and operations can change the range, e.g. `shift`. Since it is encoded in the
+  type system we can for example detect overflows statically and warn the user and
+  allow him/her to take appropriate action.
+
+  As a first step we will introduce these types only at the syntax level (syntax
+  might be different) and treat them as ordinary integers in the
+  type-checker. Lars will experiment more on the ranged types.
+
 ## Meeting Notes 2021-10-19
 Note-taker: Gizem Caylak
 
