@@ -28,7 +28,7 @@ Participants: Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Viktor Palmkvist, An
   We discussed how we should encode integer sizes. Broadly it boiled down to that
   we would like to have:
 
-  an `Int` or `MachineInt` which we will guarantee that behaves correctly if its
+  an `Int` or `MachineInt` which we will guarantee behaves correctly if its
   below `53` bits, otherwise its undefined. Optionally you can specify the range
   of the int, e.g. `Int<min, max>` where the range is encoded in the type system
   and operations can change the range, e.g. `shift`. Since it is encoded in the
