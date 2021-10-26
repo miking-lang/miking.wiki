@@ -1,3 +1,35 @@
+## Meeting Notes 2021-10-26
+Note-taker: Viktor Palmkvist
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, Gizem Caylak, Daniel Lundén, David Broman, Linnea Ingmar, Oscar Eriksson
+
+**Pull requests**
+- Daniel: https://github.com/miking-lang/miking-benchmarks/pull/31
+  - We like
+- Daniel: https://github.com/miking-lang/miking/pull/487
+  - We like
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/64
+  - We like
+- Lars: https://github.com/miking-lang/miking/pull/488
+  - We like
+- Linnea: https://github.com/miking-lang/miking-benchmarks/pull/32
+  - Change `--timeout-s` to `--timeout-sec`
+  - Maybe change `data.mc` to `types.mc`
+  - Add corresponding `make uninstall` rule
+  - Then we like
+- David: https://github.com/miking-lang/miking/pull/489
+  - Merge after 487 (and a rebase)
+  - Then we like
+- David: https://github.com/miking-lang/miking-dppl/pull/65
+  - Things have changed in the compiler so updates are needed. We're guessing that it's related to symbolization, that it doesn't run in `compileRunMCore` but it did before. We don't want `compileRunMCore` to re-symbolize, so code that uses it should make sure to get symbols right ahead of time.
+  - Merge this one last
+  - After that we like
+
+**Discussion**
+- We moved to new public channels for PRs and meetings
+- Oscar will archive the channels he created way back when
+- For next time: other channels to archive?
+
 ## Meeting Notes 2021-10-21
 Note-taker: Oscar Eriksson
 
