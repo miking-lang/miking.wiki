@@ -1,3 +1,24 @@
+## Meeting Notes 2021-10-28
+Note-taker: Lars Hummelgren
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, Gizem Caylak, Daniel Lundén, Linnea Ingmar, Oscar Eriksson, Viktor Palmkvist
+
+**Pull requests**
+- Anders
+  - https://github.com/miking-lang/miking/pull/490: We like
+- Daniel
+  - https://github.com/miking-lang/miking/pull/492: We like
+  - https://github.com/miking-lang/miking-dppl/pull/66: We like
+  - https://github.com/miking-lang/miking-benchmarks/pull/33: We like
+
+**Discussions**
+- Slack channels to rename/remove:
+  - benchmarks -> miking-benchmarks
+  - archive compiler-task-force
+  - mcore -> miking-mcore or miking-general
+  - archive hackinar
+  - For other channels, we don't know
+
 ## Meeting Notes 2021-10-26
 Note-taker: Viktor Palmkvist
 
