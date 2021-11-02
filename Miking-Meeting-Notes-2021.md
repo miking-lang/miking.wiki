@@ -1,3 +1,16 @@
+## Meeting Notes 2021-11-02
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, Lars Hummelgren, Oscar Eriksson, Gizem Caylak, Viktor Palmkvist, Anders Ågren Thuné, David Broman, Linnea Ingmar
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/493. Move some of the PR documentation to the Miking README. Then we like, merge.
+- https://github.com/miking-lang/miking/pull/494. We like, merge.
+- https://github.com/miking-lang/miking/pull/495. We like, merge.
+
+**Discussion**
+- We discussed how to improve argument parsing for `mi`. Linnea will take a look at this.
+
 ## Meeting Notes 2021-10-28
 Note-taker: Lars Hummelgren
 
