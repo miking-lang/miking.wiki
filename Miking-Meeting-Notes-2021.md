@@ -1,3 +1,14 @@
+## Meeting Notes 2021-11-04
+Note-taker: Linnea Ingmar
+
+Participants: Daniel Lundén, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Anders Ågren Thuné, David Broman, Linnea Ingmar
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/496. Everyone present liked the new syntactic sugar introduced in the PR.
+
+**Discussion**
+- We discussed the build system.
+
 ## Meeting Notes 2021-11-02
 Note-taker: Daniel Lundén
 
