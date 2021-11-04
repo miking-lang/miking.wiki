@@ -7,7 +7,12 @@ Participants: Daniel Lundén, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist,
 - https://github.com/miking-lang/miking/pull/496. Everyone present liked the new syntactic sugar introduced in the PR.
 
 **Discussion**
-- We discussed the build system.
+- We discussed the long execution time of running `make test-all`. It should be enough to run
+  ```
+  mi compile --test
+  mi run --test
+  ```
+  on all files. Also, the `boot` tests (the fast ones) in order to test that pruning of externals is correct. The rest of the tests should run nightly on a server (when we have that). Moreover, the tests in `generate.mc` can be removed. Oscar will take a look. Note: 
 
 ## Meeting Notes 2021-11-02
 Note-taker: Daniel Lundén
