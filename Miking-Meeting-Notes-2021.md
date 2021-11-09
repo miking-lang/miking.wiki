@@ -1,3 +1,19 @@
+## Meeting Notes 2021-11-09
+Note-taker: Gizem Caylak
+
+Participants: Daniel Lundén, Lars Hummelgren, Oscar Eriksson, Gizem Caylak, Anders Ågren Thuné, David Broman, Linnea Ingmar
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/499. We liked merge 
+- https://github.com/miking-lang/miking-dppl/pull/67 We liked merge 
+- https://github.com/miking-lang/miking-dppl/pull/68. David will check this.
+- https://github.com/miking-lang/miking-dppl/pull/70. We liked merge 
+
+**Discussion**
+- Name suggestions for the new computers: 
+   - Apollo 1 and 2
+- Issues to be closed: https://github.com/miking-lang/miking/wiki/Miking-Meeting-Notes-2021#meeting-notes-2021-09-16
+
 ## Meeting Notes 2021-11-04
 Note-taker: Linnea Ingmar
 
