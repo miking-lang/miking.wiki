@@ -1,3 +1,15 @@
+## Meeting Notes 2021-11-11
+Note-taker: Oscar Eriksson
+
+Participants: Daniel Lundén, Lars Hummelgren, Oscar Eriksson, Gizem Caylak, Anders Ågren Thuné, David Broman, Linnea Ingmar
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/500 We like, merge
+- https://github.com/miking-lang/miking-benchmarks/pull/34 We like, merge!
+- https://github.com/miking-lang/miking/pull/501 We like but lars will ensure that failing tests fails the action and that the action is run when we want to. Ping @david when done.
+- https://github.com/miking-lang/miking/pull/502 We like, merge!
+- https://github.com/miking-lang/miking/pull/503 Change so that errors point to term where the typecheck failed and fix the incorrect seq test, then very good we like, merge!
+
 ## Meeting Notes 2021-11-09
 Note-taker: Gizem Caylak
 
