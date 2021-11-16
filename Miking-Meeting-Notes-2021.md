@@ -1,3 +1,27 @@
+## Meeting Notes 2021-11-16
+Note-taker: Lars Hummelgren
+
+Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, Anders Ågren Thuné, David Broman, Daniel Lundén, Oscar Eriksson
+
+**Pull requests**
+- Daniel
+  - https://github.com/miking-lang/miking/pull/506
+    - We like
+  - https://github.com/miking-lang/miking-dppl/pull/71
+    - Daniel has to make some changes, will ping David afterwards
+- David
+  - https://github.com/miking-lang/miking/pull/505
+    - We like
+  - https://github.com/miking-lang/miking-dppl/pull/72
+    - We like
+- Linnea
+  - https://github.com/miking-lang/miking/pull/507
+    - We like, but need to fix some dependency problems
+
+**Discussion**
+- Linnea will remove -j flag from workflow file in #507 to eliminate CI error outputs.
+- Viktor will investigate use of TUP as alternative to Make (after paper deadline).
+
 ## Meeting Notes 2021-11-11
 Note-taker: Oscar Eriksson
 
