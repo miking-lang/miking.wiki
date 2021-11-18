@@ -1,3 +1,63 @@
+## Meeting Notes (next time)
+
+**Pull Requests**
+- Anders: https://github.com/miking-lang/miking/pull/510
+
+**Discussion**
+- Issues to close from a previous meeting, as well as new ones that can be closed
+- Redo the discussion from last time on `type` in `lang`
+
+## Meeting Notes 2021-11-18
+Note-taker: Viktor Palmkvist
+
+Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, Daniel Lundén, Oscar Eriksson
+
+**Pull requests**
+- Daniel
+  - https://github.com/miking-lang/miking/pull/508
+    - We like.
+  - https://github.com/miking-lang/miking-dppl/pull/75
+    - Relatively low on tests now, but Daniel would like to merge it and add them later. Otherwise we like.
+
+
+**Discussion**
+- We discussed adding the ability to declare type aliases inside language fragments, since we do it often throughout the compiler and will need it to compile. We think it can be done by restricting aliases to only refer to aliases defined earlier (though they can still refer to `syn`s that come later) and that we have a nice way to translate this to MCore. Here's the example we discussed this around:
+
+```
+lang L1
+  syn T1 =
+  | C1 A1
+
+  type T1
+  con C1 : A1 -> T1
+
+  type A1 = T2
+  type A3 = A1
+
+  syn T2
+end
+
+lang L2
+  syn T2
+
+  type A2 = T1
+
+  syn T1
+end
+
+lang L3 = L1 + L2
+
+---
+
+type L1_T1
+type T2
+
+type L1_A1 = T2
+type A2 = T1
+
+con C1 : A1 -> T1
+```
+
 ## Meeting Notes 2021-11-16
 Note-taker: Lars Hummelgren
 
