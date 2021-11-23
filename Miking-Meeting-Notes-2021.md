@@ -1,4 +1,6 @@
-## Meeting Notes (next time)
+## Meeting Notes 2021-11-23
+
+Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, Daniel Lundén, Oscar Eriksson, David Broman, Anders Ågren Thuné
 
 **Pull Requests**
 - Anders: https://github.com/miking-lang/miking/pull/510
