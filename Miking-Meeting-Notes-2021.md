@@ -9,9 +9,9 @@ Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, Da
 - David: https://github.com/miking-lang/miking/pull/512. We like, merge.
 
 **Discussion**
-- Issues to close from a previous meeting, as well as new ones that can be closed
-- Redo the discussion from last time on `type` in `lang`
-- Systematic micro benchmarks
+- We closed some issues.
+- We redid the discussion from last time on `type` in `lang`.
+- Systematic micro benchmarks. Suggestion is to use micro benchmarks in Miking repo and compare MCore with OCaml and C programs.
 
 ## Meeting Notes 2021-11-18
 Note-taker: Viktor Palmkvist
