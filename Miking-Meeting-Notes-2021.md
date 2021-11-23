@@ -1,13 +1,17 @@
 ## Meeting Notes 2021-11-23
+Note-taker: Linnea Ingmar
 
 Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, Daniel Lundén, Oscar Eriksson, David Broman, Anders Ågren Thuné
 
 **Pull Requests**
-- Anders: https://github.com/miking-lang/miking/pull/510
+- Anders: https://github.com/miking-lang/miking/pull/510. By default, the type-checker should give an error message on the newly added record polymorphism. Add a flag to allow the polymorphism (i.e., a flag to disable the error messages). After that, we like.
+- Lars: https://github.com/miking-lang/miking/pull/511. We like, merge.
+- David: https://github.com/miking-lang/miking/pull/512. We like, merge.
 
 **Discussion**
 - Issues to close from a previous meeting, as well as new ones that can be closed
 - Redo the discussion from last time on `type` in `lang`
+- Systematic micro benchmarks
 
 ## Meeting Notes 2021-11-18
 Note-taker: Viktor Palmkvist
