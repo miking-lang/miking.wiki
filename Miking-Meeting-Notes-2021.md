@@ -1,3 +1,14 @@
+## Meeting Notes 2021-11-25
+Note-taker: Gizem Caylak
+
+Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, Daniel Lundén, Oscar Eriksson, David Broman, Anders Ågren Thuné
+
+**Pull Requests**
+- Daniel: https://github.com/miking-lang/miking/pull/513 . We liked, merge
+    - Add an issue pprint #var"lam" based on hash not keyword
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/76 . Change 'weight' to 'likelihood', then we liked merge
+- Linnea: https://github.com/miking-lang/miking/pull/514 . We liked, merge
+
 ## Meeting Notes 2021-11-23
 Note-taker: Linnea Ingmar
 
