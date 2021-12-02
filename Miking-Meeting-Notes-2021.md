@@ -1,3 +1,19 @@
+## Meeting Notes 2021-12-02
+Note-taker: Oscar Eriksson
+
+Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, Oscar Eriksson, David Broman
+
+**Pull Requests**
+- Lars: https://github.com/miking-lang/miking/pull/516, We like, merge. @lars will open another PR where relevant intrinsics are wrapped in try-catch expressions. 
+- Lars: https://github.com/miking-lang/miking/pull/517, We like, merge.
+
+**Discussion** 
+
+We discussed build systems. Vipa mentioned [tup](http://gittup.org/tup/), which
+has some nice features such as automatic dependency detection, as a possible replacement
+for make. It is however a bit unclear how well it interacts with dune. To be
+continued.
+
 ## Meeting Notes 2021-11-25
 Note-taker: Gizem Caylak
 
