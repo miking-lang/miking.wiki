@@ -5,7 +5,7 @@ Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak
 
 **Pull Requests**
 - Gizem: https://github.com/miking-lang/miking/pull/518
-  - Add note on high complextity
+  - Add note on time complextity
   - Then we like, merge
 - Linnea: https://github.com/miking-lang/miking/pull/519
   - We like, merge
