@@ -1,3 +1,18 @@
+## Meeting Notes 2021-12-07
+Note-taker: Lars Hummelgren
+
+Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak
+
+**Pull Requests**
+- Gizem: https://github.com/miking-lang/miking/pull/518
+  - Add note on high complextity
+  - Then we like, merge
+- Linnea: https://github.com/miking-lang/miking/pull/519
+  - We like, merge
+- Lars: https://github.com/miking-lang/miking/pull/520
+  - Try wrapping the entire generated OCaml program in a try-with expression instead.
+  - State that `--runtime-checks` might be useful, and print information about the exception or rethrow it.
+
 ## Meeting Notes 2021-12-02
 Note-taker: Oscar Eriksson
 
