@@ -1,3 +1,21 @@
+## Meeting Notes 2021-12-09
+Note-taker: Linnea Ingmar
+
+Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, David Broman, Oscar Eriksson
+
+**Pull Requests**
+(from last meeting)
+- Gizem: https://github.com/miking-lang/miking/pull/518
+  - Change `eqset` to `set` library for comparing sequences.
+  - If possible, write a test that generates a graph with size `n` to test complexity.
+- Linnea: https://github.com/miking-lang/miking/pull/519
+  - We like, merge.
+- Lars: https://github.com/miking-lang/miking/pull/520
+  - We decided to wrap the program with try-with in case `--runtime-checks` is enabled.
+
+** Discussions **
+We discussed alternatives to OCaml source code generation. Maybe byte code or Lambda IR.
+
 ## Meeting Notes 2021-12-07
 Note-taker: Lars Hummelgren
 
