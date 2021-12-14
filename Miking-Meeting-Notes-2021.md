@@ -1,3 +1,23 @@
+## Meeting Notes 2021-12-13
+Note-taker: Linnea Ingmar
+
+Participants: Linnea Ingmar, David Broman, Daniel Lundén, Anders Ågren Thuné, Viktor Sanderov
+
+**Pull Requests**
+- Viktor: https://github.com/miking-lang/miking-dppl/pull/77.
+  - Some renamings of function names (including other files in the repo). 
+    - `student_t_classic` -> `student_t`
+    - `student_t` -> `linear_student_t`
+  - Remove code that is commented out.
+  - After that, we like.
+- Viktor: https://github.com/miking-lang/miking-dppl/pull/79. We like, merge.
+- Daniel: https://github.com/miking-lang/miking/pull/521. We like, merge.
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/78. We like, merge.
+- Daniel: https://github.com/miking-lang/miking-benchmarks/pull/35. We like, merge.
+
+**Discussions**
+- (briefly, we should discuss next time): unique symbols for each term in the AST. The motivation is to remove need of ANF for CFA analysis, since ANF has some performance problems.
+
 ## Meeting Notes 2021-12-09
 Note-taker: Linnea Ingmar
 
@@ -13,7 +33,7 @@ Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, Da
 - Lars: https://github.com/miking-lang/miking/pull/520
   - We decided to wrap the program with try-with in case `--runtime-checks` is enabled.
 
-** Discussions **
+**Discussions**
 We discussed alternatives to OCaml source code generation. Maybe byte code or Lambda IR.
 
 ## Meeting Notes 2021-12-07
