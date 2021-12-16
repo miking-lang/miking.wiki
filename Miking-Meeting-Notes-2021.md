@@ -1,7 +1,20 @@
+## Meeting Notes 2021-12-16
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, Viktor Palmkvist, Anders Ågren Thuné, Lars Hummelgren, Gizem Caylak, Linnea Ingmar
+
+**Pull requests**
+- Lars https://github.com/miking-lang/miking/pull/522: We like, merge.
+- Linnea https://github.com/miking-lang/miking/pull/523: We like, merge.
+
+**Discussion**
+- We brought up the suggestion of adding unique symbols on AST nodes from the last meeting. It seems like this could also have other use cases besides CFA.
+- Anders brought up having a kind system for the type checker. We do not believe this is necessary initially.
+
 ## Meeting Notes 2021-12-14
 Note-taker: Linnea Ingmar
 
-Participants: Linnea Ingmar, David Broman, Daniel Lundén, Anders Ågren Thuné, Viktor Sanderov
+Participants: Linnea Ingmar, David Broman, Daniel Lundén, Anders Ågren Thuné, Viktor Senderov
 
 **Pull Requests**
 - Viktor: https://github.com/miking-lang/miking-dppl/pull/77.
