@@ -1,4 +1,4 @@
-## Meeting Notes 2021-12-16
+## Meeting Notes 2022-01-11
 Note-taker: Viktor Palmkvist
 
 Participants: Viktor Palmkvist, Anders Ågren Thuné, Lars Hummelgren, Gizem Caylak, Linnea Ingmar, David Broman, Oscar Eriksson
