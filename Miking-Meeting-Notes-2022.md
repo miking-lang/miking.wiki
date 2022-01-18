@@ -1,3 +1,19 @@
+## Meeting Notes 2022-01-18
+Note-taker: Lars Hummelgren
+
+Participants: Linnea Ingmar, Lars Hummelgren, Viktor Palmkvist, Oscar Eriksson, Anders Ågren Thuné, David Broman, Daniel Lundén
+
+**Pull requests**
+- Linnea
+  - https://github.com/miking-lang/miking/pull/532
+    - We like.
+- Daniel
+  - https://github.com/miking-lang/miking-dppl/pull/82
+    - Fix return value in `main.mc` when given empty arguments.
+    - Then we like.
+  - https://github.com/miking-lang/miking-benchmarks/pull/36
+    - We like.
+
 ## Meeting Notes 2022-01-11
 Note-taker: Viktor Palmkvist
 
