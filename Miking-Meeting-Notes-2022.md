@@ -10,6 +10,7 @@ Participants: Linnea Ingmar, Lars Hummelgren, Oscar Eriksson, Gizem Caylak, Dani
 - Lars
   - https://github.com/miking-lang/miking/pull/533
     - We liked but let Viktor have a look at it.
+
 **Discussion**
 - It would be good if everyone read the issue https://github.com/miking-lang/miking/issues/531 and we can discuss it later
 
