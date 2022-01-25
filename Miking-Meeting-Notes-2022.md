@@ -1,3 +1,18 @@
+## Meeting Notes 2022-01-25
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, Viktor Palmkvist, Anders Ågren Thuné, Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Oscar Eriksson, David Broman
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/533. We should make the `end` when defining `lang`s compulsary. Lars adds this to the parser and fixes any remaining parse conflicts. Lars also adds type checking of certain files as part of `test-all` to test the new functionality introduced by the PR. Viktor will also check the things Lars adds.
+- https://github.com/miking-lang/miking/pull/534. We like. Merge after Viktor adds some tests.
+- https://github.com/miking-lang/miking/pull/526. We like. Merge after Linnea updates the PR description slightly and adds a microbenchmark.
+
+**Discussions**
+- We discussed compiler performance issues discovered by Linnea and Lars.
+- We discussed adding unique symbols to the AST as a substitute for ANF (which is currently used for this purpose).
+
+
 ## Meeting Notes 2022-01-20
 Note-taker: Gizem Caylak
 
