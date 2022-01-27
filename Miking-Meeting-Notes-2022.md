@@ -1,3 +1,17 @@
+## Meeting Notes 2022-01-27
+Note-taker: Gizem Caylak
+
+Participants: Linnea Ingmar, Lars Hummelgren, Gizem Caylak, Viktor Palmkvist
+
+**Pull requests**
+- Linnea
+  - https://github.com/miking-lang/miking/pull/535
+    - We liked, merge.
+
+**Discussion**
+- We discussed https://github.com/miking-lang/miking/issues/531 and came to a suggestion but suggestion should be made an issue.
+
+
 ## Meeting Notes 2022-01-25
 Note-taker: Daniel Lundén
 
