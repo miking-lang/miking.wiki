@@ -1,3 +1,20 @@
+## Meeting Notes 2022-02-01
+Note-taker: Oscar Eriksson
+
+Participants: Linnea Ingmar, Lars Hummelgren, Gizem Caylak, Viktor Palmkvist, David Broman, Oscar Eriksson.
+
+**Pull requests**
+- Lars
+  - https://github.com/miking-lang/miking/pull/536
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/537
+    - We like, merge.
+
+**Discussion**
+We again discussed the semantics of sequence intrinsic (summarized here
+https://github.com/miking-lang/miking/issues/531). The conclusion is that
+we like it but it needs more testing.
+
 ## Meeting Notes 2022-01-27
 Note-taker: Gizem Caylak
 
