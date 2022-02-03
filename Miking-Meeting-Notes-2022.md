@@ -1,3 +1,26 @@
+## Meeting Notes 2022-02-03
+Note-taker: Viktor Palmkvist
+
+Participants: Lars Hummelgren, Gizem Caylak, Daniel Lunden, Linnea Ingmar, David Broman, William Rågstad.
+
+**Pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/538
+  - We like
+
+**Discussion**
+- Lars: how to control the size of integers/floats in MExpr?
+  Lots of back and forth discussion on what to do.
+
+  Concrete conclusions:
+  - Accelerate will choose size through a flag, using 64 bit as the default size.
+  - Default ints in MExpr are at least 53 bits, with undefined behavior if a value gets too large to fit.
+
+  Other thoughts and relevant things:
+  - A new kind of expression that specifies the minimum size required for the contained expression, using some form of dynamic scoping (i.e., it's not just the precise expression, but also functions called from there etc.). These would nest by choosing the smallest size sufficient for all such constraints that are "in scope". However, this would most likely *not* affect things that are not under any constraint, these would instead use the 53 bit default size.
+  - We could have a subset of MExpr that is extremely explicit in sizes, including conversion functions etc. Programs would be compiled from something more high level into MExpr that uses something more convenient (the previous point or something else), then transformed into something that only uses these extremely specific types, presumably by a pass that knows what backend we're compiling towards.
+  - Attach possible range information to an int type, propagate appropriately through arithmetic and the like, then provide explicit `wrap` and `check` operations for getting the range down to a smaller range. The compiler would choose a backing type based on what's required, and choose appropriate instructions for the combination of `wrap`/`check` and arithmetic being done. Inspiration: https://blog.polybdenum.com/2021/10/03/implicit-overflow-considered-harmful-and-how-to-fix-it.html
+  - One relevant point is that it may be useful to switch precision in a quite granular manner: https://ieeexplore.ieee.org/abstract/document/8443735
+
 ## Meeting Notes 2022-02-01
 Note-taker: Oscar Eriksson
 
