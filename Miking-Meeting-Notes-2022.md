@@ -1,3 +1,17 @@
+## Meeting Notes 2022-02-08
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, Anders Ågren Thuné, Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Oscar Eriksson
+
+**Issues**
+- We updated and removed a few `miking` issues.
+  - Closed https://github.com/miking-lang/miking/issues/45.
+  - Updated https://github.com/miking-lang/miking/issues/100 with new suggestion.
+  - Closed https://github.com/miking-lang/miking/issues/102.
+  - Closed https://github.com/miking-lang/miking/issues/181 (Commenting format now added to conventions in wiki). Note: Viktor or David must close this.
+  - Closed https://github.com/miking-lang/miking/issues/357.
+  - Closed https://github.com/miking-lang/miking/issues/410.
+
 ## Meeting Notes 2022-02-03
 Note-taker: Viktor Palmkvist
 
