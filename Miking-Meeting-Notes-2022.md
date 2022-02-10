@@ -1,3 +1,13 @@
+## Meeting Notes 2022-02-10
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Oscar Eriksson, David Broman
+
+**Pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/540
+  - We liked but wait for now: Lars removes command line part and talks to Daniel for dppl part.
+
+
 ## Meeting Notes 2022-02-08
 Note-taker: Daniel Lundén
 
