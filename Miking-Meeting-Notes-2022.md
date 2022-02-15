@@ -1,3 +1,21 @@
+## Meeting Notes 2022-02-15
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, Linnea Ingmar, Anders Ågren Thuné, Daniel Lundén, Gizem Caylak, Oscar Eriksson
+
+**Pull requests**
+- Daniel
+  - https://github.com/miking-lang/miking-dppl/pull/87
+    - Updated to work with https://github.com/miking-lang/miking/pull/540
+    - We like, merge (also merge ^)
+  - https://github.com/miking-lang/miking-dppl/pull/84
+  - https://github.com/miking-lang/miking-benchmarks/pull/37
+    - Wait with these
+
+**Discussion**
+- Utests: https://github.com/miking-lang/miking/issues/541
+  - Lars will add file name to output of failed utests
+
 ## Meeting Notes 2022-02-10
 Note-taker: Gizem Caylak
 
