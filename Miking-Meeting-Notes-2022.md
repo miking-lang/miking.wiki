@@ -1,3 +1,23 @@
+## Meeting Notes 2022-02-17
+Note-taker: Linnea Ingmar
+
+Participants: Linnea Ingmar, Daniel Lundén, Gizem Caylak, Oscar Eriksson, David Broman, Viktor Palmkvist
+
+**Pull requests**
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/84
+  - We like, merge.
+- Daniel: https://github.com/miking-lang/miking-benchmarks/pull/37
+  - We like, merge.
+- Viktor: https://github.com/miking-lang/miking/pull/544
+  - We like, merge.
+- Lars: https://github.com/miking-lang/miking/pull/543
+  - We suggested using the info format (same as for errors) in the output (use `info2str` for output).
+  - After that, we like.
+
+**Discussion**
+- We discussed new agreements about the office (when to be there and who sits in which room).
+- Next time we'll discuss Viktor's parser generator DSL.
+
 ## Meeting Notes 2022-02-15
 Note-taker: Lars Hummelgren
 
