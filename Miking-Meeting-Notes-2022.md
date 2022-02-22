@@ -1,3 +1,18 @@
+## Meeting Notes 2022-02-22
+Note-taker: Gizem Caylak
+
+Participants: Linnea Ingmar, Daniel Lundén, Gizem Caylak, Anders Agren Thune, David Broman, Viktor Palmkvist
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/510
+  - We liked, merge.
+- Lars: https://github.com/miking-lang/miking/pull/543
+  - We liked, merge.
+
+**Discussion**
+- Lars will make an urgent PR on dppl crush and Daniel will check it.
+- Linnea will change the documentation and add (some) PR to fix opam pin.
+
 ## Meeting Notes 2022-02-17
 Note-taker: Linnea Ingmar
 
