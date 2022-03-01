@@ -1,3 +1,14 @@
+## Meeting Notes 2022-03-01
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Oscar Eriksson, John Wikman, William Rågsted, Viktor Palmkvist
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/549 We like, merge.
+
+**Discussion**
+- Viktor presented his work on the parsing framework.
+
 ## Meeting Notes 2022-02-22
 Note-taker: Gizem Caylak
 
