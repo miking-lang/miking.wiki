@@ -1,3 +1,17 @@
+## Meeting Notes 2022-03-03
+Note-taker: Viktor Palmkvist
+
+Participants: Daniel Lundén, John Wikman, Gizem Caylak, Linnea Ingmar, Viktor Palmkvist, Lars Hummelgren, Anders Ågren Thuné, William Rågsted, Oscar Eriksson
+
+**Pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/550
+  - We like
+- John: https://github.com/miking-lang/miking/pull/551
+  - Confirm that we can pprint these as well, then we like
+  - There's a test failure caused by one of the underlying actions failing, so the automatic tests need to be rerun, but only David can do so
+- John: https://github.com/miking-lang/miking-docker/pull/1
+  - We like
+
 ## Meeting Notes 2022-03-01
 Note-taker: Daniel Lundén
 
