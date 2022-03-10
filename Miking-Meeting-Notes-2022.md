@@ -1,3 +1,16 @@
+## Meeting Notes 2022-03-10
+Note-taker: John Wikman
+
+Participants: Viktor Palmkvist, Linnea Ingmar, David Broman, John Wikman, Anders Ågren Thuné, Gizem Çaylak, Oscar Eriksson
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/553
+  - We like (after the errors have been fixed)
+  - Some additional things to be done, but they can be left to a future PR
+
+**Discussion**
+- Discussed whether or not to force explicit for-all quantification on annotations of unbound types. Arguments were brought up for and against. Viktor presented an example where it might be good to have explicit for-all quantifiers in the type annotation. He will create an issue in GitHub about this where the discussion can be had further.
+
 ## Meeting Notes 2022-03-03
 Note-taker: Viktor Palmkvist
 
