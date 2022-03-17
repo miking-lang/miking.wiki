@@ -1,3 +1,21 @@
+## Meeting Notes 2022-03-17
+Note-taker: Oscar Eriksson
+
+Participants: Viktor Palmkvist, Linnea Ingmar, David Broman, John Wikman, Anders Ågren Thuné, Gizem Çaylak, Oscar Eriksson, Viktor Senderov, Daniel Lunde, and Lars Hummelgren
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/552 (Lars)
+  - We like, merge.
+- https://github.com/miking-lang/miking/pull/555 (John)
+  - Do not include in the standard library but add as micro benchmark.
+- https://github.com/miking-lang/miking/pull/556 (Viktor)
+  - We like, merge.
+
+**Discussion**
+Explicit or implicit universal quantification (based on this issue
+https://github.com/miking-lang/miking/issues/554). Viktor presented the problem
+and we decided on fully explicit quantification.
+
 ## Meeting Notes 2022-03-10
 Note-taker: John Wikman
 
