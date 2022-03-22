@@ -1,3 +1,35 @@
+## Meeting Notes 2022-03-22
+Note-taker: Lars Hummelgren
+
+Participants: Daniel Lundén, Lars Hummelgren, William Rågstad, John Wikman, Viktor Palmkvist, Gizem Çaylak, Oscar Eriksson, David Broman, Linnea Ingmar
+
+**Pull requests**
+- John
+  - https://github.com/miking-lang/miking/pull/555
+    - Update microbenchmark and ping David.
+  - https://github.com/miking-lang/miking-docker/pull/3
+    - We like.
+
+**Discussion**
+- Syntax for expressing types of match argument and return of `sem`.
+  - Add optional type declaration style for `sem`s like `sem fn : Int -> () -> ()`, in addition to the existing style.
+  - Empty `sem`s are deprecated: `sem fn (a : Int) = -- Intentionally empty`.
+  - Viktor will investigate how much work it would take.
+  - Accepted formats:
+```
+sem leftAllowed_DeclOp : Int -> {parent : ()} -> ()
+  
+sem leftAllowed_DeclOp : Int -> {parent : ()} -> ()
+sem leftAllowed_DeclOp thing =
+  
+sem leftAllowed_DeclOp : Int -> {parent : ()} -> ()
+sem leftAllowed_DeclOp (thing : Int) =
+
+sem leftAllowed_DeclOp thing = -- Intentionally empty
+
+sem leftAllowed_DeclOp (thing : Int) =
+```
+
 ## Meeting Notes 2022-03-17
 Note-taker: Oscar Eriksson
 
