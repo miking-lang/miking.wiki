@@ -1,3 +1,19 @@
+## Meeting Notes 2022-03-24
+Note-taker: Gizem Çaylak
+
+Participants: Viktor Palmkvist, John Wikman, Gizem Çaylak, William Rågstad,Viktor Senderov, Daniel Lunden, and Lars Hummelgren
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/557 (William)
+  - We liked but postpone this to next meeting for David to have a look at it.
+- https://github.com/miking-lang/miking/pull/558 (Viktor P)
+  - Ping Linnea on tune.mc error emerged with this PR
+  - Check if it works after after all tests passed then can be merged
+- https://github.com/miking-lang/miking-dppl/pull/89
+  - We liked, merge.
+- https://github.com/miking-lang/miking-docker/pull/4
+  - We liked, John will merge it since in miking-docker repo. 
+
 ## Meeting Notes 2022-03-22
 Note-taker: Lars Hummelgren
 
