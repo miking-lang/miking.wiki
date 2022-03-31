@@ -1,3 +1,20 @@
+## Meeting Notes 2022-03-31
+Note-taker: Viktor Palmkvist
+
+Participants: David Broman, Lars Hummelgren, Anders Ågren Thuné, Daniel Lundén, Viktor Palmkvist, William Rågstad, Viktor Senderov, John Wikman, Linnea Ingmar, Gizem Çaylak
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/557 (William)
+  - Fix tests, then ping David and we like
+- https://github.com/miking-lang/miking/pull/560 (Lars)
+  - We like
+- https://github.com/miking-lang/miking/pull/484 (Viktor P)
+  - Fix tests, remove `str2info`, then ping David and we like
+- https://github.com/miking-lang/miking-benchmarks/pull/38 (Daniel)
+  - We like
+- https://github.com/miking-lang/miking/pull/559 (John)
+  - We like
+
 ## Meeting Notes 2022-03-24
 Note-taker: Gizem Çaylak
 
