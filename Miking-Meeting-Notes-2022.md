@@ -1,3 +1,28 @@
+## Meeting Notes 2022-04-05
+Note-taker: Lars Hummelgren
+
+Participants: William Rågstad, Lars Hummelgren, Linnea Ingmar, Viktor Palmkvist, John Wikman, Oscar Eriksson, Ander Ågren Thuné
+
+**Pull requests**
+- Anders
+  - https://github.com/miking-lang/miking/pull/563
+    - Type checker
+    - We like
+- John
+  - https://github.com/miking-lang/miking/pull/564
+    - Lambda lifting bugfix
+    - We like
+  - https://github.com/miking-lang/miking/pull/565
+    - Use `infoErrorExit` in place of `error` where info is available
+    - We like
+    - Merge after #563
+
+**Discussion**
+- https://github.com/miking-lang/miking/issues/562
+  - Intrinsic `Byte` data type for representing one byte of data.
+  - Need an efficient way to read/write data from/to disk.
+  - More discussions needed on this...
+
 ## Meeting Notes 2022-03-31
 Note-taker: Viktor Palmkvist
 
