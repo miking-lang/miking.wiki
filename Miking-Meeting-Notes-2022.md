@@ -16,7 +16,7 @@ Participants: Lars Hummelgren, Linnea Ingmar, Viktor Palmkvist, John Wikman, Osc
 **Discussion**
 - https://github.com/miking-lang/miking/issues/566
   - Problem with performance if too many temp directories are created due to the suffix index being incremented.
-  - Agreed upon using a randomized suffix instead of an inremented one.
+  - Agreed upon using a randomized suffix instead of an incremented one.
   - Linnea will look into implementing this.
 
 ## Meeting Notes 2022-04-05
