@@ -1,3 +1,24 @@
+## Meeting Notes 2022-04-07
+Note-taker: John Wikman
+
+Participants: Lars Hummelgren, Linnea Ingmar, Viktor Palmkvist, John Wikman, Oscar Eriksson
+
+**Pull requests**
+- John
+  - https://github.com/miking-lang/miking-docker/pull/5
+    - Split into baseline and miking images, plus a CUDA image version
+    - We like
+- Viktor P
+  - https://github.com/miking-lang/miking/pull/567
+    - Make the intrinsics that take two sequences handle the case where their representation differ
+    - We like (failed tests was due to ocamlformat not being run)
+
+**Discussion**
+- https://github.com/miking-lang/miking/issues/566
+  - Problem with performance if too many temp directories are created due to the suffix index being incremented.
+  - Agreed upon using a randomized suffix instead of an inremented one.
+  - Linnea will look into implementing this.
+
 ## Meeting Notes 2022-04-05
 Note-taker: Lars Hummelgren
 
