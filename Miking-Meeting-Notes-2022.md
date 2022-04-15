@@ -1,3 +1,14 @@
+## Meeting Notes 2022-04-14
+Note-taker: Viktor Senderov
+
+Participants: Lars Hummelgren, Viktor Palmkvist, Oscar Eriksson, Daniel Lunden, Viktor Senderov, John Wikman
+
+Discussed
+  PR Re-write OCaml data conversion into a more modular language fragment # 569
+
+We like.
+
+
 ## Meeting Notes 2022-04-07
 Note-taker: John Wikman
 
