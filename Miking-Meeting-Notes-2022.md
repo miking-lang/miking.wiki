@@ -1,3 +1,12 @@
+## Meeting Notes 2022-04-21
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, Viktor Palmkvist, Oscar Eriksson, Daniel Lunden, Viktor Senderov, John Wikman, Gizem Caylak, Ander Ågren Thuné, William Rågstad
+
+**Pull requests**
+- Linnea: https://github.com/miking-lang/miking/pull/568
+    - We liked, merge.
+
 ## Meeting Notes 2022-04-14
 Note-taker: Viktor Senderov
 
