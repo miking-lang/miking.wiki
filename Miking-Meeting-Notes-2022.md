@@ -1,3 +1,16 @@
+## Meeting Notes 2022-04-26
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, Viktor Senderov, Viktor Palmkvist, Oscar Eriksson, John Wikman, Linnea Ingmar, Gizem Caylak, Lars Hummelgren
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/572. We like, merge after 569 and 567.
+- https://github.com/miking-lang/miking/pull/571. We like, merge after 569.
+
+**Discussion**
+- We discussed problems with unordered and ordered records. Ordered MExpr records are currently used for OCaml externals.
+
+
 ## Meeting Notes 2022-04-21
 Note-taker: Gizem Caylak
 
