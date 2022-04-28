@@ -1,3 +1,23 @@
+## Meeting Notes 2022-04-28
+Note-taker: Oscar Eriksson
+
+Participants: Linnea Ingmar, Gizem Çaylak, Viktor Palmkvist, David Broman, Oscar
+Eriksson, Lars Hummelgren, Viktor Senderov, John Wikman, Daniel Lundén.
+
+**Pull requests**
+
+- John: https://github.com/miking-lang/miking/pull/575
+  Fix records before merge (John and Oscar). We will use explicit mappings
+  between fields, then merge.
+
+- Linnea: https://github.com/miking-lang/miking/pull/573
+  Make `product` use `seqLiftA2`, then we like merge.
+
+**Discussion**
+
+We discussed https://github.com/miking-lang/miking/issues/574. We will leave
+this issue open.
+
 ## Meeting Notes 2022-04-26
 Note-taker: Daniel Lundén
 
