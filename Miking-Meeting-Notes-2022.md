@@ -1,3 +1,31 @@
+## Meeting Notes 2022-05-03
+Note-taker: John Wikman
+
+Participants: William Rågstad, Lars Hummelgren, Viktor Palmkvist, Oscar Eriksson,
+Daniel Lundén, Gizem Çaylak, Viktor Senderov, David Broman, John Wikman.
+
+**Pull requests**
+
+- Daniel: https://github.com/miking-lang/miking/pull/576
+  We like.
+
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/90
+  Some rearranging to the src directory to be done before merging. The src
+  directory should follow a flat hierarchy with folders named as
+  "coreppl-to-rootppl" etc. After these changes, we like.
+
+- Linnea: https://github.com/miking-lang/miking/pull/577
+  We like. Merge PR 576 first, then check if the miking-dppl code works with
+  these changes. Daniel shall ping Lars when 576 is merged, Lars then tests
+  the code and pings David, then David merges.
+
+**Discussion**
+
+Started discussing https://github.com/miking-lang/miking/issues/562 regarding
+serialization of data in MCore. Got side-tracked and started talking about the
+externals system This is important and needed by many. To be discussed further
+at another meeting.
+
 ## Meeting Notes 2022-04-28
 Note-taker: Oscar Eriksson
 
