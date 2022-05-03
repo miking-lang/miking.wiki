@@ -14,7 +14,7 @@ Daniel Lundén, Gizem Çaylak, Viktor Senderov, David Broman, John Wikman.
   directory should follow a flat hierarchy with folders named as
   "coreppl-to-rootppl" etc. After these changes, we like.
 
-- Linnea: https://github.com/miking-lang/miking/pull/577
+- Lars: https://github.com/miking-lang/miking/pull/577
   We like. Merge PR 576 first, then check if the miking-dppl code works with
   these changes. Daniel shall ping Lars when 576 is merged, Lars then tests
   the code and pings David, then David merges.
