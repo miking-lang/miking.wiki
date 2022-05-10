@@ -1,3 +1,23 @@
+## Meeting Notes 2022-05-10
+Note-taker: Lars Hummelgren
+
+Participants: William Rågstad, Lars Hummelgren, Anders Ågren Thuné, John Wikman, Linnea Ingmar, Viktor Palmkvist, Oscar Eriksson, Gizem Çaylak, Viktor Senderov, Anmol Dhawan
+
+**Pull requests**
+- Viktor
+  - https://github.com/miking-lang/miking/pull/578
+  - https://github.com/miking-lang/miking/pull/580
+  - https://github.com/miking-lang/miking/pull/581
+    - We like, merge
+- Oscar
+  - https://github.com/miking-lang/miking/pull/579
+    - We like, merge
+
+**Discussion**
+- Daniel will update https://github.com/miking-lang/miking/issues/570 since the mentioned problem is solved by #580 (but not the one mentioned by Linnea).
+- Viktor P and Oscar presented proposed approach for externals. More discussions needed.
+- Viktor S showed working TreePPL example.
+
 ## Meeting Notes 2022-05-03
 Note-taker: John Wikman
 
