@@ -1,3 +1,24 @@
+## Meeting Notes 2022-05-12
+Note-taker: Linnea Ingmar
+
+Participants: Lars Hummelgren, John Wikman, Linnea Ingmar, Viktor Palmkvist, Oscar Eriksson, Gizem Çaylak, Viktor Senderov, Anmol Dhawan, David Broman
+
+**Pull requests**
+- Linnea
+  - https://github.com/miking-lang/miking/pull/583
+  - Wait with merge, do performance improvements first
+- Daniel
+  - https://github.com/miking-lang/miking-dppl/pull/90
+  - Ready to be merged, presented previously
+- Viktor S
+  - https://github.com/miking-lang/miking-dppl/pull/91
+  - Fix type error in the flip model
+  - Rebase after Daniel's PR is merged
+  - After that, we like (ping David)
+
+**Discussion**
+- Viktor and Oscar presented the ideas about the new design for externals.
+
 ## Meeting Notes 2022-05-10
 Note-taker: Lars Hummelgren
 
