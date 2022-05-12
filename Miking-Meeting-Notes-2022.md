@@ -1,7 +1,7 @@
 ## Meeting Notes 2022-05-12
 Note-taker: Linnea Ingmar
 
-Participants: Lars Hummelgren, John Wikman, Linnea Ingmar, Viktor Palmkvist, Oscar Eriksson, Gizem Çaylak, Viktor Senderov, Anmol Dhawan, David Broman
+Participants: Lars Hummelgren, John Wikman, Linnea Ingmar, Viktor Palmkvist, Oscar Eriksson, Gizem Çaylak, Viktor Senderov, Anmol Dhawan, David Broman, Daniel Lundén
 
 **Pull requests**
 - Linnea
@@ -22,7 +22,7 @@ Participants: Lars Hummelgren, John Wikman, Linnea Ingmar, Viktor Palmkvist, Osc
 ## Meeting Notes 2022-05-10
 Note-taker: Lars Hummelgren
 
-Participants: William Rågstad, Lars Hummelgren, Anders Ågren Thuné, John Wikman, Linnea Ingmar, Viktor Palmkvist, Oscar Eriksson, Gizem Çaylak, Viktor Senderov, Anmol Dhawan
+Participants: William Rågstad, Lars Hummelgren, Anders Ågren Thuné, John Wikman, Linnea Ingmar, Viktor Palmkvist, Oscar Eriksson, Gizem Çaylak, Viktor Senderov, Anmol Dhawan, Daniel Lundén
 
 **Pull requests**
 - Viktor
