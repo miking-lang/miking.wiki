@@ -1,4 +1,4 @@
-## Meeting Notes 2022-05-17
+## Meeting Notes 2022-05-17 syttende mai
 Note-taker: Viktor S
 Participants: Anmol D, John W, Daniel L, Gizem C, Linnea I, Viktor S, Oscar E, David B, Lars H
 Online: Viktor P, William R
