@@ -1,3 +1,30 @@
+## Meeting Notes 2022-05-17
+Note-taker: Viktor S
+Participants: Anmol D, John W, Daniel L, Gizem C, Linnea I, Viktor S, Oscar E, David B, Lars H
+Online: Viktor P, William R
+
+**Pull requests**
+- John W, Update the JSON library to not use parser combinators, https://github.com/miking-lang/miking/pull/587
+- Linnea I, Add 0-CFA for sequence intrinsics, https://github.com/miking-lang/miking/pull/583
+- Linnea I, Add flags for debugging dependency analysis and pretty print optional using in TmUtest, https://github.com/miking-lang/miking/pull/589
+- Linnea I, Initial parser for Trellis, https://github.com/miking-lang/trellis-dsl/pull/5 
+- Viktor P, Typechecking for `tool.mc`, https://github.com/miking-lang/miking/pull/588
+- Viktor P, Better errors, https://github.com/miking-lang/miking/pull/590
+- Daniel L, Organize CorePPL to MExpr compiler and implement importance sampling, https://github.com/miking-lang/miking-dppl/pull/92
+- Daniel L, Mixed additions and updates by dlunde,  https://github.com/miking-lang/miking/pull/591 
+
+**Discussion**
+- we like #587 miking
+- we like #583 miking
+- we like #589 mikinig
+- we like #5 trellis
+- #588 miking introduces `--typecheck` to `tool.mc`. `tpplc` will need to be re-compiled with this flag after merging this PR; we like after tests have passed and ping David afterwards
+- #590 miking uses Comby tool to rewrite a lot of the code, to make use of the "Better errors"; `err` as a top-level name is clashing with what John uses normally, he will provide comments first; we like but `err` needs to be discussed and the previous PR needs to be merged, then ping David
+- #92 miking-dppl changes to the Makefile for RootPPL, CorePPL, and TreePPL; possibly will conflict, Daniel will resolve. `mapPostAccumL`, `mapPreAccumL`, etc. will be moved to the other PR #591
+- #591 miking we like, some stuff will have to be moved into it from #92 before merging
+
+
+
 ## Meeting Notes 2022-05-12
 Note-taker: Linnea Ingmar
 
