@@ -1,3 +1,25 @@
+## Meeting Notes 2022-05-19
+Note-taker: Viktor Palmkvist
+Participants: John Wikman, Daniel Lundén, Linnea Ingmar, Viktor Senderov, Oscar Eriksson, Lars Hummelgren
+Online: Gizem Çaylak
+
+**Pull requests**
+- John: https://github.com/miking-lang/miking/pull/592
+  - We like (but merge after rebase after #593)
+- Viktor P & Lars: https://github.com/miking-lang/miking/pull/593
+  - We like
+- Daniel: https://github.com/miking-lang/miking-benchmarks/pull/39
+  - We like
+
+**Discussion**
+- https://github.com/miking-lang/miking/pull/590
+  - Decision on the naming scheme (`errorSingle`, `errorMulti`, `errorGeneral`), Viktor P fixes, then pings David
+- Thoughts on a different interface for running commands
+  - No changes now, probably when externals are nicer
+- Lars: https://github.com/miking-lang/miking/issues/584
+  - Some thoughts, nothing conclusive
+
+
 ## Meeting Notes 2022-05-17 syttende mai
 Note-taker: Viktor S
 Participants: Anmol D, John W, Daniel L, Gizem C, Linnea I, Viktor S, Oscar E, David B, Lars H
