@@ -1,6 +1,8 @@
 ## Meeting Notes 2022-05-24
 Note-taker: Gizem Çaylak
+
 Participants: Daniel Lundén, Viktor Senderov, Oscar Eriksson, Lars Hummelgren
+
 Online: Gizem Çaylak, Linnea Ingmar,  William Rågstad, Anders Ågren Thuné, Viktor Palmkvist, David Broman
 
 **Pull requests**
