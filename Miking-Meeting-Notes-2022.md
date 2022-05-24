@@ -1,3 +1,24 @@
+## Meeting Notes 2022-05-24
+Note-taker: Gizem Çaylak
+Participants: Daniel Lundén, Viktor Senderov, Oscar Eriksson, Lars Hummelgren
+Online: Gizem Çaylak, Linnea Ingmar,  William Rågstad, Anders Ågren Thuné, Viktor Palmkvist, David Broman
+
+**Pull requests**
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/92
+  - We liked, merge
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/93
+  - Add test by compiling things
+  - Rebase since depends on 92, then ping David to merge.
+- Daniel: https://github.com/miking-lang/miking-benchmarks/pull/40
+  - We liked, merge
+- William: https://github.com/miking-lang/miking/pull/595
+  - No merge until Lars' review and failed tests are fixed then ping David.
+- Lars: https://github.com/miking-lang/miking/pull/596
+  - We liked, merge.
+
+**Discussion**
+- Miking meetings are 1-2 pm directly after lunch from now on.
+
 ## Meeting Notes 2022-05-19
 Note-taker: Viktor Palmkvist
 Participants: John Wikman, Daniel Lundén, Linnea Ingmar, Viktor Senderov, Oscar Eriksson, Lars Hummelgren
