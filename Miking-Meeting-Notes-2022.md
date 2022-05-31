@@ -1,3 +1,19 @@
+## Meeting Notes 2022-05-31
+Note-taker: Linnea Ingmar
+
+Participants: Daniel Lundén, Viktor Senderov, Gizem Çaylak, David Broman, Lars Hummelgren, Linnea Ingmar, John Wikman
+
+Online: William Rågstad, Anders Ågren Thuné
+
+**Pull requests**
+- Linnea: https://github.com/miking-lang/miking/pull/598/files
+  - Change the default prefix to something descriptive, then we like.
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/95
+  - We like, merge.
+- Anders: https://github.com/miking-lang/miking/pull/597
+  - We like, merge.
+
+
 ## Meeting Notes 2022-05-24
 Note-taker: Gizem Çaylak
 
