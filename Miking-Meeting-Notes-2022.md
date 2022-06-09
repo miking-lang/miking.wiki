@@ -1,3 +1,23 @@
+## Meeting Notes 2022-06-09
+Note-taker: Viktor Palmkvist
+
+Participants: Daniel Lundén, Viktor Senderov, Gizem Çaylak, David Broman, Lars Hummelgren, Oscar Eriksson
+
+Online: Anders Ågren Thuné, Linnea Ingmar
+
+**Pull requests**
+- Daniel: https://github.com/miking-lang/miking/pull/600
+  - We like
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/96
+  - The semantics of `Unknown` in the typechecker is currently like an `any`, we'd like it to be a type hole, i.e., initially unknown but will be inferred to be some specific type. Anders will look into it.
+  - We like
+- Linnea: https://github.com/miking-lang/trellis-dsl/pull/6
+  - We like
+- Linnea: https://github.com/miking-lang/miking/pull/599
+  - We like
+- Anders: https://github.com/miking-lang/miking/pull/601
+  - We like
+
 ## Meeting Notes 2022-05-31
 Note-taker: Linnea Ingmar
 
