@@ -1,3 +1,19 @@
+## Meeting Notes 2022-06-14
+Note-taker: Gizem Çaylak
+
+Participants: Daniel Lundén, Viktor Senderov, Viktor Palmkvist, Linnea Ingmar
+
+Online: Gizem Çaylak, Anders Ågren Thuné, William Rågstad
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/602
+  - We like but if you wanna include . tuple projection then fix it in pretty printer
+- Anders: https://github.com/miking-lang/miking/pull/604
+  - We like
+- Viktor S: https://github.com/miking-lang/miking-dppl/pull/97
+  - Unit test fails
+  - We liked but not ready to merge yet
+
 ## Meeting Notes 2022-06-09
 Note-taker: Viktor Palmkvist
 
