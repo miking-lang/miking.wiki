@@ -389,7 +389,7 @@ Participants: Viktor Palmkvist, Linnea Ingmar, David Broman, John Wikman, Anders
 ## Meeting Notes 2022-03-03
 Note-taker: Viktor Palmkvist
 
-Participants: Daniel Lundén, John Wikman, Gizem Caylak, Linnea Ingmar, Viktor Palmkvist, Lars Hummelgren, Anders Ågren Thuné, William Rågsted, Oscar Eriksson
+Participants: Daniel Lundén, John Wikman, Gizem Caylak, Linnea Ingmar, Viktor Palmkvist, Lars Hummelgren, Anders Ågren Thuné, William Rågstad, Oscar Eriksson
 
 **Pull requests**
 - Lars: https://github.com/miking-lang/miking/pull/550
@@ -403,7 +403,7 @@ Participants: Daniel Lundén, John Wikman, Gizem Caylak, Linnea Ingmar, Viktor P
 ## Meeting Notes 2022-03-01
 Note-taker: Daniel Lundén
 
-Participants: Daniel Lundén, Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Oscar Eriksson, John Wikman, William Rågsted, Viktor Palmkvist
+Participants: Daniel Lundén, Lars Hummelgren, Gizem Caylak, Linnea Ingmar, Oscar Eriksson, John Wikman, William Rågstad, Viktor Palmkvist
 
 **Pull requests**
 - https://github.com/miking-lang/miking/pull/549 We like, merge.
