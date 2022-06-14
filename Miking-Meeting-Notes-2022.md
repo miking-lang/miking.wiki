@@ -9,7 +9,7 @@ Online: Gizem Çaylak, Anders Ågren Thuné, William Rågstad
 - Anders: https://github.com/miking-lang/miking/pull/602
   - We like but if you wanna include . tuple projection then fix it in pretty printer
 - Anders: https://github.com/miking-lang/miking/pull/604
-  - We like
+  - We like, merge
 - Viktor S: https://github.com/miking-lang/miking-dppl/pull/97
   - Unit test fails
   - We liked but not ready to merge yet
