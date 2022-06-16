@@ -1,3 +1,16 @@
+## Meeting Notes 2022-06-16
+Note-taker: Oscar Eriksson
+
+Participants: Daniel Lundén, Viktor Senderov, Gizem Çaylak, Oscar Eriksson
+
+Online: Linnea Ingmar, Anders Ågren Thuné, Viktor Palmkvist
+
+**Pull requests**
+- Daniel: https://github.com/miking-lang/miking/pull/605
+  - Fix type error in PR comment, then we like merge.
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/98
+  - We like, merge.
+
 ## Meeting Notes 2022-06-14
 Note-taker: Gizem Çaylak
 
