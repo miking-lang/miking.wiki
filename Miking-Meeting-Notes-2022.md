@@ -1,3 +1,21 @@
+## Meeting Notes 2022-06-21
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Senderov, Gizem Çaylak, Oscar Eriksson, David Broman, Linnea Ingmar, John Wikman
+
+Online: Anders Ågren Thuné, William Rågstad, Lars Hummelgren
+
+**Pull requests**
+- William: https://github.com/miking-lang/miking/pull/595
+  - Included in 607, we want to merge that one instead, so this one should be removed
+- William: https://github.com/miking-lang/miking/pull/607
+  - The tests should be run automatically (compile each file to js, run it with `node`, then run the original file with `mi eval` and `diff` the outputs, perhaps via process substitution)
+    - William makes an independent Makefile for the tests, then Oscar helps with integrating it
+  - Add a `.gitignore` in the `js` folder for the generated `.js` files
+  - Then we like
+- William: https://github.com/miking-lang/miking/pull/606
+  - We like
+
 ## Meeting Notes 2022-06-16
 Note-taker: Oscar Eriksson
 
