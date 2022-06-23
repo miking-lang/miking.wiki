@@ -1,3 +1,18 @@
+## Meeting Notes 2022-06-23
+Note-taker: John Wikman
+
+Participants: David Broman, Daniel Lundén, Viktor Senderov, Lars Hummelgren, Gizem Çaylak, John Wikman
+
+Online: Linnea Ingmar, Anders Ågren Thuné
+
+**Pull requests**
+- Linnea: https://github.com/miking-lang/miking/pull/608
+  - We like, but Daniel will fix some things in miking-dppl that this change will break.
+  - (The list optimization is an interesting use case for tuning.)
+
+**Discussion**
+- Utest generation with variant types. Lars should be able to fix this issues on his own.
+
 ## Meeting Notes 2022-06-21
 Note-taker: Viktor Palmkvist
 
