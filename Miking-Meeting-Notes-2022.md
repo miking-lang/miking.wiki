@@ -1,3 +1,22 @@
+## Meeting Notes 2022-06-28
+Note-taker: Lars Hummelgren
+
+Participants: Daniel Lundén, John Wikman, Lars Hummelgren, Oscar Eriksson, Linnea Ingmar, Gizem Çaylak
+
+Online: Anders Ågren Thuné
+
+**Pull requests**
+- Daniel
+  - https://github.com/miking-lang/miking/pull/609
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/610
+    - We like, merge when ready
+    - Needs to be merged after #608
+    - Daniel has to make another PR in DPPL before merge
+  - https://github.com/miking-lang/miking-dppl/pull/99
+    - We like, merge
+    - Should be merged at the same time as #608
+
 ## Meeting Notes 2022-06-23
 Note-taker: John Wikman
 
