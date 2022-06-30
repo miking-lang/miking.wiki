@@ -1,3 +1,21 @@
+## Meeting Notes 2022-06-30
+Note-taker: John Wikman
+
+Participants: Lars Hummelgren, John Wikman, Linnea Ingmar, Gizem Çaylak, Daniel Lundén
+
+Online: Anders Ågren Thuné
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/612
+  - We like.
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/100
+  - We like, but should be merged at the same time as [PR #610](https://github.com/miking-lang/miking/pull/610) since these are related.
+- Linnea: https://github.com/miking-lang/miking/pull/613
+  - We like, though some things Linnea wants to look closer at first. Will ping David when it is ready. Builds on top of [PR #610](https://github.com/miking-lang/miking/pull/610).
+
+**Discussion**
+- Discussed the need to handle the `all` type syntax in the transformations after the type checking. It has been causing some issues for Lars. Various approaches were discussed. Might need to revisit this in the future.
+
 ## Meeting Notes 2022-06-28
 Note-taker: Lars Hummelgren
 
