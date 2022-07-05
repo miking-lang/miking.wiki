@@ -1,3 +1,17 @@
+## Meeting Notes 2022-07-05
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, John Wikman,  Gizem Çaylak, Daniel Lundén, Viktor Senderov
+
+Online: Anders Ågren Thuné, Linnea Ingmar
+
+**Pull requests**
+- Gizem: https://github.com/miking-lang/miking/pull/615
+  - We liked, merge
+- Linnea: https://github.com/miking-lang/miking/pull/614
+  - We liked but after merging [#613](https://github.com/miking-lang/miking/pull/613), merge this.
+
+
 ## Meeting Notes 2022-06-30
 Note-taker: John Wikman
 
