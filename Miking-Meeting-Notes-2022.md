@@ -9,6 +9,8 @@ Participants: Lars Hummelgren, John Wikman,  Gizem Çaylak, Daniel Lundén, Vikt
 - Linnea + Gizem: https://github.com/miking-lang/miking-benchmarks/pull/41
   - We liked, merge
 
+Next Miking meeting is planned to be on August 16th. 
+
 ## Meeting Notes 2022-07-05
 Note-taker: Gizem Caylak
 
