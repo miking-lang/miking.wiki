@@ -1,3 +1,19 @@
+## Meeting Notes 2022-16-08
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, John Wikman,  Gizem Çaylak, Daniel Lundén, Viktor Palmkvist, David Broman
+Online: Anders Ågren Thuné, William Rågstad
+
+**Pull requests**
+- Lars : https://github.com/miking-lang/miking/pull/618
+  - In the documentation, indicate the static check + both flags will complain
+  - Renaming --debug-accelerate 
+  - Then, we liked merge.
+- William : https://github.com/miking-lang/miking/pull/617
+  - Trampolining by default, two flags : one to trampolining, one to to disable optimizations.
+  - Move FFI implementation to another PR (to be presented).
+  - Fix these, no need to review, we liked and ping David then merge.
+
 ## Meeting Notes 2022-07-07
 Note-taker: Gizem Caylak
 
