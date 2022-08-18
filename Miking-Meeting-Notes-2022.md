@@ -1,3 +1,20 @@
+## Meeting Notes 2022-18-08
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, John Wikman, Gizem Çaylak, Daniel Lundén, Viktor Palmkvist
+Online: William Rågstad
+
+**Pull requests**
+- Viktor : https://github.com/miking-lang/miking/pull/619
+  - We like, merge.
+- Linnea : https://github.com/miking-lang/miking/pull/616
+  - Wait until Daniel checks if this PR possibly affects dppl, then we, like
+    merge.
+**Draft PRs**
+- William : https://github.com/miking-lang/miking/pull/620
+  - We discussed this PR. William will look at the C external interface and try
+    to make the interface similar to it.
+
 ## Meeting Notes 2022-16-08
 Note-taker: Gizem Caylak
 
