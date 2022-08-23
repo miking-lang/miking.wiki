@@ -1,4 +1,21 @@
-## Meeting Notes 2022-18-08
+## Meeting Notes 2022-08-23
+Note-taker: Viktor Palmkvist
+
+Participants: John Wikman, Gizem Çaylak, Daniel Lundén, Viktor Palmkvist, David Broman
+Online: Linnea Ingmar, Anders Ågren Thuné
+
+**Pull requests**
+- Linnea: https://github.com/miking-lang/miking/pull/621
+  - We like
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/105
+  - We like
+
+**Discussion**
+True bootstrapping task force, not requiring the boot-parser hack
+- Goal: implement the current system, with minor improvements, rather than include research efforts
+- Current main members: Viktor and John, plan out the tasks some time next week
+
+## Meeting Notes 2022-08-18
 Note-taker: Oscar Eriksson
 
 Participants: Lars Hummelgren, John Wikman, Gizem Çaylak, Daniel Lundén, Viktor Palmkvist
