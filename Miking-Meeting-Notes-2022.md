@@ -1,8 +1,25 @@
+## Meeting Notes 2022-08-30
+Note-taker: Linnea Stjerna
+
+Online: Linnea Stjerna, David Broman, Oscar Eriksson, Lars Hummelgren, William Rågstad, John Wikman, Viktor Palmkvist, Anders Ågren Thuné, Daniel Lundén, Gizem Çaylak
+
+**Pull requests**
+- Daniel: https://github.com/miking-lang/miking/pull/623
+  - We like, merge
+- Viktor: https://github.com/miking-lang/miking/pull/622 (draft)
+  - People like the tool but there are drawbacks to the implementation
+  - Might be a good case study for redesigning language fragments
+  - For now, we do not merge but leave the PR open
+
+**Discussion**
+- The tuple projection construct in AST builder (`tupleproj_`) generates a non-symbolized name. We see no drawback in symbolizing the name if it introduces no overhead. Viktor P will try out the bootstrapping with and without symbolizing enabled. Long-term policy: the AST builder (and code transformations using them) should maintain the invariant that names are symbolized.
+- Task force for full bootstrapping (we went through the notes in [the open issue](https://github.com/miking-lang/miking/issues/624)). We like the proposal. We agreed that the improved include handling should not allow transitive `include`s. This will mean that we will have to add a lot of `include`s in the stdlib files that depend transitively on e.g. `bool.mc` right now.
+
 ## Meeting Notes 2022-08-23
 Note-taker: Viktor Palmkvist
 
 Participants: John Wikman, Gizem Çaylak, Daniel Lundén, Viktor Palmkvist, David Broman
-Online: Linnea Ingmar, Anders Ågren Thuné
+Online: Linnea Stjerna, Anders Ågren Thuné
 
 **Pull requests**
 - Linnea: https://github.com/miking-lang/miking/pull/621
@@ -32,7 +49,7 @@ Online: William Rågstad
   - We discussed this PR. William will look at the C external interface and try
     to make the interface similar to it.
 
-## Meeting Notes 2022-16-08
+## Meeting Notes 2022-08-16
 Note-taker: Gizem Caylak
 
 Participants: Lars Hummelgren, John Wikman,  Gizem Çaylak, Daniel Lundén, Viktor Palmkvist, David Broman
