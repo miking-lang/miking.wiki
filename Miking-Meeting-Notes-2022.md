@@ -1,3 +1,18 @@
+## Meeting Notes 2022-09-08
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, John Wikman, Daniel Lundén, Gizem Çaylak
+
+**Pull requests**
+General note: there is a problem with the Owl package that causes tests to fail on Mac. Merge PRs after fixing Owl problem.
+- Lars: https://github.com/miking-lang/miking/pull/627
+  - We like, merge 
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/107
+  - We like, merge
+- Daniel: https://github.com/miking-lang/miking/pull/628
+  - We close this PR :( (instead optimization will be embedded in miking-dppl/107)
+
+
 ## Meeting Notes 2022-08-30
 Note-taker: Linnea Stjerna
 
