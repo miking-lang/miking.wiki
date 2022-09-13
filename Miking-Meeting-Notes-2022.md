@@ -1,3 +1,19 @@
+## Meeting Notes 2022-09-13
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, John Wikman, Daniel Lundén, Viktor Palmkvist, David Broman
+Online: Oscar Eriksson
+
+**Pull requests**
+- Viktor: https://github.com/miking-lang/miking/pull/625
+  - We like, merge
+- Lars: https://github.com/miking-lang/miking/pull/629
+  - Fixes build errors on MacOS, should be merged before other PRs
+  - We like, merge
+
+**Discussions**
+- Merging of ASTs
+
 ## Meeting Notes 2022-09-08
 Note-taker: Gizem Caylak
 
