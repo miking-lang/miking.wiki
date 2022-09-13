@@ -12,7 +12,7 @@ Online: Oscar Eriksson
   - We like, merge
 
 **Discussions**
-- Merging of ASTs
+- We discussed an approach for merging ASTs.
 
 ## Meeting Notes 2022-09-08
 Note-taker: Gizem Caylak
