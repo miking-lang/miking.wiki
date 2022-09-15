@@ -1,3 +1,17 @@
+## Meeting Notes 2022-09-15
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, Gizem Çaylak, Daniel Lundén, David Broman
+Online: Viktor Palmkvist
+
+**Pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/632
+  - We like, merge
+
+**Discussions**
+- TyAlls in lambda lifting. Lars will try an approach for this.
+- https://github.com/miking-lang/miking-dppl/pull/102 is ready for merge.
+
 ## Meeting Notes 2022-09-13
 Note-taker: Lars Hummelgren
 
