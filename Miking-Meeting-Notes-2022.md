@@ -1,3 +1,28 @@
+## Meeting Notes 2022-09-22
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, Gizem Çaylak, Daniel Lundén, David Broman, Lars Hummelgren
+Online: Anders Ågren Thuné
+
+**Pull requests**
+- Lars:
+  - https://github.com/miking-lang/miking/pull/633
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/634
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/636
+    - We like, merge.
+- Daniel:
+  - https://github.com/miking-lang/miking/pull/635
+    - We like, merge.
+  - https://github.com/miking-lang/miking-dppl/pull/108
+    - We like, merge.
+  - https://github.com/miking-lang/miking-benchmarks/pull/42
+    - We like, merge. Viktor and/or Linnea might want to have a look.  
+
+**Merge order**
+635, 108, 42, whatever
+
 ## Meeting Notes 2022-09-15
 Note-taker: Lars Hummelgren
 
