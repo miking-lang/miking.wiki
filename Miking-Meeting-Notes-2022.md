@@ -1,3 +1,19 @@
+## Meeting Notes 2022-09-29
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, Viktor Palmkvist, Daniel Lundén
+
+**Pull requests**
+- Viktor:
+  - https://github.com/miking-lang/miking/pull/637
+    - We like, merge
+- Daniel:
+  - https://github.com/miking-lang/miking-dppl/pull/110
+    - Related issues mentioned in PR can be closed
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/111
+    - We like, merge
+
 ## Meeting Notes 2022-09-22
 Note-taker: Oscar Eriksson
 
