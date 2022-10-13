@@ -8,7 +8,7 @@ Participants: Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, John Wikman, Osca
   - https://github.com/miking-lang/miking/pull/638
     - We like, merge.
   - https://github.com/miking-lang/miking-docker/pull/6
-    - Will be fixed, then John will ping David to be merged.
+    - Depends on #638, will be fixed, then John will ping David to be merged.
 - Viktor:
   - https://github.com/miking-lang/miking/pull/639
     - Update the description of the flag, then we liked merge.
