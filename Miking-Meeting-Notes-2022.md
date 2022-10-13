@@ -1,3 +1,18 @@
+## Meeting Notes 2022-10-13
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, Viktor Palmkvist, Gizem Caylak, John Wikman, Oscar Eriksson, David Broman
+
+**Pull requests**
+- John:
+  - https://github.com/miking-lang/miking/pull/638
+    - We like, merge.
+  - https://github.com/miking-lang/miking-docker/pull/6
+    - Will be fixed, then John will ping David to be merged.
+- Viktor:
+  - https://github.com/miking-lang/miking/pull/639
+    - Update the description of the flag, then we liked merge.
+
 ## Meeting Notes 2022-09-29
 Note-taker: Lars Hummelgren
 
