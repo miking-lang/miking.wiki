@@ -1,3 +1,20 @@
+## Meeting Notes 2022-10-18
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, Gizem Caylak, John Wikman, Daniel Lunden, Oscar Eriksson, Anders Ågren Thuné
+
+**Pull requests**
+- Daniel:
+  - https://github.com/miking-lang/miking/pull/640
+    - Check with Viktor P. for the bindf_ change and then we liked, merge.
+  - https://github.com/miking-lang/miking-dppl/pull/112
+    - First fix and merge #109 with @Lars, after that @Daniel will solve the conflicts (then will ping to merge)
+  - https://github.com/miking-lang/miking-benchmarks/pull/43
+    - We liked, merge
+- Lars:
+  - https://github.com/miking-lang/miking-dppl/pull/109
+    - Presented, and will ping David when it is ready to be merged.
+
 ## Meeting Notes 2022-10-13
 Note-taker: Gizem Caylak
 
