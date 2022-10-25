@@ -1,3 +1,13 @@
+## Meeting Notes 2022-10-25
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, Gizem Caylak, John Wikman, Daniel Lunden, Oscar Eriksson, David Broman, William Rågstad, Viktor Palmkvist
+
+**Pull requests**
+- William:
+  - https://github.com/miking-lang/miking/pull/642
+    - We liked, merge.
+
 ## Meeting Notes 2022-10-18
 Note-taker: Gizem Caylak
 
