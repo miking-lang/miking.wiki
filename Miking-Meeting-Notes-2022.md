@@ -1,3 +1,16 @@
+## Meeting Notes 2022-11-03
+Note-taker: Viktor Palmkvist
+
+Participants: Lars Hummelgren, Gizem Caylak, John Wikman, Daniel Lunden, Oscar Eriksson, David Broman, Oscar Eriksson
+
+**Pull requests**
+- Oscar:
+  - https://github.com/miking-lang/miking-dppl/pull/115
+    - We like, but there's a bit more to be done. Further discussions will happen outside of miking meetings, then merge.
+
+**Discussion**
+- It would be nice to be able to run inference things and interactively end it, and/or be able to resume an earlier run if you end up needing to run for longer.
+
 ## Meeting Notes 2022-10-25
 Note-taker: Oscar Eriksson
 
