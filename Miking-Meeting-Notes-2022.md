@@ -3,8 +3,7 @@ Note-taker: John Wikman
 
 Participants: David Broman, Lars Hummelgren, Oscar Eriksson, John Wikman, Gizem Çaylak
 
-**Pull requests**
-None
+**(No pull requests)**
 
 **Discussion**
 - Planning for the Miking release workshop. David has set up a spreadsheet with the tasks to be performed.
