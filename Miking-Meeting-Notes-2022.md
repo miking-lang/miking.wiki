@@ -1,3 +1,14 @@
+## Meeting Notes 2022-11-08
+Note-taker: John Wikman
+
+Participants: David Broman, Lars Hummelgren, Oscar Eriksson, John Wikman, Gizem Çaylak
+
+**Pull requests**
+None
+
+**Discussion**
+- Planning for the Miking release workshop. David has set up a spreadsheet with the tasks to be performed.
+
 ## Meeting Notes 2022-11-03
 Note-taker: Viktor Palmkvist
 
