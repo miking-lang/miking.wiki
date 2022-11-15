@@ -1,3 +1,24 @@
+## Meeting Notes 2022-11-15
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, Gizem Caylak, John Wikman, Daniel Lunden, Oscar Eriksson, David Broman, Oscar Eriksson, Viktor Palmkvist, William Rågstad, Anders Ågren Thuné
+
+**Pull requests**
+- Daniel:
+  - https://github.com/miking-lang/miking/pull/645
+    - We liked, merge.
+  - https://github.com/miking-lang/miking-dppl/pull/118
+    - We liked, merge. (@Oscar #115 will be closed)
+  - https://github.com/miking-lang/miking-benchmarks/pull/44
+    - We liked, merge.
+- Anders:
+  - https://github.com/miking-lang/miking/pull/644
+    - We liked, merge
+  - https://github.com/miking-lang/miking/pull/646
+    - @Anders will test it and then ping David.
+  - https://github.com/miking-lang/miking/pull/647
+    - This contains previous ones so wait until @Anders ping.
+
 ## Meeting Notes 2022-11-08
 Note-taker: John Wikman
 
