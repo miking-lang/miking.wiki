@@ -1,7 +1,20 @@
+## Meeting Notes 2022-11-17
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, Gizem Caylak, John Wikman, Daniel Lunden, Oscar Eriksson, David Broman, Viktor Palmkvist, Nikolaus Huber 
+
+**Pull requests**
+- Viktor:
+   - https://github.com/miking-lang/miking/pull/648
+     - We liked, merge after #644-#647.
+
+**Discussion**
+Lars presented a proof of concept for dynamic loading of externals. It looks promising for the interpreter but a bit more thinking is required for the compilation. There are some issues with dynamic loading and the Owl library. Therefore, projects that depends on this library should consider moving awway from this dependecy.
+
 ## Meeting Notes 2022-11-15
 Note-taker: Gizem Caylak
 
-Participants: Lars Hummelgren, Gizem Caylak, John Wikman, Daniel Lunden, Oscar Eriksson, David Broman, Oscar Eriksson, Viktor Palmkvist, William Rågstad, Anders Ågren Thuné
+Participants: Lars Hummelgren, Gizem Caylak, John Wikman, Daniel Lunden, Oscar Eriksson, David Broman, Viktor Palmkvist, William Rågstad, Anders Ågren Thuné
 
 **Pull requests**
 - Daniel:
