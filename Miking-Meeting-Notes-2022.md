@@ -1,3 +1,19 @@
+## Meeting Notes 2022-11-24
+Note-taker: Gizem Caylak
+
+Participants: Lars Hummelgren, Gizem Caylak, John Wikman, Daniel Lunden, Oscar Eriksson,  Viktor Palmkvist
+**Pull requests**
+- John:
+  - https://github.com/miking-lang/miking-docker/pull/7
+    - We like and merge.
+    - Note: @Oscar will add this to the GitHub action.
+- Daniel:
+  - https://github.com/miking-lang/miking-benchmarks/pull/45
+    - We like and merge.
+- Linnea:
+  - https://github.com/miking-lang/miking/pull/650
+    - We like and merge.
+
 ## Meeting Notes 2022-11-17
 Note-taker: Oscar Eriksson
 
