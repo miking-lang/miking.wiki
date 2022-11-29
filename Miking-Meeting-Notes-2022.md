@@ -1,3 +1,19 @@
+## Meeting Notes 2022-11-29
+Note-taker: Viktor Palmkvist
+
+Participants: Lars Hummelgren, John Wikman, Oscar Eriksson
+**Pull requests**
+- Oscar: https://github.com/miking-lang/miking/pull/651
+  - We like
+- Oscar: https://github.com/miking-lang/miking-vscode/pull/24
+  - We like. We are not sure who is the owner of the repo though, it hasn't been updated for a while.
+
+**Discussion:**
+- On renaming tensors: John would like to avoid adding a reserved name with new syntax on type level.
+  - Could follow rust: `[Int; 1, 2]` is a two-dimensional array with dimensions 1 and 2.
+  - Discussion around https://github.com/miking-lang/miking/issues/643
+  - Also connected to refinement types and previous discussion on integer sizes: https://github.com/miking-lang/miking/wiki/Miking-Meeting-Notes-2022#meeting-notes-2022-02-03
+
 ## Meeting Notes 2022-11-24
 Note-taker: Gizem Caylak
 
