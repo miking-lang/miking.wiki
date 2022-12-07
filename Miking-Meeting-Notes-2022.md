@@ -1,3 +1,21 @@
+## Meeting Notes 2022-12-06
+Note-taker: John Wikman
+
+Participants: Viktor Senderov, Gizem Çaylak, Viktor Palmkvist, Lars Hummelgren, John Wikman, Oscar Eriksson, Linnea Stjerna, Anders Ågren Thuné, David Broman
+
+**Pull requests**
+
+- Oscar:
+   - https://github.com/miking-lang/miking/pull/655
+     - We like
+- Linnea:
+   - https://github.com/miking-lang/miking/pull/654
+     - We like
+
+**Discussion**
+
+- Miking workshop planning
+
 ## Meeting Notes 2022-11-29
 Note-taker: Viktor Palmkvist
 
