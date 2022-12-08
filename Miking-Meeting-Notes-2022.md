@@ -1,3 +1,27 @@
+## Meeting Notes 2022-12-08
+Note-taker: Gizem Caylak
+
+Participants: Viktor Senderov, Gizem Çaylak, Viktor Palmkvist, Lars Hummelgren, John Wikman, Linnea Stjerna, Anders Ågren Thuné, David Broman
+
+**Pull requests**
+
+- Lars:
+   - https://github.com/miking-lang/miking/pull/656
+     - Test this with miking-dppl
+- Viktor P.:
+   - https://github.com/miking-lang/miking/pull/657
+     - We liked,merge
+- Oscar:
+   - https://github.com/miking-lang/miking/pull/658
+     - We liked,merge
+- Viktor S.:
+   - https://github.com/miking-lang/miking-dppl/pull/121
+     - We liked but it shouldn't be public yet.
+
+**Discussion**
+
+- Miking workshop planning
+
 ## Meeting Notes 2022-12-06
 Note-taker: John Wikman
 
