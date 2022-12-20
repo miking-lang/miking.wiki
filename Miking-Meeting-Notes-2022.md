@@ -1,3 +1,38 @@
+## Meeting Notes 2022-12-20
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, David Broman, Lars Hummelgren, Anders Ågren Thuné, Gizem Caylak, John Wikman, Linnea Stjerna, Viktor Palmkvist, Oscar Eriksson
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/659. We like, merge.
+- https://github.com/miking-lang/miking-docker/pull/9. We like, merge.
+- https://github.com/miking-lang/miking/pull/660. If the automated tests pass, remove lowering for mi-lite. Then we like, merge.
+- https://github.com/miking-lang/miking-emacs/pull/11. Merged already (we like).
+
+**Goals for 2023 and beyond (sorted by priority, descending)**
+- Add proper bootstrapping (https://github.com/miking-lang/miking/issues/624).
+  - LR parser
+  - MLang translation
+  - Dead code elimination
+- Set up Miking association.
+- Arrange contributor introduction meeting.
+- Construct contributor agreement and add contribution guide to website.
+- Improve error messages generally.
+- Improve documentation (README, website).
+  - Tutorials
+  - Official installation page
+- Improve handling of externals.
+- Add REPL for mi, including work on mi eval.
+- Add MExpr with support for imperative constructs (loop, break, return, statements). Investigate join points.
+- Add dive operator with partial evaluation.
+- Add nested parsing.
+
+**Backlog**
+- Discuss PR merging routines for Miking text editor repositories.
+
+The first Miking meeting for 2023 will take place on January 12, 13:00.
+
+
 ## Meeting Notes 2022-12-08
 Note-taker: Gizem Caylak
 
