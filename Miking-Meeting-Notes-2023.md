@@ -1,3 +1,23 @@
+## Meeting Notes 2023-01-24
+Note-taker: John Wikman
+
+Participants: Lars Hummelgren, John Wikman, Johan Adamsson, Linnea Stjerna, Viktor Palmkvist
+
+**Pull requests**
+ - Lars:
+    - https://github.com/miking-lang/miking-dppl/pull/123
+       - We like.
+    - https://github.com/miking-lang/miking/pull/671
+       - We like.
+    - https://github.com/miking-lang/miking/pull/672
+       - We like.
+ - John:
+    - https://github.com/miking-lang/miking-docker/pull/10
+       - We like.
+ - Viktor P:
+    - https://github.com/miking-lang/miking/pull/674
+       - We like. To be tested in parallel with the makefile setup. Will not replace `make test-all` as the primary test setup yet.
+
 ## Meeting Notes 2023-01-12
 Note-taker: Daniel Lundén
 
