@@ -1,3 +1,23 @@
+## Meeting Notes 2023-01-26
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, John Wikman, Viktor Palmkvist, Johan Adamsson, Oscar Eriksson
+
+**Discussions**
+- Issues
+  - #221 is resolved and can be closed
+  - #498 and #574 refer to the same issue (as stated in a comment in #574)
+    - Close #498 and refer to #574, as it identifies the problem
+    - Should use `eqString`, but could check and have a warning if `isPrefix` but not `eqString` matches (did you mean...)
+  - #566 was fixed by PR #598 and should be closed
+  - We propose adding a label for good first issues
+    - #208 and #664
+    - We would like a better way to add labels
+- LR(k) parser progress
+  - Constructing the parse table is done
+  - Remaining work is to construct an AST for the generated parser
+- Remaining work for full bootstrapping
+
 ## Meeting Notes 2023-01-24
 Note-taker: John Wikman
 
