@@ -1,3 +1,22 @@
+## Meeting Notes 2023-01-31
+Note-taker: John Wikman
+
+Participants: Lars Hummelgren, Viktor Palmkvist, Daniel Lundén, John Wikman, Gizem Çaylak, David Broman, Oscar Eriksson, Linnea Stjerna
+
+**Pull requests**
+- Lars:
+   - https://github.com/miking-lang/miking/pull/675
+      - We like.
+   - https://github.com/miking-lang/miking/pull/676
+      - We like.
+   - https://github.com/miking-lang/miking/pull/678
+      - We like.
+
+**Discussions**
+- Issues
+  - https://github.com/miking-lang/miking/issues/677
+     - Discussed the possibility of using non-standard pretty printers for utests
+
 ## Meeting Notes 2023-01-26
 Note-taker: Lars Hummelgren
 
