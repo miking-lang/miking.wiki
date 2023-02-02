@@ -1,3 +1,27 @@
+## Meeting Notes 2023-02-02
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, Daniel Lundén, Oscar Eriksson, Viktor Palmkvist, David Broman, Johan Adamsson, Gizem Çaylak, Linnea Stjerna, Asta Olofsson
+
+**Pull requests**
+- Daniel
+  - https://github.com/miking-lang/miking/pull/679 (John's PR)
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/126
+    - We like, merge
+  - https://github.com/miking-lang/miking-benchmarks/pull/46
+    - Need to discuss the naming convention (and usability in general) at a later point
+    - We like, merge
+- Viktor
+  - https://github.com/miking-lang/miking/pull/674
+    - Use as a development tool together with a simpler test system (currently make).
+    - Sketch different folder structure (in future PR) to decrease number of files in the root of repo.
+    - We like, merge
+
+**Discussions**
+- Build system and versioning discussions.
+- Java bytecode generation.
+
 ## Meeting Notes 2023-01-31
 Note-taker: John Wikman
 
