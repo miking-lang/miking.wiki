@@ -1,3 +1,17 @@
+## Meeting Notes 2023-02-14
+Note-taker: Daniel Lundén
+
+Participants: Daniel Lundén, David Broman, Asta Olofsson, Gizem Caylak, Johan Adamsson, Linnea Stjerna, Viktor Palmkvist, Oscar Eriksson.
+
+**Pull requests (in merge order)**
+- https://github.com/miking-lang/miking/pull/680. We like, merge.
+- https://github.com/miking-lang/miking/pull/681. Ping Oscar after merging 680. After rebase, we like, merge.
+- https://github.com/miking-lang/miking-dppl/pull/127. We like, merge.
+- https://github.com/miking-lang/miking-dppl/pull/128. Ping Viktor after merging 127. After rebase, we like, merge.
+
+**Discussion**
+- Asta presented her progress on the JVM backend.
+
 ## Meeting Notes 2023-02-02
 Note-taker: Lars Hummelgren
 
