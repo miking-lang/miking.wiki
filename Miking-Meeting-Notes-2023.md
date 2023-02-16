@@ -1,3 +1,19 @@
+## Meeting Notes 2023-02-16
+Note-taker: Viktor Palmkvist
+
+Participants: Daniel Lundén, David Broman, Asta Olofsson, Johan Adamsson, Linnea Stjerna, Oscar Eriksson, Lars Hummelgren, John Wikman
+
+**Pull requests (in merge order)**
+- Oscar: https://github.com/miking-lang/miking/pull/682. We like, merge.
+- Asta: https://github.com/miking-lang/miking/pull/683.
+  - Add the bash scripts for compiling and running, as well as a new script for downloading the .jar files (temporary solutions, until the compiler and/or our build system deals with this stuff).
+  - Also minor documentation on how to run and test, but no need for automated tests yet.
+  - Asta pings Lars, Lars does a sanity-check, then we like, merge.
+
+**Discussion**
+Thoughts on more automated testing of series of PRs. Viktor will make a first prototype of the thing.
+Some discussion on performance and oddities of the OCaml backend (it won't inline a condition that's let-bound just before an if).
+
 ## Meeting Notes 2023-02-14
 Note-taker: Daniel Lundén
 
