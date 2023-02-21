@@ -1,3 +1,14 @@
+## Meeting Notes 2023-02-21
+Note-taker: Oscar Eriksson
+
+Participants: Viktor Palmkvist, Daniel Lundén, David Broman, Asta Olofsson, Johan Adamsson, Linnea Stjerna, Lars Hummelgren, John Wikman, Mattias Grenfeldt, Wiktor Dobrosierdow, Gizem Caylak
+
+**Pull requests**
+- Viktor: https://github.com/miking-lang/miking-dppl/pull/129. We like, merge.
+
+**Discussion**
+Wiktor presented his ideas on the FFI. The proposal was mainly based on https://github.com/miking-lang/miking/issues/586. During the discussion Viktor proposed to consider the interpreter as just another FFI backend. This suggestion was generally agreed to be a good idea as we would not have to special case how we handle externals in interpreted code.
+
 ## Meeting Notes 2023-02-16
 Note-taker: Viktor Palmkvist
 
