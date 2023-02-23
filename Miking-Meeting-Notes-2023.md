@@ -7,6 +7,7 @@ Participants: Daniel Lundén, David Broman, Asta Olofsson, Johan Adamsson, Linne
 - Oscar: https://github.com/miking-lang/miking/pull/687. We like, merge.
 - John: https://github.com/miking-lang/miking/pull/669. We like, merge. A follow-up PR should include automatic `utest`s for the generated parser.
 
+**Discussion**
 We discussed compilation of functions to JVM.
 
 ## Meeting Notes 2023-02-21
