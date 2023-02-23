@@ -1,3 +1,14 @@
+## Meeting Notes 2023-02-23
+Note-taker: Linnea Stjerna
+
+Participants: Daniel Lundén, David Broman, Asta Olofsson, Johan Adamsson, Linnea Stjerna, Lars Hummelgren, John Wikman, Elias Castegren, Anders Ågren Thuné
+
+**Pull requests**
+- Oscar: https://github.com/miking-lang/miking/pull/687. We like, merge.
+- John: https://github.com/miking-lang/miking/pull/669. We like, merge. A follow-up PR should include automatic `utest`s for the generated parser.
+
+We discussed compilation of functions to JVM.
+
 ## Meeting Notes 2023-02-21
 Note-taker: Oscar Eriksson
 
