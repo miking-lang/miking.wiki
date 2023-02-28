@@ -1,3 +1,17 @@
+## Meeting Notes 2023-02-28
+Note-taker: Viktor Palmkvist
+
+Participants: Daniel Lundén, David Broman, Asta Olofsson, Johan Adamsson, Linnea Stjerna, John Wikman, Oscar Eriksson
+
+**Pull requests**
+- Lars, John presenting: https://github.com/miking-lang/miking/pull/688
+  - Postponing until Thursday due to questions on what we feel `smap` *should* do.
+- Viktor: https://github.com/miking-lang/miking/pull/689
+  - We like
+
+**Discussion**
+We'll have a separate meeting on the bootstrapping process and report on a miking meeting next week.
+
 ## Meeting Notes 2023-02-23
 Note-taker: Linnea Stjerna
 
