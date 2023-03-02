@@ -7,10 +7,10 @@ Participants: John Wikman, Johan Adamsson, Asta Olofsson, Lars Hummelgren, Linne
 - Linnea: https://github.com/miking-lang/miking/pull/690
   - We like, but wait to see with PR 688
 - Lars: https://github.com/miking-lang/miking/pull/688
-  - Try out whether applying `smap` on the `display` of `TyAlias`
+  - Try whether applying `smap` on the `display` of `TyAlias` fixes this (and PR 690)
 
 **Discussion**
-- Utest custom pretty-printing options
+- Utest custom pretty-printing options (https://github.com/miking-lang/miking/issues/677)
   - Has to be a record & we supply helper functions
   - Syntactic distinction to show which case we're using
   - Force use of "special" record syntax, we can't extract out the record
