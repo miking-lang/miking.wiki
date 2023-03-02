@@ -1,3 +1,22 @@
+## Meeting Notes 2023-03-02
+Note-taker: Lars Hummelgren
+
+Participants: John Wikman, Johan Adamsson, Asta Olofsson, Lars Hummelgren, Linnea Stjerna, Viktor Palmkvist, Gizem Caylak
+
+**Pull requests**
+- Linnea: https://github.com/miking-lang/miking/pull/690
+  - We like, but wait to see with PR 688
+- Lars: https://github.com/miking-lang/miking/pull/688
+  - Try out whether applying `smap` on the `display` of `TyAlias`
+
+**Discussion**
+- Utest custom pretty-printing
+  - Has to be a record & we supply helper functions
+  - Syntactic distinction to show which case we're using
+  - Force use of "special" record syntax, we can't extract out the record
+  - Update type checker to not check consistency between using and test arguments (2nd pass in type check)
+- John presented progress on MLang AST and pretty-printer
+
 ## Meeting Notes 2023-02-28
 Note-taker: Viktor Palmkvist
 
