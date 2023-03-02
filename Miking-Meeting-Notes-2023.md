@@ -10,7 +10,7 @@ Participants: John Wikman, Johan Adamsson, Asta Olofsson, Lars Hummelgren, Linne
   - Try out whether applying `smap` on the `display` of `TyAlias`
 
 **Discussion**
-- Utest custom pretty-printing
+- Utest custom pretty-printing options
   - Has to be a record & we supply helper functions
   - Syntactic distinction to show which case we're using
   - Force use of "special" record syntax, we can't extract out the record
