@@ -1,3 +1,25 @@
+## Meeting Notes 2023-03-07
+Note-taker: Viktor Palmkvist
+
+Participants: John Wikman, Johan Adamsson, Asta Olofsson, Lars Hummelgren, Oscar Eriksson, David Broman, Linnea Stjerna
+
+**Pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/688
+  - Updated since last, ready to merge now
+- John: https://github.com/miking-lang/miking/pull/694
+  - Break out `include` in `Expr` then we like (John pings David)
+- John: https://github.com/miking-lang/miking-docker/pull/11
+  - We like (just a hash update, no presentation)
+- John: https://github.com/miking-lang/miking/pull/695
+  - We like
+- Lars: https://github.com/miking-lang/miking/pull/698
+  - Keep the `clean` functions in case of aborted runs, then we like
+- Lars: https://github.com/miking-lang/miking/pull/697
+  - Test with `--debug-phases` to analyze the gains a little bit, then we most likely like
+
+**Discussion**
+Loose thoughts on dropping the builtin sequence type in favor of a more standard array, then implementing ropes on top of that and using universal collection types where we would previously have used ropes. Needs more detailed discussion, so we postpone for later.
+
 ## Meeting Notes 2023-03-02
 Note-taker: Lars Hummelgren
 
