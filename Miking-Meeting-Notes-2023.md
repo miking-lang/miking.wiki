@@ -1,3 +1,20 @@
+## Meeting Notes 2023-03-09
+Note-taker: Lars Hummelgren
+
+Participants: John Wikman, Johan Adamsson, Asta Olofsson, Lars Hummelgren, David Broman, Gizem Caylak, Viktor Palmkvist, Linnea Stjerna, Daniel Lundén
+
+**Pull requests**
+- John: https://github.com/miking-lang/miking/pull/696
+  - We like, merge
+- Daniel: https://github.com/miking-lang/miking/pull/693
+  - Clarify that "some systems" includes Macs. Daniel will ping David after the fix.
+  - We like, merge
+- Asta:
+  - https://github.com/miking-lang/miking/pull/683
+    - Manually re-run tests on GitHub (again) and merge before #700
+  - https://github.com/miking-lang/miking/pull/700
+    - Add utests for the compiler, then we like
+
 ## Meeting Notes 2023-03-07
 Note-taker: Viktor Palmkvist
 
