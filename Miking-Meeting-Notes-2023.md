@@ -1,3 +1,23 @@
+## Meeting Notes 2023-03-14
+Note-taker: Viktor Palmkvist
+
+Participants: John Wikman, Johan Adamsson, Asta Olofsson, Lars Hummelgren, Viktor Palmkvist, Linnea Stjerna, Oscar Eriksson, Anders Ågren Thuné
+
+**Pull requests**
+- Viktor: https://github.com/miking-lang/miking/pull/702
+  - We like, merge
+- Viktor: https://github.com/miking-lang/miking/pull/699
+  - We like, merge
+- John: https://github.com/miking-lang/miking-docker/pull/12
+  - We like, merge
+- Lars: https://github.com/miking-lang/miking/pull/704
+  - We like, merge
+- Oscar: https://github.com/miking-lang/miking/pull/705
+  - Oscar will write a bit more in the description, then we like, merge
+
+**Discussion**
+We decided to start documenting what we need for refactoring our tests and makefile setup, since it's making it a little bit tricky to setup the Java tests. Progress tracked in https://github.com/miking-lang/miking/issues/707. The first step is to document the tests that are a bit different from the normal tests (e.g., need dependencies, need to be built/run with other flags, etc.).
+
 ## Meeting Notes 2023-03-09
 Note-taker: Lars Hummelgren
 
