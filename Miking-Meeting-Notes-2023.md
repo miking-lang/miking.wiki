@@ -9,7 +9,7 @@ Participants: Viktor Palmkvist, David Broman, Lars Hummelgren, Johan Adamsson, J
 - Oscar: https://github.com/miking-lang/miking/pull/691
   - Presented it again now that David is present as well. We like, merge.
 - Linnea: https://github.com/miking-lang/miking/pull/706
-  - We like, merge.
+  - We like, but Linnea adds some minor things first and pings David when fixed.
 
 **Discussion**
 Discussed starting the Miking Organization. Plan to have first meeting on 2023-03-23. Lars and John will look at an contributor agreement beforehand.
