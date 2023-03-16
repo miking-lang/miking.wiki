@@ -1,3 +1,20 @@
+## Meeting Notes 2023-03-16
+Note-taker: John Wikman
+
+Participants: Viktor Palmkvist, David Broman, Lars Hummelgren, Johan Adamsson, John Wikman, Anders Ågren Thuné, Linnea Stjerna, Oscar Eriksson
+
+**Pull requests**
+- Viktor: https://github.com/miking-lang/miking/pull/708
+  - We like, some things need to be fixed and Viktor pings David when it is fixed, then merge.
+- Oscar: https://github.com/miking-lang/miking/pull/691
+  - Presented it again now that David is present as well. We like, merge.
+- Linnea: https://github.com/miking-lang/miking/pull/706
+  - We like, merge.
+
+**Discussion**
+Discussed starting the Miking Organization. Plan to have first meeting on 2023-03-23. Lars and John will look at an contributor agreement beforehand.
+Also discussed future project management utilities.
+
 ## Meeting Notes 2023-03-14
 Note-taker: Viktor Palmkvist
 
