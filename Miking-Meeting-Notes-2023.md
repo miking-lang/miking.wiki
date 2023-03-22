@@ -1,3 +1,18 @@
+## Meeting Notes 2023-03-21
+Note-taker: David Broman
+
+Participants: Viktor Palmkvist, David Broman, Lars Hummelgren, Johan Adamsson, John Wikman, Anders Ågren Thuné, Linnea Stjerna, Oscar Eriksson, Asta Olofsson, and Mattias Grenfeldt
+
+**Pull requests**
+No pull requests this time.
+
+**Discussion**
+We discussed pros and cons of starting a non-profit organization called Miking Association. The benefit would be that we can transfer copyright using a Contributor License Agreement (CLA), and that this would enable us to change the license in the future (some open source organizations require that). The main downside is the extra administrative overhead. We made a poll, and it was clear that the core Miking group was not interested in more administration. 
+
+An alternative is to use a Developer Certificate of Origin (DSO) and that we state that "Miking Contributors" hold the copyright (part of the MIT license). This is a more lightweight process with both the pros and cons that it is hard to change the license in the future. 
+
+We will discuss this and hopefully take a decision on Thursday. 
+
 ## Meeting Notes 2023-03-16
 Note-taker: John Wikman
 
