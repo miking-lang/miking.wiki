@@ -1,3 +1,18 @@
+## Meeting Notes 2023-03-23
+Note-taker: Lars Hummelgren
+
+Participants: Viktor Palmkvist, Johan Adamsson, Lars Hummelgren, Oscar Eriksson, John Wikman, Linnea Stjerna, David Broman
+
+**Pull requests**
+- Johan: https://github.com/miking-lang/miking/pull/709
+  - Update eval function, then we like, merge
+
+**Discussions**
+- CLA vs. DCO
+  - We aim to join an open-source organization
+  - If you're interested, look up alternatives and form an opinion
+  - We should keep discussing during meetings and decide in the coming weeks and/or months
+
 ## Meeting Notes 2023-03-21
 Note-taker: David Broman
 
