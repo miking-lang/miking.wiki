@@ -9,7 +9,9 @@ Participants: Viktor Palmkvist, Gizem Caylak, Lars Hummelgren, Oscar Eriksson, J
 
 **Discussions**
 - If there are some issues with tests, put them under: https://github.com/miking-lang/miking/issues/707
-- Proposal for the meetings: Miking meeting on Thursday, Seminar meeting on Tuesday.
+- Proposal for the meetings: 
+  - Miking meeting on Thursday
+  - Seminar meeting on Tuesday (first seminar on April 18th).
 
 ## Meeting Notes 2023-03-23
 Note-taker: Lars Hummelgren
