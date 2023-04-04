@@ -1,3 +1,16 @@
+## Meeting Notes 2023-04-04
+Note-taker: Gizem Caylak
+
+Participants: Viktor Palmkvist, Gizem Caylak, Lars Hummelgren, Oscar Eriksson, John Wikman, Linnea Stjerna, David Broman, Asta Olofsson, Johan Adamsson, Mattias Grenfeldt
+
+**Pull requests**
+- Viktor: https://github.com/miking-lang/miking/pull/711
+  - We liked, merge
+
+**Discussions**
+- If there are some issues with tests, put them under: https://github.com/miking-lang/miking/issues/707
+- Proposal for the meetings: Miking meeting on Thursday, Seminar meeting on Tuesday.
+
 ## Meeting Notes 2023-03-23
 Note-taker: Lars Hummelgren
 
