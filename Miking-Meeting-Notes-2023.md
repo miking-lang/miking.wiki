@@ -1,3 +1,16 @@
+## Meeting Notes 2023-04-13
+Note-taker: Linnea Stjerna
+
+Participants: Viktor Palmkvist, Gizem Caylak, Lars Hummelgren, Oscar Eriksson, Linnea Stjerna, David Broman
+
+**Pull requests**
+- Oscar: https://github.com/miking-lang/miking/pull/712. We like, merged during meeting.
+
+**Discussions**
+- (non-Miking) Oscar will present at the first group seminar next week.
+- We discussed the need to prioritize full bootstrapping.
+- We discussed future plans for metaprogramming in Miking.
+
 ## Meeting Notes 2023-04-04
 Note-taker: Gizem Caylak
 
