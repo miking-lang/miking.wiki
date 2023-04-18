@@ -16,7 +16,7 @@ This list is intended to be a complement to the Github issues, to give a better 
 - Add basic kind checking (i.e., check that type constructors are applied to the right number of arguments)
 - Add check for local types escaping their scope
 - Add GADT support
-- Make the type checker return `Result Expr TypeError` instead of just failing, and add negative tests
+- Make the type checker return ~Result Expr TypeError~ instead of just failing, and add negative tests
 * Refactor our builds and tests
 [[https://github.com/miking-lang/miking/issues/707]]
 * Go through the Github issues
