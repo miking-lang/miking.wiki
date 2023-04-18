@@ -17,7 +17,7 @@ This list is intended to be a complement to the Github issues, to give a better 
 - Add check for local types escaping their scope
 - Add GADT support
 - Make the type checker return ~Result Expr TypeError~ instead of just failing, and add negative tests
-- Make unification lazier (as described at https://okmij.org/ftp/ML/generalization.html)
+- Make unification lazier (as described at [[https://okmij.org/ftp/ML/generalization.html]])
 * Refactor our builds and tests
 [[https://github.com/miking-lang/miking/issues/707]]
 * Go through the Github issues
