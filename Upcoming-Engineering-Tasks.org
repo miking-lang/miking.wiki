@@ -19,6 +19,6 @@ This list is intended to be a complement to the Github issues, to give a better 
 - Make the type checker return `Result Expr TypeError` instead of just failing, and add negative tests
 * Refactor our builds and tests
 [[https://github.com/miking-lang/miking/issues/707]]
-* Go through the issues
+* Go through the Github issues
 - Mark stale issues as done
 - Fix easy issues
