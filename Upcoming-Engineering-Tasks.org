@@ -1,25 +1,26 @@
 This page records tasks that improve the user experience or are part of our vision of Miking, but that are not necessarily research-related and that we haven't gotten to (fully) yet.
 This list is intended to be a complement to the Github issues, to give a better overview of our current focus (it also includes some tasks which we have not yet made issues for).
 
-* Improve documentation
-- Installation page
-- Getting started guide
-- (Auto-generated?) standard library reference
-* Unify and improve error messages
-* Full bootstrapping
-[[https://github.com/miking-lang/miking/issues/624]]
-* REPL for ~mi~
-* Set up nightly builds for Mac, Windows, and GNU/Linux on Mac Mini machines
-* Improve type checker (and make it sound)
-- Add value restriction
-- Add row polymorphism
-- Check type constructor arities and data constructor signatures
-- Add check for local types escaping their scope
-- Add GADT support
-- Make the type checker return ~Result Expr TypeError~ instead of just failing, and add negative tests
-- Make unification lazier (as described at [[https://okmij.org/ftp/ML/generalization.html]])
-* Refactor our builds and tests
-[[https://github.com/miking-lang/miking/issues/707]]
-* Go through the Github issues
-- Mark stale issues as done
-- Fix easy issues
+- Improve documentation
+  + Installation page
+  + Getting started guide
+  + Standard library reference (with auto-generation a la Doxygen)
+  + Improve documentation workflow, including keeping the website up-to-date (perhaps we could automatically pull selected Github wiki pages?)
+- Unify and improve error messages
+- Full bootstrapping
+  + [[https://github.com/miking-lang/miking/issues/624]]
+- REPL for ~mi~
+- Set up nightly builds for Mac, Windows, and GNU/Linux on Mac Mini machines
+- Improve type checker (and make it sound)
+  + Add value restriction
+  + Add row polymorphism
+  + Check type constructor arities and data constructor signatures
+  + Add check for local types escaping their scope
+  + Add GADT support
+  + Make the type checker return ~Result Expr TypeError~ instead of just failing, and add negative tests
+  + Make unification lazier (as described at [[https://okmij.org/ftp/ML/generalization.html]])
+- Refactor our builds and tests
+  + [[https://github.com/miking-lang/miking/issues/707]]
+- Go through the Github issues
+  + Mark stale issues as done
+  + Fix easy issues
