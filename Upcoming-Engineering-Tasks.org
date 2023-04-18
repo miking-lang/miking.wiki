@@ -1,0 +1,15 @@
+This page records tasks that improve the user experience or are part of our vision of Miking, but that are not necessarily research-related and that we haven't gotten to yet.
+The following list is in no particular order.
+
+- Improve documentation
+  + Installation page
+  + Getting started guide
+  + Standard library reference
+- Unify and improve error messages
+- Full bootstrapping
+  + Parser
+  + MLang translation
+  + Dead code elimination
+- REPL for ~mi~
+- Set up nightly builds for Mac, Windows, and GNU/Linux on Mac Mini machines
+- 
