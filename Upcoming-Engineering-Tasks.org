@@ -7,7 +7,7 @@ This list is intended to be a complement to the Github issues, to give a better 
 - (Auto-generated?) standard library reference
 * Unify and improve error messages
 * Full bootstrapping
-https://github.com/miking-lang/miking/issues/624
+[[https://github.com/miking-lang/miking/issues/624]]
 * REPL for ~mi~
 * Set up nightly builds for Mac, Windows, and GNU/Linux on Mac Mini machines
 * Improve type checker (and make it sound)
@@ -18,7 +18,7 @@ https://github.com/miking-lang/miking/issues/624
 - Add GADT support
 - Make the type checker return `Result Expr TypeError` instead of just failing, and add negative tests
 * Refactor our builds and tests
-https://github.com/miking-lang/miking/issues/707
+[[https://github.com/miking-lang/miking/issues/707]]
 * Go through the issues
 - Mark stale issues as done
 - Fix easy issues
