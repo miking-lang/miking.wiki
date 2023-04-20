@@ -1,3 +1,21 @@
+## Meeting Notes 2023-04-20
+Note-taker: David Broman
+
+Participants: David Broman, Oscar Eriksson, Viktor Palmkvist, Lars Hummelgren, Johan Adamsson, Anders Ågren Thuné   
+**Pull requests**
+
+- https://github.com/miking-lang/miking/pull/713
+  We like.
+- https://github.com/miking-lang/miking/pull/714
+  We like.
+- https://github.com/miking-lang/miking/pull/715
+  We like.
+
+**Discussions**
+
+- Discussed issue https://github.com/miking-lang/miking/issues/716
+
+
 ## Meeting Notes 2023-04-13
 Note-taker: Linnea Stjerna
 
