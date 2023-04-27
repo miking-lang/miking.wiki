@@ -1,3 +1,19 @@
+## Meeting Notes 2023-04-27
+Note-taker: Johan Adamsson 
+    
+Participants: John Wikman, Lars Hummelgren, Johan Adamsson, Oscar Eriksson, Anders Ågren Thuné, Linnea Stjerna, Viktor Palmkvist
+
+**Pull requests**
+* Anders: https://github.com/miking-lang/miking/pull/717 
+  * Add some tests and change how leading ":" in env. variable is handled, then we like, merge 
+* Oscar: https://github.com/miking-lang/miking/pull/718
+  * Check if any AVL operation does this more closely (without finding node twice)
+  * Then we like, merge
+
+**Discussions**
+* If anyone has any tests that require specific dependencies or certain flags please put them under https://github.com/miking-lang/miking/issues/707 now
+
+
 ## Meeting Notes 2023-04-20
 Note-taker: David Broman
 
