@@ -1,3 +1,31 @@
+## Meeting Notes 2023-05-04
+Note-taker: Viktor Palmkvist
+
+Participants: John Wikman, Lars Hummelgren, Oscar Eriksson, Anders Ågren Thuné, Linnea Stjerna, Daniel Lundén
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/724
+  - We like (probably merge before the others, since it updates `test-prs`)
+- Viktor P: https://github.com/miking-lang/miking/pull/719
+  - We like
+- Viktor P: https://github.com/miking-lang/miking/pull/720
+  - We like
+- Oscar: https://github.com/miking-lang/miking/pull/721
+  - Discussion of `binomial` name. Keeping it for now, thus we like.
+- Oscar: https://github.com/miking-lang/miking/pull/722
+  - It's a general enough analysis that we want it in its own file, and to merge uses of it. Wait for now.
+- Linnea: https://github.com/miking-lang/miking/pull/723
+  - We like
+- Viktor S: https://github.com/miking-lang/miking-dppl/pull/130
+  - We like (some discussion about warning to set PATH and MCORE_LIBS)
+- Jan: https://github.com/miking-lang/miking-dppl/pull/132
+  - Should be moved to the new tppl repo, so this PR should not be merged
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/133
+  - Remove commented out line in `coreppl-to-mexpr/compile.mc`, then we like
+
+**Discussions**
+
+
 ## Meeting Notes 2023-04-27
 Note-taker: Johan Adamsson 
     
