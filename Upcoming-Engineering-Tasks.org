@@ -16,6 +16,7 @@ This list is intended to be a complement to the Github issues, to give a better 
   + [X] Add check for local types escaping their scope
   + Add row polymorphism
   + Check type constructor arities and data constructor signatures
+  + Relax the value restriction a la OCaml
   + Add GADT support
   + Add check for local constructors escaping their scope
   + Make the type checker return ~Result Expr TypeError~ instead of just failing, and add negative tests
