@@ -28,3 +28,4 @@ This list is intended to be a complement to the Github issues, to give a better 
   + Mark stale issues as done
   + Fix easy issues
 - Remove remaining dependencies on ~type-annot.mc~
+- Improve ~mi~ pretty-printer
