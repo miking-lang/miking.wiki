@@ -1,3 +1,29 @@
+## Meeting Notes 2023-05-11
+Note-taker: Lars Hummelgren
+
+Participants: John Wikman, Oscar Eriksson, Lars Hummelgren, Johan Adamsson, Anders Ågren Thuné, Viktor Palmkvist, Daniel Lundén, Wiktor Dobrosierdow
+
+**Pull requests**
+- Oscar
+  - https://github.com/miking-lang/miking/pull/725
+  - https://github.com/miking-lang/miking/pull/728
+  - https://github.com/miking-lang/miking/pull/729
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/731 (draft)
+    - OK to specialize now, could be generalized later. Update name as discussed.
+- Anders
+  - https://github.com/miking-lang/miking/pull/726
+    - May need updates in DPPL/TreePPL before merge
+    - We like
+  - https://github.com/miking-lang/miking/pull/730
+    - Put helper functions in a language fragment to make them easier to reuse
+    - Extend the base environment instead of having flexible parameter, making it closer to how it will be after row polymorphism has been added
+    - May need updates in DPPL/TreePPL before merge
+    - We like
+
+**Discussions**
+- Wiktor presented FFI redesign proposal
+
 ## Meeting Notes 2023-05-04
 Note-taker: Viktor Palmkvist
 
