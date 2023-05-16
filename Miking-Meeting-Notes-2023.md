@@ -1,7 +1,7 @@
 ## Meeting Notes 2023-05-16
 Note-taker: Linnea Stjerna
 
-Participants: John Wikman, Oscar Eriksson, Anders Ågren Thuné, Viktor Palmkvist, Daniel Lundén, Linnea Stjerna, David Broman
+Participants: John Wikman, Oscar Eriksson, Anders Ågren Thuné, Viktor Palmkvist, Daniel Lundén, Linnea Stjerna, David Broman, Lars Hummelgren
 
 **Pull requests**
 - The following PRs should be merged atomically (we like all):
