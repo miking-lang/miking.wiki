@@ -1,3 +1,26 @@
+## Meeting Notes 2023-05-16
+Note-taker: Linnea Stjerna
+
+Participants: John Wikman, Oscar Eriksson, Anders Ågren Thuné, Viktor Palmkvist, Daniel Lundén, Linnea Stjerna, David Broman
+
+**Pull requests**
+- The following PRs should be merged atomically (we like all):
+  - #726 and #730 in Miking (https://github.com/miking-lang/miking/pull/726 and https://github.com/miking-lang/miking/pull/730)
+  - #134 in DPPL (https://github.com/miking-lang/miking-dppl/pull/134)
+  - #6 in TreePPL (https://github.com/treeppl/treeppl/pull/6)
+- https://github.com/miking-lang/miking/pull/731
+  - We like, merge.
+- https://github.com/miking-lang/miking/pull/734
+  - We like, merge.
+- https://github.com/miking-lang/miking/pull/735
+  - We like, merge.
+- https://github.com/miking-lang/miking/pull/736
+  - We like, merge.
+- https://github.com/miking-lang/miking/pull/736
+  - We like, merge.
+- https://github.com/miking-lang/miking/pull/733
+  - Add pruning of unparsable productions.
+
 ## Meeting Notes 2023-05-11
 Note-taker: Lars Hummelgren
 
