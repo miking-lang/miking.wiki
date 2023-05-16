@@ -20,6 +20,8 @@ Participants: John Wikman, Oscar Eriksson, Anders Ågren Thuné, Viktor Palmkvis
   - We like, merge.
 - https://github.com/miking-lang/miking/pull/733
   - Add pruning of unparsable productions.
+- https://github.com/miking-lang/miking-docker/pull/13
+  - We like, merge.
 
 ## Meeting Notes 2023-05-11
 Note-taker: Lars Hummelgren
