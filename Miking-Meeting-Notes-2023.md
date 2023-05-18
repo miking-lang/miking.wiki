@@ -16,7 +16,7 @@ Participants: John Wikman, Oscar Eriksson, Anders Ågren Thuné, Viktor Palmkvis
   - We like, merge.
 - https://github.com/miking-lang/miking/pull/736
   - We like, merge.
-- https://github.com/miking-lang/miking/pull/736
+- https://github.com/miking-lang/miking/pull/737
   - We like, merge.
 - https://github.com/miking-lang/miking/pull/733
   - Add pruning of unparsable productions.
