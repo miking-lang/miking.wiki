@@ -1,3 +1,32 @@
+## Meeting Notes 2023-05-25
+Note-taker: Oscar Eriksson
+
+Participants: John Wikman, Oscar Eriksson, Anders Ågren Thuné, Viktor Palmkvist, Daniel Lundén, Linnea Stjerna, Johan Adamsson.
+
+**Pull requests**
+- Viktor: 
+  - https://github.com/miking-lang/miking/pull/727, we like, merge.
+  - https://github.com/miking-lang/miking/pull/742, we like, merge.
+  - https://github.com/miking-lang/miking/pull/744, we like, merge.
+- Daniel:
+  - https://github.com/miking-lang/miking-dppl/pull/131. When Lars and David have approved, we like merge.
+  - https://github.com/treeppl/treeppl/pull/8, we like merge. (merge after 131 in miking-dppl)
+- Oscar:
+  - https://github.com/miking-lang/miking/pull/739, Make sure that 2 correctly handles projections like (x.1).0 and remove 4 as it is already implemented as `filterOption` in `seq.mc`.
+  - https://github.com/miking-lang/miking/pull/740, we like, merge.
+  - https://github.com/miking-lang/miking/pull/740, we like, merge.
+- Johan:
+  - https://github.com/miking-lang/miking/pull/732, we like merge.
+  - https://github.com/miking-lang/miking/pull/743, we like merge.
+
+**Discussion**
+1. Viktor thinks we should not merge https://github.com/miking-lang/miking/pull/708 since he is no longer convinced about the approach in this PR.
+
+2. Viktor encourages all who feel obligated to take the new build-system
+   https://github.com/miking-lang/miking/pull/738 for a spin.
+
+3. Anders did a small presentation on using Guix to package Miking programs.
+
 ## Meeting Notes 2023-05-16
 Note-taker: Linnea Stjerna
 
