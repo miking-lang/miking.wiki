@@ -14,7 +14,7 @@ Participants: John Wikman, Oscar Eriksson, Anders Ågren Thuné, Viktor Palmkvis
 - Oscar:
   - https://github.com/miking-lang/miking/pull/739, Make sure that 2 correctly handles projections like (x.1).0 and remove 4 as it is already implemented as `filterOption` in `seq.mc`.
   - https://github.com/miking-lang/miking/pull/740, we like, merge.
-  - https://github.com/miking-lang/miking/pull/740, we like, merge.
+  - https://github.com/miking-lang/miking/pull/741, we like, merge.
 - Johan:
   - https://github.com/miking-lang/miking/pull/732, we like merge.
   - https://github.com/miking-lang/miking/pull/743, we like merge.
