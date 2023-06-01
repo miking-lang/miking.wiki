@@ -9,7 +9,7 @@ Participants: John Wikman, Anders Ågren Thuné, Viktor Palmkvist, Daniel Lundé
   - https://github.com/miking-lang/miking/pull/746  We like, merge.
   - https://github.com/miking-lang/miking-dppl/pull/136  We like, merge.
 
-Discussions:
+**Discussions**
 - Lars made an [issue](https://github.com/miking-lang/miking/issues/747) about the design of the AST builder.  He argued that the AST builder functions should take `Info` arguments by default since that's the common use case in code transformations. We agreed.  In the future we want metaprogramming facilities, but we're not there yet. The issue with changing the AST builder is the big changes it would bring to the code base, but the changes should be relatively mechanical.  We also discussed whether to use language fragments and `sem`s for the AST builder.  We agreed this seems nice, but this would be a less mechanical change.  Viktor also argued there should be a macro-kind-of-thing for creating an `Info` object pointing to its own location in the file.  We agreed this seems nice, but needs more concrete thought; Viktor makes a write-up.
 - Linnea made an observation that most uses of `distinct` in the standard library could be replaced by the more efficient `distinctSorted`.  People using `distinct` in their code should consider switching to `distinctSorted`.  This might be solved automatically once we have UCTs.
 
