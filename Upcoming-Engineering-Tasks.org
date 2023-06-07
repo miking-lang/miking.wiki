@@ -30,3 +30,4 @@ This list is intended to be a complement to the Github issues, to give a better 
 - Remove remaining dependencies on ~type-annot.mc~
 - Improve ~mi~ pretty-printer
 - Create a self-contained, package-manager-independent build script for making Miking and all dependencies needed to compile programs (e.g. owl + openblas, ...), for inclusion in distributions like PyPI.
+- `dprint` for `mi compile`
