@@ -1,3 +1,21 @@
+## Meeting Notes 2023-06-15
+
+Note-taker: Gizem Caylak
+
+Participants: John Wikman, Anders Ågren Thuné,  Daniel Lundén, Johan Adamsson, Lars Hummelgren, Gizem Caylak, Oscar Eriksson
+
+**Pull requests**
+- Johan: 
+  - https://github.com/miking-lang/miking/pull/748 
+     - We liked, but the handled pattern match should be removed first, then merge.
+  - https://github.com/miking-lang/miking/pull/749
+    - We liked, after refactorization merge
+- Daniel:
+  - https://github.com/miking-lang/miking/pull/750
+    - We liked, after the unknown fix merge
+ - https://github.com/miking-lang/miking/pull/751
+    - We liked, after tests pass merge
+
 ## Meeting Notes 2023-06-01
 
 Note-taker: Anders Ågren Thuné
