@@ -13,7 +13,7 @@ Participants: John Wikman, Anders Ågren Thuné,  Daniel Lundén, Johan Adamsson
 - Daniel:
   - https://github.com/miking-lang/miking/pull/750
     - We liked, after the unknown fix merge
- - https://github.com/miking-lang/miking/pull/751
+  - https://github.com/miking-lang/miking/pull/751
     - We liked, after tests pass merge
 
 ## Meeting Notes 2023-06-01
