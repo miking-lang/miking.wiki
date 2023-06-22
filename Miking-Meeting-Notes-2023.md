@@ -1,3 +1,25 @@
+## Meeting Notes 2023-06-22
+
+Note-taker: Gizem Caylak
+
+Participants: Viktor Palmkvist, Anders Ågren Thuné, Daniel Lundén, Lars Hummelgren, Gizem Caylak
+
+**Pull requests**
+- Daniel: 
+  - https://github.com/miking-lang/miking/pull/752
+    - We liked, merge.
+  - https://github.com/miking-lang/miking-dppl/pull/137
+    - We liked, merge.
+- Anders
+  - https://github.com/miking-lang/miking/pull/753
+   - We liked, but after the changes below merge
+     - change misk and moveout the documentation to readme with a subfolder 
+     - handle error messages
+
+Discussion:
+- The next meeting starts at 15.30 on week 32.
+- David is handing over the maintainer responsibility to Daniel over summer
+
 ## Meeting Notes 2023-06-15
 
 Note-taker: Gizem Caylak
