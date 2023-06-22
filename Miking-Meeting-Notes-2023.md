@@ -2,7 +2,7 @@
 
 Note-taker: Gizem Caylak
 
-Participants: Viktor Palmkvist, Anders Ågren Thuné, Daniel Lundén, Lars Hummelgren, Gizem Caylak
+Participants: David Broman, Viktor Palmkvist, Anders Ågren Thuné, Daniel Lundén, Lars Hummelgren, Gizem Caylak
 
 **Pull requests**
 - Daniel: 
