@@ -12,7 +12,7 @@ Participants: Viktor Palmkvist, Anders Ågren Thuné, Daniel Lundén, Lars Humme
     - We liked, merge.
 - Anders
   - https://github.com/miking-lang/miking/pull/753
-   - We liked, but after the changes below merge
+    - We liked, but after the changes below merge
      - change misk and moveout the documentation to readme with a subfolder 
      - handle error messages
 
