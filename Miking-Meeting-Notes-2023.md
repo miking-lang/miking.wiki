@@ -11,6 +11,7 @@ Participants: David Broman, Viktor Palmkvist, Anders Ågren Thuné, Daniel Lund�
   - We like
 
 **Discussion**
+
 David presented his thoughts on `prerun` and `dive` as constructs for meta-programming.
 
 ## Meeting Notes 2023-06-22
