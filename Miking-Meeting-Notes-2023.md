@@ -1,3 +1,18 @@
+## Meeting Notes 2023-06-29
+
+Note-taker: Viktor Palmkvist
+
+Participants: David Broman, Viktor Palmkvist, Anders Ågren Thuné, Daniel Lundén, Lars Hummelgren, Gizem Caylak, John Wikman, Linnea Stjerna, Viktor Senderov
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/754
+  - We like
+- Anders: https://github.com/miking-lang/miking/pull/755
+  - We like
+
+**Discussion**
+David presented his thoughts on `prerun` and `dive` as constructs for meta-programming.
+
 ## Meeting Notes 2023-06-22
 
 Note-taker: Gizem Caylak
