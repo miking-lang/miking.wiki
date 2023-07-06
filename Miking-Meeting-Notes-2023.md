@@ -1,3 +1,24 @@
+## Meeting Notes 2023-07-06
+
+Note taker: Anders Ågren Thuné
+
+Participants: Anders Ågren Thuné, Daniel Lundén, Viktor Palmkvist, Gizem Caylak
+
+**Pull requests**
+- Anders
+    - [miking#759](https://github.com/miking-lang/miking/pull/759): We like, merge.
+- Viktor
+    - [miking#756](https://github.com/miking-lang/miking/pull/756): We like, merge.
+- Daniel
+    - [miking-dppl#138](https://github.com/miking-lang/miking-dppl/pull/138): We like, merge.
+    - [miking-benchmarks#47](https://github.com/miking-lang/miking-benchmarks/pull/47): We like, merge.
+    - [miking#757](https://github.com/miking-lang/miking/pull/757): We like, merge.  Daniel makes issues for some of the things touched by this PR:
+        - `arg.mc` argparser is order-dependent in some cases
+        - Random seed is automatically initialized.
+- David
+    - [miking#758](https://github.com/miking-lang/miking/pull/758): We like, but has a failing test (in `stdlib/matrix.mc`).  Daniel has a quick look if it's something easy, and otherwise pings David.
+
+
 ## Meeting Notes 2023-06-29
 
 Note-taker: Viktor Palmkvist
