@@ -1,3 +1,16 @@
+## Meeting Notes 2023-07-13
+
+Note taker: John Wikman
+
+Participants: Anders Ågren Thuné, Daniel Lundén, John Wikman, David Broman, Gizem Çaylak
+
+**Pull requests**
+- Anders
+    - [miking#763](https://github.com/miking-lang/miking/pull/763): We like
+- Daniel
+    - [miking#764](https://github.com/miking-lang/miking/pull/764): We like
+    - [miking-dppl#139](https://github.com/miking-lang/miking-dppl/pull/139): We like
+
 ## Meeting Notes 2023-07-06
 
 Note taker: Anders Ågren Thuné
