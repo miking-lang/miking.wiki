@@ -1,3 +1,13 @@
+## Meeting Notes 2023-08-03
+
+Note-taker: Lars Hummelgren
+
+Participants: Anders Ågren Thuné, Daniel Lundén, John Wikman, Gizem Çaylak, Linnea Stjerna, Lars Hummelgren
+
+**Pull requests**
+- John: https://github.com/miking-lang/miking/pull/765
+  - We like, merge
+
 ## Meeting Notes 2023-07-13
 
 Note taker: John Wikman
