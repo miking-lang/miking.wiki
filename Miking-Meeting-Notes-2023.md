@@ -1,3 +1,29 @@
+## Meeting Notes 2023-08-10
+
+Note-taker: Viktor Palmkvist
+
+Participants: Anders Ågren Thuné, Daniel Lundén, John Wikman, Gizem Çaylak, Linnea Stjerna, David Broman, Oscar Eriksson
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/767
+	- Sanity checking that performance hasn't degraded, and some negative tests (since that's now possible), then we like.
+- Oscar: https://github.com/miking-lang/miking/pull/768
+	- Split out the code that replaces closures with references, since we suspect it might have bugs, then we like
+- Oscar: https://github.com/miking-lang/miking/pull/769
+	- We like
+- Oscar: https://github.com/miking-lang/miking-benchmarks/pull/48
+	- We like
+- Daniel: https://github.com/miking-lang/miking/pull/772
+	- Check if the missing `Some` in the PR description is a bug, then we like
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/140
+	- We like
+- John: https://github.com/miking-lang/miking/pull/773
+	- We like
+
+**Postponed pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/770
+- Lars: https://github.com/miking-lang/miking/pull/771
+
 ## Meeting Notes 2023-08-03
 
 Note-taker: Lars Hummelgren
