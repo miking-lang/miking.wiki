@@ -1,3 +1,32 @@
+## Meeting Notes 2023-08-17
+
+Note-taker: Anders Ågren Thuné
+
+Participants: Anders Ågren Thuné, Daniel Lundén, John Wikman, David Broman, Oscar Eriksson, Lars Hummelgren, Viktor Palmkvist
+
+**Pull requests**
+- Oscar: https://github.com/miking-lang/miking/pull/768
+    - We like, merge.
+
+- Oscar: https://github.com/miking-lang/miking/pull/778
+    - Change `onfail` keyword to `else` and add documentation, then we like.
+
+- Daniel: https://github.com/miking-lang/miking/pull/777
+    - We like, merge.
+
+- Daniel: https://github.com/miking-lang/miking-dppl/pull/141
+    - We like, merge.
+
+- Lars: https://github.com/miking-lang/miking/pull/770
+    - Add checking of frozen variables and test/document what happens with polymorphic recursion.  Then we like (for the moment).
+
+- Lars: https://github.com/miking-lang/miking/pull/771
+    - We like, merge.
+
+- Anders: https://github.com/miking-lang/miking/pull/767
+    - Profile more in depth, and hopefully merge next time.
+
+
 ## Meeting Notes 2023-08-10
 
 Note-taker: Viktor Palmkvist
