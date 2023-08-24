@@ -6,7 +6,7 @@ Participants: Anders Ågren Thuné, Gizem Çaylak, John Wikman, David Broman, Os
 
 **Pull requests**
 - Oscar: https://github.com/miking-lang/miking/pull/780
-  - We like and merge instead of a previous PR, https://github.com/miking-lang/miking/pull/778, that is included. 
+    - We like and merge instead of a previous PR, https://github.com/miking-lang/miking/pull/778, that is included. 
 
 **Discussion**
 - On the next Miking meeting, Miking benchmarks will be discussed (leaded by Viktor, Oscar, Anders).
