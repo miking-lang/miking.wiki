@@ -1,3 +1,17 @@
+## Meeting Notes 2023-08-24
+
+Note-taker: Gizem Çaylak
+
+Participants: Anders Ågren Thuné, Gizem Çaylak, John Wikman, David Broman, Oscar Eriksson, Lars Hummelgren, Viktor Palmkvist, Linnea Stjerna
+
+**Pull requests**
+- Oscar: https://github.com/miking-lang/miking/pull/780
+We like and merge instead of a previous PR, https://github.com/miking-lang/miking/pull/778, that is included. 
+
+**Discussion**
+- On the next Miking meeting, Miking benchmarks will be discussed (leaded by Viktor, Oscar, Anders).
+
+
 ## Meeting Notes 2023-08-17
 
 Note-taker: Anders Ågren Thuné
