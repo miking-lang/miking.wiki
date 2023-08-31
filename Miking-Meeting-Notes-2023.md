@@ -1,3 +1,13 @@
+## Meeting Notes 2023-08-31
+
+Note-taker: Oscar Eriksson
+
+Participants: Gizem Çaylak, John Wikman, Oscar Eriksson, Lars Hummelgren, Viktor Palmkvist
+
+**Pull requests**
+- John: https://github.com/miking-lang/miking/pull/781
+    - Change code so that it uses createList in ast-builder, then we like, merge.
+
 ## Meeting Notes 2023-08-24
 
 Note-taker: Gizem Çaylak
