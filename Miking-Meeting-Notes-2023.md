@@ -1,3 +1,22 @@
+## Meeting Notes 2023-09-07
+
+Note-taker: Linnea Stjerna
+
+Participants: Anders Ågren Thuné, Gizem Çaylak, John Wikman, Oscar Eriksson, Lars Hummelgren, Viktor Palmkvist, Linnea Stjerna, David Broman
+
+**Pull requests**
+- Lars: https://github.com/miking-lang/miking/pull/782
+  - We like, merge.
+- John: https://github.com/miking-lang/miking-docker/pull/14
+  - We like, merge.
+
+PR to Viktor's repo (not to be merged by David):
+- https://github.com/elegios/miking/pull/8
+  - John will double-check check the performance of bootstrapping. Will eventually be part of a larger PR from Viktor.
+
+**Discussion**
+
+
 ## Meeting Notes 2023-08-31
 
 Note-taker: Oscar Eriksson
