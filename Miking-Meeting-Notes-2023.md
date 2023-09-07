@@ -14,6 +14,74 @@ PR to Viktor's repo (not to be merged by David):
 - https://github.com/elegios/miking/pull/8
   - John will double-check check the performance of bootstrapping. Will eventually be part of a larger PR from Viktor.
 
+<details>
+<summary>We discussed next steps for setting up periodic execution of `miking-benchmarks`</summary>
+
+- How to run benchmarks?
+  - External tool
+    - hyperfine
+    - perf
+    - rust-criterion?
+  - miking-benchmarks
+    - How to use the miking compiler as a benchmark?
+      - (git submodule?)
+      - script to download the code
+    - How to time the separate stages of bootstrapping within one benchmark?
+
+- Which benchmarks to run?
+  - miking-benchmarks
+    - subset which doesn't include heaviest/weirdest paper benchmarks
+  - test/microbenchmark
+  - `make`
+  - `make test-*`
+    - Times are (maybe?) not so relevant, but we want to check that they pass
+    - We want to run the tests from the different repos in tandem to check that nothing breaks
+
+- What to store?
+  - Raw metrics
+    - Runtimes (wall time & cpu time)
+    - Peak memory usage
+  - Basic aggregates? (mean, variance)
+  - Program output (including stderr) / return code
+  - What benchmark: name? which command? (should be reproducible; nix? flake?)
+  - System information, miking/dependencies version (nix? flake?)
+  - When they ran
+  - The ability to change format without changing the data (some tag/folder name to indicate format)
+
+- How to store the benchmarks?
+  - Probably plain text
+  - Example structure
+    - v1/
+      - THE-DATE/
+        - system.json
+        - benchmark1.json
+        - benchmark2.json
+        ...
+
+- How to sync the data from the benchmarks?
+  - Locally on the machine (text files / database?)
+  - In a git repo
+  - Dropbox
+  - Cloud solution
+
+- How to aggregate the data for visualization?
+
+- How to visualize the data from the benchmarks?
+  - No visualization
+  - Homegrown script
+  - Someone else's script (e.g., hyperfine)
+  - Full-scale solution (e.g., Grafana)
+
+- Next steps
+  - Modify miking-benchmarks to output (minimal subset of) what we need
+  - Setup a machine to run these periodically
+  - Add bootstrapping to the miking-benchmarks
+  - Add other external benchmarking targets (dppl, tests, ...)
+  - Add more/better `timing` options
+    - Investigate how other benchmarking suites do timing (OCaml benchmarks, ...)
+    - Investigate options for how to run hyperfine/perf/... to get more accurate timing
+
+</details>
 
 ## Meeting Notes 2023-08-31
 
