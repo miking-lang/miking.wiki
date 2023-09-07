@@ -14,8 +14,6 @@ PR to Viktor's repo (not to be merged by David):
 - https://github.com/elegios/miking/pull/8
   - John will double-check check the performance of bootstrapping. Will eventually be part of a larger PR from Viktor.
 
-**Discussion**
-
 
 ## Meeting Notes 2023-08-31
 
