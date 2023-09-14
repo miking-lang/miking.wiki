@@ -1,4 +1,4 @@
-#" Meeting Notes 2023-09-14
+## Meeting Notes 2023-09-14
 
 Note-taker: John Wikman
 
