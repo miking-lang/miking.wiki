@@ -1,3 +1,22 @@
+#" Meeting Notes 2023-09-14
+
+Note-taker: John Wikman
+
+Participants: Anders Ågren Thuné, John Wikman, Gizem Çaylak, Viktor Palmkvist, Linnea Stjerna, Lars Hummelgren
+
+
+**Pull requests**
+ - Viktor P (on behalf of Viktor S) https://github.com/miking-lang/miking/pull/784
+    - Comment has wrong year, should be 2023 instead of 2022.
+    - Second test case should have a fraction that can fit in the mantissa, like 0.5 or 0.25.
+    - Then we like.
+ - Lars: https://github.com/miking-lang/miking/pull/783
+    - We like.
+
+**Discussion**
+
+ - Create issue on consistent/predictable float2string output format.
+
 ## Meeting Notes 2023-09-07
 
 Note-taker: Linnea Stjerna
