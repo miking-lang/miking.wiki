@@ -1,5 +1,32 @@
 ## Meeting Notes 2023-09-14
 
+Note-taker: Linnea Stjerna
+
+Participants: Anders Ågren Thuné, Viktor Palmkvist, Linnea Stjerna, Lars Hummelgren, David Broman, Oscar Eriksson
+
+**Pull requests**
+ - Anders: https://github.com/miking-lang/miking/pull/767
+    - We like, merge.
+    - We observed that the type checker is a nice use case for partial evaluation.
+ - Viktor S: https://github.com/miking-lang/miking/pull/786
+    - Already merged
+ - Viktor S: https://github.com/miking-lang/miking/pull/787
+    - Ideally, the extension should be made optional with a flag, but we suggest at least doing the following fixes:
+    - Document the divergence from the JSon specification
+      - At the top of the file
+      - Where nan/inf is parsed (there is currently just a TODO there)
+      - Where nan/inf is generated
+    - Also fix the failing test
+ - Viktor P: https://github.com/miking-lang/miking/pull/788
+    - Move .envrc file to misc + documentation how to move it to top directory and use it
+    - Add .envrc to .gitignore
+    - After that, we like.
+
+**Discussion**
+- Documentation on the website should be kept in sync with the documentation repo, and it should be easy for the core team to make fixes in the documentation. The hypothesis is that it should be doable with the current documentation repo + using Github actions to automate the updates to the website.
+
+## Meeting Notes 2023-09-14
+
 Note-taker: John Wikman
 
 Participants: Anders Ågren Thuné, John Wikman, Gizem Çaylak, Viktor Palmkvist, Linnea Stjerna, Lars Hummelgren
