@@ -23,7 +23,7 @@ Participants: Anders Ågren Thuné, Viktor Palmkvist, Linnea Stjerna, Lars Humme
     - After that, we like.
 
 **Discussion**
-- Documentation on the website should be kept in sync with the documentation repo, and it should be easy for the core team to make fixes in the documentation. The hypothesis is that it should be doable with the current documentation repo + using Github actions to automate the updates to the website.
+- Documentation on the website should be kept in sync with the documentation repo, and it should be easy for the core team to make fixes in the documentation. The hypothesis is that it should be doable with the current documentation repo + using Github actions to automate the updates to the website. Additionally, the documentation should follow this way of structuring https://documentation.divio.com/ 
 
 ## Meeting Notes 2023-09-14
 
