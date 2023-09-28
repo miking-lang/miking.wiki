@@ -1,3 +1,17 @@
+## Meeting Notes 2023-09-28
+
+Note-taker: Lars Hummelgren
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, Gizem Çaylak, Oscar Eriksson, David Broman
+
+**Pull requests**
+- Viktor: https://github.com/miking-lang/miking-lang.github.io/pull/12
+  - We like
+
+**Discussion**
+- David will create a Slack channel for discussing documentation.
+- Our goal is to move everything from the README to the website. David will make a first stab at this.
+
 ## Meeting Notes 2023-09-21
 
 Note-taker: Linnea Stjerna
