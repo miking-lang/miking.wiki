@@ -1,3 +1,17 @@
+## Meeting Notes 2023-10-05
+
+Note-taker: Viktor Palmkvist
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, Gizem Çaylak, David Broman, Linnea Stjerna, Asta Olofsson
+
+**Pull requests**
+- Asta: https://github.com/miking-lang/miking/pull/710
+	- Change the large chained `match-then-else` on constants to a `sem` with a case per constant
+	- A bit more detailed comments on why the excluded tests fail, for when someone wants to look into fixing them
+	- Documentation on the homepage: reference page and a how-to guide "How to compile with the JVM backend".
+	- Then we like (ping David when fixed)
+
+
 ## Meeting Notes 2023-09-28
 
 Note-taker: Lars Hummelgren
