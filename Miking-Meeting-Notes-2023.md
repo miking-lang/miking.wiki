@@ -5,8 +5,8 @@ Note-taker: Oscar Eriksson
 Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, Gizem Çaylak, David Broman, Linnea Stjerna, John Wikman, Oscar Eriksson
 
 **Pull requests**
-- Viktor:
-      - https://github.com/miking-lang/miking/pull/793 This PR fixes two bugs related to the types of lifted lambdas, but there is still some error with the application order after lifting. Wait with merging until this issue has been resolved.
+- Viktor: https://github.com/miking-lang/miking/pull/793 
+  - This PR fixes two bugs related to the types of lifted lambdas, but there is still some error with the application order after lifting. Wait with merging until this issue has been resolved.
         
 - Oscar
        - https://github.com/miking-lang/miking/pull/795 Move to optimization to a new constant-fold fragment and make it part of the standard compilation pipeline. Then we like, merge.
