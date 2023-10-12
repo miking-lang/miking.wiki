@@ -1,3 +1,28 @@
+## Meeting Notes 2023-10-12
+
+Note-taker: Oscar Eriksson
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, Gizem Çaylak, David Broman, Linnea Stjerna, John Wikman, Oscar Eriksson
+
+**Pull requests**
+    - Viktor:
+      - https://github.com/miking-lang/miking/pull/793
+        This PR fixes two bugs related to the types of lifted lambdas, but there is still some error with the application order after lifting. Wait with merging until this issue has been resolved.
+        
+     - Oscar
+       - https://github.com/miking-lang/miking/pull/795
+         Move to optimization to a new constant-fold fragment and make it part of the standard compilation pipeline. Then we like, merge.
+       - https://github.com/miking-lang/miking/pull/794
+         We like, merge.
+        
+**Discussion**
+We discussed testing compiler passes in a more rigorous way. One idea for lambda lifting is to compare the types of large programs before and after lambda lifting. They should remain the same. This methodology could also be applied to e.g. the ANF transform. The motivation for doing so is that some bugs are hard to cover with only utests.
+
+We also decided to add negative literals to MExpr. This will, for example, allow us to pattern match on negative numbers, which is currently impossible.
+
+*Task*
+Create an issue to add negative literals, and point to lexer.mc, bootparser, boot pprint, and pprint.mc, which are places that need to be updated. Mark it as a good starting issue.
+
 ## Meeting Notes 2023-10-05
 
 Note-taker: Viktor Palmkvist
