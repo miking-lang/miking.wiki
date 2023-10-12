@@ -6,14 +6,11 @@ Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, Gizem Ça
 
 **Pull requests**
     - Viktor:
-      - https://github.com/miking-lang/miking/pull/793
-        This PR fixes two bugs related to the types of lifted lambdas, but there is still some error with the application order after lifting. Wait with merging until this issue has been resolved.
+      - https://github.com/miking-lang/miking/pull/793 This PR fixes two bugs related to the types of lifted lambdas, but there is still some error with the application order after lifting. Wait with merging until this issue has been resolved.
         
      - Oscar
-       - https://github.com/miking-lang/miking/pull/795
-         Move to optimization to a new constant-fold fragment and make it part of the standard compilation pipeline. Then we like, merge.
-       - https://github.com/miking-lang/miking/pull/794
-         We like, merge.
+       - https://github.com/miking-lang/miking/pull/795 Move to optimization to a new constant-fold fragment and make it part of the standard compilation pipeline. Then we like, merge.
+       - https://github.com/miking-lang/miking/pull/794 We like, merge.
         
 **Discussion**
 We discussed testing compiler passes in a more rigorous way. One idea for lambda lifting is to compare the types of large programs before and after lambda lifting. They should remain the same. This methodology could also be applied to e.g. the ANF transform. The motivation for doing so is that some bugs are hard to cover with only utests.
