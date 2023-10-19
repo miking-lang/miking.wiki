@@ -8,7 +8,8 @@ Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, Gizem Ça
 - From last time: https://github.com/miking-lang/miking/pull/794 is not merged yet
 
 **Discussion**
-Oscar is preparing a PR that needs to count number of occurrences of each free variable, which would make the current implementation more complicated. We discussed if this would be an issue for the performance of k-CFA. Linnea will test the performance of k-CFA using both alternatives (keeping both versions, or rewriting to use the same code).
+- Oscar is preparing a PR that needs to count the number of occurrences of each free variable, which would make the current implementation of free variable counting in `free-vars.mc` more complicated. We discussed if this would be an issue for the performance of k-CFA. Linnea will test the performance of k-CFA using both alternatives (keeping both versions, or rewriting to use the same code).
+- New issue: https://github.com/miking-lang/miking/issues/797
 
 ## Meeting Notes 2023-10-12
 
