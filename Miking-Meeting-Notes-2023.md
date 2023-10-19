@@ -1,3 +1,15 @@
+## Meeting Notes 2023-10-19
+
+Note-taker: Linnea Stjerna
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, Gizem Çaylak, Linnea Stjerna, John Wikman, Oscar Eriksson
+
+**PRs**
+- From last time: https://github.com/miking-lang/miking/pull/794 is not merged yet
+
+**Discussion**
+Oscar is preparing a PR that needs to count number of occurrences of each free variable, which would make the current implementation more complicated. We discussed if this would be an issue for the performance of k-CFA. Linnea will test the performance of k-CFA using both alternatives (keeping both versions, or rewriting to use the same code).
+
 ## Meeting Notes 2023-10-12
 
 Note-taker: Oscar Eriksson
