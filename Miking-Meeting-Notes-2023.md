@@ -1,3 +1,22 @@
+## Meeting Notes 2023-11-02
+
+Note-taker: Lars Hummelgren
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, John Wikman, Oscar Eriksson
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/798
+  - Replaces old PR
+  - We like
+- https://github.com/miking-lang/miking/pull/799
+  - We like
+- https://github.com/miking-lang/miking/pull/800
+  - Includes code from #798 and #799
+  - Oscar will check performance using constant folding
+  - Then, we like
+- https://github.com/miking-lang/miking/pull/801
+  - We like
+
 ## Meeting Notes 2023-10-19
 
 Note-taker: Linnea Stjerna
