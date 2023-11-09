@@ -1,5 +1,23 @@
 ## Meeting Notes 2023-11-02
 
+Note-taker: Linnea Stjerna
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, John Wikman, Oscar Eriksson, Linnea Stjerna, David Broman
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/802
+  - We like, merge (assuming that the tests pass)
+- https://github.com/miking-lang/miking-dppl/pull/147
+  - Lars pings Viktor S to check that TreePPL performance is not affected
+  - After that, we like
+
+**Discussion**
+- Miking workshop
+- Miking documentation on website, installation should be updated
+- Miking paper
+
+## Meeting Notes 2023-11-02
+
 Note-taker: Lars Hummelgren
 
 Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, John Wikman, Oscar Eriksson
