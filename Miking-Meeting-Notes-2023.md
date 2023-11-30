@@ -2,6 +2,18 @@
 
 Note-taker: Linnea Stjerna
 
+Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, John Wikman, Linnea Stjerna, David Broman, Johan Adamsson, Gizem Çaylak
+
+**Pull requests**
+- https://github.com/miking-lang/miking/pull/775
+  - Investigate problem with long compilation time when `specialize` is used
+  - Check that there is no overhead when `specialize` is not used in a program
+  - Add unit tests for `specialize` for different language constructs. Can add tests for unsupported language constructs but commented out.
+
+## Meeting Notes 2023-11-09
+
+Note-taker: Linnea Stjerna
+
 Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, John Wikman, Oscar Eriksson, Linnea Stjerna, David Broman
 
 **Pull requests**
