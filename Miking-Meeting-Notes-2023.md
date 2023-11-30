@@ -1,4 +1,4 @@
-## Meeting Notes 2023-11-09
+## Meeting Notes 2023-11-30
 
 Note-taker: Linnea Stjerna
 
