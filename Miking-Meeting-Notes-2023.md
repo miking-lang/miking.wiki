@@ -1,3 +1,18 @@
+## Meeting Notes 2023-12-07
+
+Note-taker: Viktor Palmkvist
+
+Participants: Anders Ågren Thuné, John Wikman, Oscar Eriksson, Linnea Stjerna, Lars Hummelgren
+
+**Pull requests**
+- Many: https://github.com/miking-lang/miking/pull/810
+	- We like, we think other repos should be up-to-date
+	- Also https://github.com/miking-lang/miking-dppl/pull/148, which contains the required fixes in miking-dppl.
+- Viktor: https://github.com/miking-lang/miking/pull/811
+	- We like, but suspect that David wants to look at it before we merge
+- https://github.com/miking-lang/mi-ocaml
+	- We like, probably change access to the same as miking proper (Viktor currently has admin access to mi-ocaml, since he created it)
+
 ## Meeting Notes 2023-11-30
 
 Note-taker: Linnea Stjerna
