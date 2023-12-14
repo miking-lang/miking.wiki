@@ -1,3 +1,23 @@
+## Meeting Notes 2023-12-14
+
+Note-taker: Anders Ågren Thuné
+
+Participants: Anders Ågren Thuné, John Wikman, Oscar Eriksson, Linnea Stjerna, Lars Hummelgren, Viktor Palmkvist, David Broman
+
+**Pull requests**
+- Linnea: https://github.com/miking-lang/miking/pull/812
+  We like, merge
+- Anders: https://github.com/miking-lang/miking/pull/807
+  We like provided that the new changes are disabled and do not incur a performance penalty by default.  There should also be some extra tests/comments for the new features.  Anders will make the changes and ping David once it's done.
+
+  In the future, we should come up with an approach for generating good error messages for syntactic sugar.
+  There should be an explanation page in the documentation about the constructor types.
+- Viktor: https://github.com/miking-lang/mi-ocaml/pull/1
+  We like, merge.
+
+**Future discussion topics**
+Packaging miking
+
 ## Meeting Notes 2023-12-07
 
 Note-taker: Viktor Palmkvist
