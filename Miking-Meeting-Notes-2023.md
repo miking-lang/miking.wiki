@@ -1,3 +1,31 @@
+## Meeting Notes 2023-12-21
+
+Note-taker: Lars Hummelgren
+
+Participants: Anders Ågren Thuné, Oscar Eriksson, Linnea Stjerna, Lars Hummelgren, Viktor Palmkvist, David Broman
+
+**Pull requests**
+- Linnea:
+  - https://github.com/miking-lang/miking/pull/814
+    - Must be merged before the mi-ocaml PR below
+    - We like
+  - https://github.com/miking-lang/mi-ocaml/pull/2
+    - We like, after moving code out of the if-expression
+- https://github.com/miking-lang/miking/pull/813
+  - Tests failed on GitHub (MacOS only) for network reasons, should pass if we re-run them
+  - We like
+- Oscar:
+  - https://github.com/miking-lang/miking/pull/804
+    - Update `digraphPrintDot` to use the new `digraphToDot`
+    - Then we like
+  - https://github.com/miking-lang/miking/pull/805
+    - Depends on PR 800
+    - We like
+
+**Discussion**
+- Anders mentioned an alternative approach to compilation to OCaml, which would more or less be able to avoid obj wrapping. Risks degrading performance compared to current approach, but could potentially improve readability.
+- What to do next with the Miking paper; e.g., how to reuse the type checker for DSLs to get comprehensible type errors.
+
 ## Meeting Notes 2023-12-14
 
 Note-taker: Anders Ågren Thuné
