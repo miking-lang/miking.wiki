@@ -1,3 +1,21 @@
+## Meeting Notes 2024-01-18
+
+Note-taker: Lars Hummelgren
+
+Participants: Anders Ågren Thuné, Oscar Eriksson, Linnea Stjerna, Lars Hummelgren, David Broman, John Wikman, Gizem Çaylak
+
+**Pull requests**
+
+- Gizem
+  - https://github.com/miking-lang/miking-dppl/pull/149
+    - Use utests to catch wrong return codes, then we like
+  - https://github.com/miking-lang/miking/pull/820
+    - We like
+- Oscar
+  - https://github.com/miking-lang/miking/pull/819
+    - We had a long discussion on the syntax
+    - Ultimately, we decided to postpone the decision to next week
+
 ## Meeting Notes 2024-01-11
 
 Note-taker: Oscar Eriksson
