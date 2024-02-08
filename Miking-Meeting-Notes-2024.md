@@ -1,3 +1,21 @@
+## Meeting Notes 2024-02-08
+
+Note-taker: Viktor Palmkvist
+
+Participants: Anders Ågren Thuné, Oscar Eriksson, Linnea Stjerna, Lars Hummelgren, David Broman, John Wikman, Gizem Çaylak
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/822
+	- We like
+- Oscar: https://github.com/miking-lang/miking/pull/821
+	- Change to use `Result` rather than `Either`, then we like
+	- CorePPL needs a corresponding change (@Gizem will do it), the other repos seem to be fine.
+
+**Discussion**
+We discussed the tuple projection issue, and we are leaning towards John's [first suggestion](https://github.com/miking-lang/miking/pull/819#issuecomment-1900087424) since it would be self-consistent and remove one case of syntactic sugar.
+
+We're kind of liking his third suggestion, in the same post, independently of the first, but that can be a separate discussion.
+
 ## Meeting Notes 2024-01-18
 
 Note-taker: Lars Hummelgren
