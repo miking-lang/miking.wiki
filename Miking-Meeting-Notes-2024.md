@@ -1,3 +1,20 @@
+## Meeting Notes 2024-02-15
+
+Note-taker: Anders Ågren Thuné
+
+Participants: Anders Ågren Thuné, Lars Hummelgren, David Broman, John Wikman
+
+**Pull requests**
+None
+
+**Discussion**
+We discussed the tuple projection issue, and decided to adopt John's [first suggestion](https://github.com/miking-lang/miking/pull/819#issuecomment-1900087424) since it would be self-consistent and remove one case of syntactic sugar.
+
+We decided to not adopt his third suggestion for now.
+
+We discussed how to prevent breakage in dependent projects.  We talked about adopting proper versioning and (hopefully stable) releases that third-party projects can depend on.
+
+
 ## Meeting Notes 2024-02-08
 
 Note-taker: Viktor Palmkvist
