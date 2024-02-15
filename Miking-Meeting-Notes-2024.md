@@ -2,7 +2,7 @@
 
 Note-taker: Anders Ågren Thuné
 
-Participants: Anders Ågren Thuné, Lars Hummelgren, David Broman, John Wikman
+Participants: Anders Ågren Thuné, Lars Hummelgren, Viktor Palmkvist, John Wikman, David Broman
 
 **Pull requests**
 None
