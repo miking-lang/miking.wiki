@@ -1,3 +1,16 @@
+## Meeting Notes 2024-02-29
+
+Note-taker: Viktor Palmkvist
+
+Participants: Anders Ågren Thuné, John Wikman, Oscar Eriksson, Lars Hummelgren, Linnea Stjerna
+
+**Pull requests**
+- Anders: https://github.com/miking-lang/miking/pull/807
+	- Needs integration into automatic testing, then we like
+
+**Other**
+We'd like a short reference description on the documentation site, but we don't think the PR should be blocked on that.
+
 ## Meeting Notes 2024-02-15
 
 Note-taker: Anders Ågren Thuné
