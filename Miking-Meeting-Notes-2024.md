@@ -1,3 +1,23 @@
+## Meeting Notes 2024-03-07
+
+Note-taker: John Wikman
+
+Participants: Gizem Çaylak, David Broman, Viktor Palmkvist, Lars Hummelgren, Oscar Eriksson, John Wikman, Anders Ågren Thuné
+
+**Pull requests**
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/152
+    - We like
+
+**Discussion**
+ - John:
+    - Externals system, recap and discussed next steps
+    - David will open a GitHub issue with some initial ideas and requirements
+ - David:
+    - Miking paper next steps
+    - Issue for previous deadline was that we could not boostrap the compiler with the type system implementation at that time
+    - Discussed using the effects system
+    - Proposal is to go ahead with the effects system
+
 ## Meeting Notes 2024-02-29
 
 Note-taker: Viktor Palmkvist
