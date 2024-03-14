@@ -1,3 +1,22 @@
+## Meeting Notes 2024-03-14
+
+Note-taker: Oscar Eriksson
+
+Participants: Gizem Çaylak, Viktor Palmkvist, Lars Hummelgren, Oscar Eriksson, John Wikman, Marten Voorberg
+
+**Pull requests**
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/152 (draft)
+    - We discussed the PR and like the draft after adding `--prune` versions of all coreppl-to-mexpr tests run with `make test`.
+
+**Discussion**
+For the task force working on MLang parsing to make progress, we propose the following steps going forward.
+- Extend bootparser with MLang
+- Extend symbolize with MLang
+- Extend type-checker (check that compositions are valid)
+- Add generation of MExpr from MLang
+
+At a later stage, we need to port some or all things related to externals from boot.
+
 ## Meeting Notes 2024-03-07
 
 Note-taker: John Wikman
