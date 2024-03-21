@@ -1,3 +1,24 @@
+## Meeting Notes 2024-03-21
+
+Note-taker: Viktor Palmkvist
+
+Participants: David Broman, Viktor Senderov, Gizem Caylak, Oscar Eriksson, John Wikman, Anders Ågren Thuné, Marten Voorberg, Lars Hummelgren
+
+**PRs**
+- Viktor S: https://github.com/miking-lang/miking/pull/829
+	- Create issue in treeppl and reference in the fix, since the error is *probably* there, then we like.
+- Viktor S: https://github.com/miking-lang/miking-dppl/pull/154
+	- Handle the `n` parameter in the function, even if there's no command line parameter to specify it, remove changelog for now, then we like.
+- Oscar: https://github.com/miking-lang/miking/pull/828
+	- Wait with changing copyright, add complexity documentation for the added functions, then we like
+- Oscar: https://github.com/miking-lang/miking-dppl/pull/155
+	- Check for commented out code, and create an issue specifying the dependencies that created the weird parameter order type error problem, and talk with Gizem. After that ping David and we like.
+- Lars: https://github.com/miking-lang/miking/pull/827
+	- We like
+
+**Discussion**
+- Changelog: is this a thing we want to have, given the extra work? At what point would we commit to keeping such a thing updated?
+
 ## Meeting Notes 2024-03-14
 
 Note-taker: Oscar Eriksson
