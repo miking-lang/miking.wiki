@@ -1,3 +1,28 @@
+## Meeting Notes 2024-04-04
+
+Note-taker: Lars Hummelgren
+
+Participants: Oscar Eriksson, John Wikman, Anders Ågren Thuné, Marten Voorberg, Lars Hummelgren, Didrik Munther, Gizem Çaylak
+
+**Pull Requests**
+- Oscar
+  - https://github.com/miking-lang/miking/pull/831
+    - Rename comparison function to `cmpf`
+    - Move the code to the same place as the `cmpfApprox` function (in `math.mc`)
+    - Add test cases
+    - Then, we like
+  - https://github.com/miking-lang/miking-dppl/pull/157
+    - We like
+  - https://github.com/miking-lang/miking-dppl/pull/158
+    - Depends on #831 in Miking
+    - In the future, it might be nice to put the implementation in the Miking repo
+    - We like
+- John
+  - https://github.com/miking-lang/miking-docker/pull/15
+  - https://github.com/miking-lang/miking-docker/pull/16
+  - https://github.com/miking-lang/miking/pull/833
+    - We like
+
 ## Meeting Notes 2024-03-21
 
 Note-taker: Viktor Palmkvist
