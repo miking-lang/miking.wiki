@@ -1,3 +1,23 @@
+## Meeting Notes 2024-04-11
+
+Note-taker: John Wikman
+
+Participants: Viktor Palmkvist, Lars Hummelgren, Gizem Çaylak, John Wikman, David Broman, Marten Voorberg
+
+**Pull Requests**
+- Gizem
+  - https://github.com/miking-lang/miking-dppl/pull/163
+    - This also includes https://github.com/miking-lang/miking-dppl/pull/162.
+    - We like
+- Oscar
+  - https://github.com/miking-lang/miking-dppl/pull/162
+    - Not necessary to merge this anymore due to Gizem's PR.
+  - https://github.com/miking-lang/miking-dppl/pull/157
+    - Oscar should explain this to David, don't merge this now.
+  - https://github.com/miking-lang/miking/pull/831
+  - https://github.com/miking-lang/miking/pull/834
+    - These 2 above are on hold until Oscar is present
+
 ## Meeting Notes 2024-04-04
 
 Note-taker: Lars Hummelgren
