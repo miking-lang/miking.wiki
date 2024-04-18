@@ -1,3 +1,34 @@
+## Meeting Notes 2024-04-18
+
+Note-taker: John Wikman
+
+Participants: Viktor Palmkvist, Lars Hummelgren, John Wikman, David Broman, Marten Voorberg, Anders Ågren Thuné, Gizem Çaylak, Oscar Eriksson
+
+**Pull Requests**
+- Lars
+  - https://github.com/miking-lang/miking/pull/835
+    - We like
+- Oscar
+  - https://github.com/miking-lang/miking/pull/831
+    - Concerned about the performance of cmpf. Should look at implementing this as an external in the future.
+    - Oscar should add a OPT comment for cmpf, then we like.
+    - Should be merged together with https://github.com/miking-lang/miking-dppl/pull/161
+  - https://github.com/miking-lang/miking/pull/834
+    - We like
+  - https://github.com/miking-lang/miking-dppl/pull/158
+    - Already approved, but should be merged after https://github.com/miking-lang/miking/pull/831
+  - https://github.com/miking-lang/miking-dppl/pull/161
+    - We like
+- Gizem
+  - https://github.com/miking-lang/miking-dppl/pull/164
+    - Add description from PR as documentation in the repository.
+    - We like, but make new PR with the documentation.
+
+**Discussion**
+- We want to have a hard requirement on documentation
+  - Always require a comment at the top of the file, which describes the file
+  - We should continue this discussion at a further time to get a agree on a list of requirements for comments.
+
 ## Meeting Notes 2024-04-11
 
 Note-taker: John Wikman
