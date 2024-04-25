@@ -1,3 +1,19 @@
+## Meeting Notes 2024-04-25
+
+Note-taker: Oscar Eriksson
+
+Participants: Viktor Palmkvist, Lars Hummelgren, John Wikman, David Broman, Marten Voorberg, David Broman (last half)
+
+**Pull Requests**
+- Viktor
+  - https://github.com/miking-lang/miking/pull/836
+    - We like
+  - https://github.com/miking-lang/mi-ocaml/pull/5
+    - We like
+- Marten
+  - https://github.com/miking-lang/miking/pull/838
+    - We like, David needs enable the github action pipeline.
+
 ## Meeting Notes 2024-04-18
 
 Note-taker: John Wikman
