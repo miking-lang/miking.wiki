@@ -15,6 +15,7 @@ Participants: Viktor Palmkvist, Lars Hummelgren, John Wikman, David Broman, Mart
     - We like, David needs enable the github action pipeline.
 
 **Discussion**
+
 We discussed Martins proposed extensions to the MLang syntax.
 
 ## Meeting Notes 2024-04-18
