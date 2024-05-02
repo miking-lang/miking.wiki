@@ -1,3 +1,16 @@
+## Meeting Notes 2024-05-02
+
+Note-taker: Gizem Caylak
+
+Participants: Viktor Palmkvist, Lars Hummelgren, John Wikman, David Broman, Oscar Eriksson, Anders Ågren Thuné, Gizem Caylak, Didrik Munther
+
+**Pull Requests**
+- Oscar
+  - https://github.com/miking-lang/miking-dppl/pull/166
+    - We like.
+  - https://github.com/miking-lang/miking/pull/839
+    - We like.
+
 ## Meeting Notes 2024-04-25
 
 Note-taker: Oscar Eriksson
