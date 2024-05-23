@@ -1,3 +1,19 @@
+## Meeting Notes 2024-05-23
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, Lars Hummelgren, Gizem Caylak, Oscar Eriksson, Anders Ågren Thuné, Marten Voorberg, David Broman
+
+**Pull Requests**
+- Viktor: https://github.com/miking-lang/miking/pull/841
+	- Flag for exit code if anything failed
+	- Flag to move logs to a given directory when things fail
+	- After that we like
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/167
+	- We like. There's a known bug and lack of documentation, but both of those will get a new PR.
+- Lars: https://github.com/miking-lang/miking/pull/843
+	- We like
+
 ## Meeting Notes 2024-05-02
 
 Note-taker: Gizem Caylak
