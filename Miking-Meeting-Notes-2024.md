@@ -1,3 +1,35 @@
+## Meeting Notes 2024-05-30
+
+Note-taker: Gizem Caylak
+
+Participants: Viktor Palmkvist, Lars Hummelgren, Gizem Caylak, Oscar Eriksson, Anders Ågren Thuné, Marten Voorberg, David Broman, John Wikman
+
+**Pull Requests**
+- Anders: 
+    - https://github.com/miking-lang/miking/pull/845
+	- We liked, merge
+- David:  
+    - https://github.com/miking-lang/miking/pull/846
+        - Change empty -> emptyPA
+	- Look into the type error, and then we liked merge. 
+- Lars:  
+    - https://github.com/miking-lang/miking/pull/847
+	- We liked, merge
+- Martin:  
+    - https://github.com/miking-lang/miking/pull/842
+        - Resolve Viktor's comments
+        - We liked, but PRs for other repos should be up; then ping David and merge all PRs
+- Viktor: Look at the documentation for debugging
+    - https://github.com/miking-lang/miking/pull/848
+	- We liked, merge
+    - https://github.com/miking-lang/miking/pull/793
+	- We liked, merge
+    - https://github.com/miking-lang/miking-dppl/pull/169
+	- We liked, merge
+- Gizem: 
+    - https://github.com/miking-lang/miking-dppl/pull/169
+        - We liked, merge
+
 ## Meeting Notes 2024-05-23
 
 Note-taker: Viktor Palmkvist
