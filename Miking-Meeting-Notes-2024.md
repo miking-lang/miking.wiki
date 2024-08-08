@@ -1,3 +1,16 @@
+## Meeting Notes 2024-08-08
+
+Note-taker: Oscar Eriksson
+
+Participants: Viktor Palmkvist, Lars Hummelgren, Oscar Eriksson, Anders Ågren Thuné, Marten Voorberg, David Broman
+
+**Pull Requests**
+- Viktor:
+    - https://github.com/miking-lang/miking/pull/852
+       - We like, merge
+    - https://github.com/miking-lang/miking/pull/853
+       - We like, merge after tests pass
+
 ## Meeting Notes 2024-05-30
 
 Note-taker: Gizem Caylak
