@@ -1,3 +1,26 @@
+## Meeting Notes 2024-08-15
+
+Note-taker: Lars Hummelgren
+
+Participants: Viktor Palmkvist, David Broman, Lars Hummelgren, Oscar Eriksson, John Wikman, Gizem Çaylak, Marten Voorberg, Anders Ågren Thuné
+
+**Pull Requests**
+- PRs ready to be merged:
+    - https://github.com/miking-lang/miking/pull/852
+    - https://github.com/miking-lang/miking/pull/853 
+    - https://github.com/miking-lang/miking-dppl/pull/173
+    - https://github.com/miking-lang/miking-dppl/pull/169 
+- Viktor
+    - https://github.com/miking-lang/miking/pull/854
+        - We like, merge
+    - https://github.com/miking-lang/miking/pull/855
+        - Document new functions, add tests, add versions without keys
+        - Then we like, merge
+- Revisited old PRs ready to be merged:
+    - https://github.com/miking-lang/miking/pull/848
+    - https://github.com/miking-lang/miking/pull/833
+        - Sanity check pretty-printed output, double-check that it is tested, merge if it looks good
+
 ## Meeting Notes 2024-08-08
 
 Note-taker: Oscar Eriksson
