@@ -40,7 +40,7 @@ Participants: Viktor Palmkvist, Lars Hummelgren, Gizem Caylak, Oscar Eriksson, A
     - https://github.com/miking-lang/miking-dppl/pull/169
 	- We liked, merge
 - Gizem: 
-    - https://github.com/miking-lang/miking-dppl/pull/169
+    - https://github.com/miking-lang/miking-dppl/pull/173
         - We liked, merge
 
 ## Meeting Notes 2024-05-23
