@@ -1,3 +1,13 @@
+## Meeting Notes 2024-08-22
+
+Note-taker: Gizem Caylak
+
+Participants: David Broman, Lars Hummelgren, John Wikman, Gizem Çaylak, Marten Voorberg, Yang 
+
+**Discussions**
+- Yang is a new member of Miking 🥳
+- Wait until someone decides to work on it: https://github.com/miking-lang/miking/issues/832
+
 ## Meeting Notes 2024-08-15
 
 Note-taker: Lars Hummelgren
