@@ -1,5 +1,31 @@
 ## Meeting Notes 2024-08-22
 
+Note-taker: Marten Voorberg
+
+Participants: Lars Hummelgren, John Wikman, Gizem Çaylak and Marten Voorberg 
+
+**Pull Requests**
+
+Ready to be merged:
+- https://github.com/miking-lang/miking/pull/858/files
+- https://github.com/miking-lang/miking/pull/857
+- https://github.com/miking-lang/miking-dppl/pull/175
+
+Marten:
+- https://github.com/miking-lang/miking/pull/856/files
+  We like, but clarify docstring wrt changing size
+  Add more test cases (e.g. empty set)
+- https://github.com/miking-lang/miking/pull/858/files
+  We like.
+
+Gizem: 
+- https://github.com/miking-lang/miking/pull/857
+  We like.
+- https://github.com/miking-lang/miking-dppl/pull/175
+  We like.
+
+## Meeting Notes 2024-08-22
+
 Note-taker: Gizem Caylak
 
 Participants: David Broman, Lars Hummelgren, John Wikman, Gizem Çaylak, Marten Voorberg, Yang 
