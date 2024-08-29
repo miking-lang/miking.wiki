@@ -1,4 +1,4 @@
-## Meeting Notes 2024-08-22
+## Meeting Notes 2024-08-29
 
 Note-taker: Marten Voorberg
 
