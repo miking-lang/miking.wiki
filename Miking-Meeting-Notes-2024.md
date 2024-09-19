@@ -1,3 +1,26 @@
+## Meeting Notes 2024-09-19
+
+Note-taker: Oscar Eriksson
+
+Participants: John Wikman, David Broman, Oscar Eriksson, Didrik Munther, and Marten Voorberg 
+
+**Pull Requests**
+- Martin
+   - https://github.com/miking-lang/miking/pull/859
+      - We like, merge
+   - https://github.com/miking-lang/miking/pull/860
+      - We like, merge
+   - https://github.com/miking-lang/miking/pull/863
+      - Add documentation to tuple operations, then we like merge
+- John
+   - https://github.com/miking-lang/miking/pull/864
+      - We like, merge
+   - https://github.com/miking-lang/miking-dppl/pull/176
+      - We like, merge
+
+**Discussions**
+We should add an external `file-ext.mc` that reads a bounded number of bytes from stdin.
+
 ## Meeting Notes 2024-08-29
 
 Note-taker: Marten Voorberg
