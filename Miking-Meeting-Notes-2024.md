@@ -1,3 +1,23 @@
+## Meeting Notes 2024-09-26
+
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, John Wikman, Anders Ågren Thuné, David Broman, Marten Voorberg, Didrik Munther, Gizem Çaylak, Oscar Eriksson, Benjamin Driscoll
+
+**Pull Requests**
+- Gizem
+  - https://github.com/miking-lang/miking-dppl/pull/178
+    - Includes PR #177 which should be closed
+    - Rename files in `PaperFigures`, explain what they are doing, and move them
+    - After that, we like
+- Oscar
+  - https://github.com/miking-lang/miking-dppl/pull/179
+    - We like
+  - https://github.com/miking-lang/miking-dppl/pull/180
+    - We like
+  - https://github.com/miking-lang/miking-dppl/pull/181
+    - We like
+
 ## Meeting Notes 2024-09-19
 
 Note-taker: Oscar Eriksson
