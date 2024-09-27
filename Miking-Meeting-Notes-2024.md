@@ -25,7 +25,7 @@ Note-taker: Oscar Eriksson
 Participants: John Wikman, David Broman, Oscar Eriksson, Didrik Munther, and Marten Voorberg 
 
 **Pull Requests**
-- Martin
+- Marten
    - https://github.com/miking-lang/miking/pull/859
       - We like, merge
    - https://github.com/miking-lang/miking/pull/860
