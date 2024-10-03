@@ -2,7 +2,7 @@
 
 Note-taker: Marten Voorberg
 
-Participants: John Wikman, Anders Ågren Thuné, David Broman, Marten Voorberg, Didrik Munther, Gizem Çaylak
+Participants: John Wikman, Anders Ågren Thuné, David Broman, Marten Voorberg, Gizem Çaylak
 
 **Pull-Requests:**
 - Marten
