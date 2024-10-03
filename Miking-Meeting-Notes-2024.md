@@ -1,3 +1,19 @@
+## Meeting Notes 2024-10-03
+
+Note-taker: Marten Voorberg
+
+Participants: John Wikman, Anders Ågren Thuné, David Broman, Marten Voorberg, Didrik Munther, Gizem Çaylak
+
+**Pull-Requests:**
+- Marten
+  - https://github.com/miking-lang/miking/pull/865
+    - MacOS tests fail due to time-out. We like. 
+- John
+  - https://github.com/miking-lang/miking-docker/pull/17/files
+    - We like
+  - https://github.com/miking-lang/miking/pull/866
+    - We like, but there should be a test case that uses the function in question.
+
 ## Meeting Notes 2024-09-26
 
 Note-taker: Lars Hummelgren
