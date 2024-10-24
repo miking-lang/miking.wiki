@@ -1,3 +1,29 @@
+## Meeting Notes 2024-10-24
+
+Note-taker: John Wikman
+
+Participants: John Wikman, Anders Ågren Thuné, David Broman, Marten Voorberg, Lars Hummelgren, Didrik Munther, Oscar Eriksson
+
+**Pull-Requests:**
+- Lars
+  - https://github.com/miking-lang/miking-dppl/pull/182
+    - We like, but consider to refactor the runtime in the future
+- Didrik
+  - https://github.com/miking-lang/miking/pull/868
+    -  Put on hold, review again when we have more time
+- Oscar
+  - **NOTE: Oscar's miking PRs should be merged before miking-dppl PRs**
+  - https://github.com/miking-lang/miking/pull/869
+    -  We like
+  - https://github.com/miking-lang/miking/pull/870
+    -  We like
+  - https://github.com/miking-lang/miking-dppl/pull/183
+    -  We like, but check the name on smap first
+  - https://github.com/miking-lang/miking-dppl/pull/186
+    -  We like
+  - https://github.com/miking-lang/miking-dppl/pull/184
+    -  We like
+
 ## Meeting Notes 2024-10-03
 
 Note-taker: Marten Voorberg
