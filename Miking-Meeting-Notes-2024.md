@@ -1,3 +1,15 @@
+## Meeting Notes 2024-10-31
+
+Note-taker: Lars Hummelgren
+
+Participants: John Wikman, Didrik Munther, David Broman, Lars Hummelgren
+
+**Pull Requests**
+- Didrik
+  - https://github.com/miking-lang/miking/pull/868
+    - Update `readBytes` to return a sequence of integers instead of a String, because using strings may lead to issues with the encoding.
+    - Add a timeout to `readBytesBuffered`.
+
 ## Meeting Notes 2024-10-24
 
 Note-taker: John Wikman
