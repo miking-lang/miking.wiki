@@ -2,13 +2,19 @@
 
 Note-taker: Lars Hummelgren
 
-Participants: John Wikman, Didrik Munther, David Broman, Lars Hummelgren
+Participants: John Wikman, Didrik Munther, David Broman, Lars Hummelgren, Anders Ågren Thuné, Marten Voorberg, Benjamin Driscoll
 
 **Pull Requests**
 - Didrik
   - https://github.com/miking-lang/miking/pull/868
     - Update `readBytes` to return a sequence of integers instead of a String, because using strings may lead to issues with the encoding.
     - Add a timeout to `readBytesBuffered`.
+
+**Discussion**
+- Result of a long discussion on syntax:
+  - `syn` is used for extensible sum and product types.
+  - `erec` is used specifically when we want product types, for convenience.
+  - `sem` and `cosem` are used for deconstruction and construction of types.
 
 ## Meeting Notes 2024-10-24
 
