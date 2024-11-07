@@ -1,3 +1,25 @@
+## Meeting Notes 2024-11-07
+
+Note-taker: Marten Voorberg
+
+Participants: John Wikman, Didrik Munther, Marten Voorberg, Oscar Eriksson, John Wikman, Viktor Palmkvist, Tim Virgoulay, Gizem Caylak, Lars Hummelgren
+
+**Pull Requests**
+- Gizem: https://github.com/miking-lang/miking/pull/872 
+  - We like, but functions in `file-ext.mc` should have the `file` prefix. E.g. `readLine` should be named something like `fileReadLine`.
+  - Problems occur relating to pprinting and shadowing of intrinsics. We should handle shadowing of intrinsics in the pretty printer. Probably want to make an issue for this. Oskar will make an issue about this
+- Tim: https://github.com/miking-lang/miking-dppl/pull/187/files
+  - The runtime is around 70s so it can be slow. It should fall under a slow test target. 
+  - Tim is a little unsure about the code since he is new to Miking-DPPL. It would be good if someone else reviews the code. Viktor can help form the coding side, although he cannot help much with the probability theory.  
+  - We like, but we wait for it to be reviewed by Viktor P. 
+- Viktor P: https://github.com/miking-lang/miking/pull/873
+  - Dune removed from `mi`. It is however still used when using `boot`. This means there is one less dependency after bootstrapping. 
+  - We like, but check that performance is not affected or improved.
+
+ 
+
+
+
 ## Meeting Notes 2024-10-31
 
 Note-taker: Lars Hummelgren
