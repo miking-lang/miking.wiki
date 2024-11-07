@@ -15,7 +15,9 @@ Participants: John Wikman, Didrik Munther, Marten Voorberg, Oscar Eriksson, John
 - Viktor P: https://github.com/miking-lang/miking/pull/873
   - Dune removed from `mi`. It is however still used when using `boot`. This means there is one less dependency after bootstrapping. 
   - We like, but check that performance is not affected or improved.
-
+- Didrik: https://github.com/miking-lang/miking/pull/868
+  - The same stuff as 872 about prefixing applies. 
+  - We like, but a prefix should be added.
  
 
 
