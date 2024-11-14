@@ -1,3 +1,20 @@
+## Meeting Notes 2024-11-14
+
+Note-taker: Gizem Caylak
+
+Participants: John Wikman, Didrik Munther, Marten Voorberg, John Wikman, Viktor Palmkvist, Anders Ågren Thuné, Gizem Caylak, Lars Hummelgren, David Broman
+
+**Pull Requests**
+- Gizem: 
+  - https://github.com/miking-lang/miking-dppl/pull/188
+    - We like, merge.
+- Viktor
+  - https://github.com/miking-lang/miking/pull/738
+    - We like, but should be tested on more machines before merging.
+ 
+**Discussions**
+- Deadcode elimination in boot is not conservative: https://github.com/miking-lang/miking/issues/875
+
 ## Meeting Notes 2024-11-07
 
 Note-taker: Marten Voorberg
@@ -18,8 +35,6 @@ Participants: John Wikman, Didrik Munther, Marten Voorberg, Oscar Eriksson, John
 - Didrik: https://github.com/miking-lang/miking/pull/868
   - The same stuff as 872 about prefixing applies. 
   - We like, but a prefix should be added.
- 
-
 
 
 ## Meeting Notes 2024-10-31
