@@ -1,3 +1,20 @@
+## Meeting Notes 2024-11-21
+
+Note-taker: Marten Voorberg
+
+Attendees: John, Viktor P., David, Lars, Oscar, Gizem, Marten, Tim 
+
+**Pull Requests**
+- Viktor P. 
+  - https://github.com/miking-lang/miking/pull/738 
+    - John is concerned that Miking is now the only thing that is tested Miking. See also the comment on PR. A long discussion followed by a "We like" but there should be a sanity check.
+   - https://github.com/miking-lang/miking/pull/876
+     - We like (I love)
+     - There is a performance issue when generating the entire string first before printing it. This much more performant (especially using less space). Maybe we should look at this for compilation. 
+- Oscar: 
+  - https://github.com/miking-lang/miking/pull/877 - We like
+  - https://github.com/miking-lang/miking/pull/878 - We like but check that the flushing is necessary. 
+  - https://github.com/miking-lang/miking-dppl/pull/190 - We like
 ## Meeting Notes 2024-11-14
 
 Note-taker: Gizem Caylak
