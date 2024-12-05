@@ -1,3 +1,21 @@
+## Meeting Notes 2024-12-05
+
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, Didrik Munther, Oscar Eriksson, Viktor Palmkvist, Marten Voorberg, John Wikman, David Broman
+
+**Pull Requests**
+- Didrik
+  - https://github.com/miking-lang/miking/pull/879
+  - https://github.com/miking-lang/miking/pull/881
+    - We like, merge
+    - David: Approve PRs to run the workflow
+
+**Discussion**
+- https://github.com/miking-lang/miking/issues/880
+  - Viktor should check the proposed solution
+- Design of extensible compiler interface
+
 ## Meeting Notes 2024-11-21
 
 Note-taker: Marten Voorberg
