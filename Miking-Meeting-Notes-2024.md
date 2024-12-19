@@ -10,7 +10,7 @@ Participants: Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Marten Voorberg
     - We like, merge
 - Oscar
   - https://github.com/miking-lang/miking/pull/871 and https://github.com/miking-lang/miking-dppl/pull/185 
-    - move indent conf to *.mc, then we like, merge. In the future, we can consider adding a Github action to enforce these settings.
+    - Move indent conf to *.mc, then we like, merge. In the future, we can consider adding a Github action to enforce these settings.
 - Marten
   - https://github.com/miking-lang/miking/pull/882. 
     - Marten will try to rebase this beast on top of Viktor's new build system PR. If there is a problem, we have to revisit this PR. Moreover, the tests should be included in the automatic testing.
