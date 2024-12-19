@@ -1,3 +1,23 @@
+## Meeting Notes 2024-12-19
+
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Marten Voorberg, John Wikman,  Anders Ågren Thuné, Gizem Caylak
+
+**Pull Requests**
+- Didrik
+  - https://github.com/miking-lang/miking/pull/883
+    - We like, merge
+- Oscar
+  - https://github.com/miking-lang/miking/pull/871 and https://github.com/miking-lang/miking-dppl/pull/185 
+    - move indent conf to *.mc, then we like, merge. In the future, we can consider adding a Github action to enforce these settings.
+- Marten
+  - https://github.com/miking-lang/miking/pull/882. 
+    - Marten will try to rebase this beast on top of Viktor's new build system PR. If there is a problem, we have to revisit this PR. Moreover, the tests should be included in the automatic testing.
+
+**Discussion**
+Viktor presented progress on his refactoring of the miking-dppl compiler pipeline, which looks promising.
+
 ## Meeting Notes 2024-12-05
 
 Note-taker: Lars Hummelgren
