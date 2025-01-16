@@ -1,0 +1,23 @@
+## Meeting Notes 2025-01-16
+
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Anders Ågren Thuné, Tim Virgoulay, John Wikman, Gizem Çaylak
+
+**Pull Requests**
+- Viktor
+  - https://github.com/miking-lang/miking/pull/889
+    - Wait until we know how it conflicts with [PR 882](https://github.com/miking-lang/miking/pull/882)
+  - https://github.com/miking-lang/miking/pull/891
+    - Add at least one test for `avlIntersectWithKey`, then we like
+  - https://github.com/miking-lang/miking/pull/894
+    - Looks good, but we would like to know about the performance diff
+  - https://github.com/miking-lang/miking/pull/888
+  - https://github.com/miking-lang/miking/pull/890
+  - https://github.com/miking-lang/miking/pull/892
+  - https://github.com/miking-lang/miking/pull/893
+  - https://github.com/miking-lang/miking/pull/895
+    - We like, merge
+
+**Discussions**
+- https://github.com/miking-lang/miking/pull/876 and the corresponding one in DPPL https://github.com/miking-lang/miking-dppl/pull/189 are ready to be merged (they were presented in November, though the DPPL one is not in the notes).
