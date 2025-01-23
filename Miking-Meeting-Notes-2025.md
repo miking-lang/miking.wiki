@@ -1,3 +1,18 @@
+## Meeting Notes 2025-01-23
+
+Note-taker: Viktor Palmkvist
+
+Participants: Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Tim Virgoulay, John Wikman, Gizem Çaylak, David Broman, Anders Ågren Thuné
+
+**Pull Requests**
+- Tim: https://github.com/miking-lang/miking-dppl/pull/191
+  - Implement fallback to prior distributino if no explicit drift-kernel is supported. Add a test that is fast and included in normal test suite, but is much less precise. Also fix Oscar's comment. Then we like.
+- Oscar: https://github.com/miking-lang/miking/pull/896
+  - We like
+
+**Discussions**
+Proposal: remove tensors as a built-in part of the language. Refactor or remove dependent code, primarily shifting to use externals that implement vectors and matrixes directly. Oscar can write that library.
+
 ## Meeting Notes 2025-01-16
 
 Note-taker: Lars Hummelgren
