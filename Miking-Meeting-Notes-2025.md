@@ -1,3 +1,29 @@
+## Meeting Notes 2025-02-06
+
+Note-taker: John Wikman
+
+Participants: Tim Virgoulay, Lars Hummelgren, Viktor Palmkvist, John Wikman, Oscar Eriksson, Anders Ågren Thuné, David Broman
+
+**Pull Requests**
+- Viktor:
+  - https://github.com/miking-lang/miking/pull/897
+    - We like
+  - https://github.com/miking-lang/miking/pull/898
+    - We like
+  - https://github.com/miking-lang/miking/pull/899
+    - We like
+  - https://github.com/miking-lang/miking/pull/900
+    - Add a named variable for the magic constant 4. Then we like.
+  - https://github.com/miking-lang/miking/pull/902
+    - We like, but there is a discussion to be had how we should treat Ref and Symbol compared to Int, Float, etc. Should we have a TySymbol AST node or should all be created as TyCon? Add it as a separate issue.
+  - https://github.com/miking-lang/miking/pull/901
+    - (Includes all the PRs above)
+    - Now there is a generate-utest.mc, in addition to utest-generate.mc. Should aim to remove utest-generate.mc in the future when we can.
+    - On a separate note, would also be good to have a test that checks that utest are actually running.
+    - Viktor need to remove some debugging things, then we like.
+  - https://github.com/miking-lang/miking-dppl/pull/192
+    - We discussed this PR, but there are still things to be done. Will present again at a later date when it is ready.
+
 ## Meeting Notes 2025-01-23
 
 Note-taker: Viktor Palmkvist
