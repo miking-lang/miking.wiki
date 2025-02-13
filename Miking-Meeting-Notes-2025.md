@@ -13,7 +13,7 @@ Participants: Tim Virgoulay, Lars Hummelgren, Viktor Palmkvist, John Wikman, Osc
 - Miking: 876
 - Miking-DPPL: 189
 
-**Dicussion**
+**Discussion**
 
 We discussed microbenchmarks for external arrays. We should switch from Tensor to external array-based vectors and matrices, although this does not solve all performance problems. We need to look into how we generate OCaml code to be on par with OCaml. We will start by implementing a Bigarrays-based matrix library and move to using that library instead of tensors in coreppl/treeppl. We should also remove tensors from the documentation.  
 
