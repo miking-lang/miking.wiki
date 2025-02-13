@@ -2,7 +2,7 @@
 
 Note-taker: Oscar Eriksson
 
-Participants: Tim Virgoulay, Lars Hummelgren, Viktor Palmkvist, John Wikman, Oscar Eriksson, David Broman
+Participants: Tim Virgoulay, Lars Hummelgren, Viktor Palmkvist, John Wikman, Oscar Eriksson, David Broman, Gizem Çaylak
 
 **Pull Requests**
 - Gizem:
