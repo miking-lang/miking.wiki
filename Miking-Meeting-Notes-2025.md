@@ -1,3 +1,20 @@
+## Meeting Notes 2025-02-13
+
+Note-taker: Oscar Eriksson
+
+Participants: Tim Virgoulay, Lars Hummelgren, Viktor Palmkvist, John Wikman, Oscar Eriksson, David Broman
+
+**Pull Requests**
+- Gizem:
+  - https://github.com/miking-lang/miking/pull/903
+    - We like, merge.
+
+**Old PRs left to merge**
+- Miking: 876
+- Miking-DPPL: 189
+
+We discussed microbenchmarks for external arrays. We should switch from Tensor to external array-based vectors and matrices, although this does not solve all performance problems. We need to look into how we generate OCaml code to be on par with OCaml. We will start by implementing a Bigarrays-based matrix library and move to using that library instead of tensors in coreppl/treeppl. We should also remove tensors from the documentation.  
+
 ## Meeting Notes 2025-02-06
 
 Note-taker: John Wikman
