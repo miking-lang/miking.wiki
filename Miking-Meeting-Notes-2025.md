@@ -10,7 +10,7 @@ Participants: Tim Virgoulay, Lars Hummelgren, David Broman, Gizem Çaylak, Vikto
 - Marten: https://github.com/miking-lang/miking/pull/882
   - Now updated for the new build system, we like.
 - Didrik: https://github.com/miking-lang/miking/pull/906
-  - Make readBytesBuffered tail-recursive, then we like.
+  - Make readBytesBuffered tail-recursive, then we like. (DONE)
 
 **Discussion**
 
