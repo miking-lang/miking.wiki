@@ -1,3 +1,24 @@
+## Meeting Notes 2025-02-20
+
+Note-taker: Viktor Palmkvist
+
+Participants: Tim Virgoulay, Lars Hummelgren, David Broman, Gizem Çaylak, Viktor Palmkvist, John Wikman, Oscar Eriksson, Didrik Munther, William Muth
+
+**Pull Requests**
+- William: https://github.com/miking-lang/miking/pull/905
+  - We like. Also change the same file in miking-lang/miking-dppl.
+- Marten: https://github.com/miking-lang/miking/pull/882
+  - Now updated for the new build system, we like.
+- Didrik: https://github.com/miking-lang/miking/pull/906
+  - Make readBytesBuffered tail-recursive, then we like.
+
+**Discussion**
+
+New script for testing multiple repositories at once seems promising,
+make it output the PR-groups to the log, then experiment with
+automatically committing and pushing to a repository when the run has
+completed.
+
 ## Meeting Notes 2025-02-13
 
 Note-taker: Oscar Eriksson
