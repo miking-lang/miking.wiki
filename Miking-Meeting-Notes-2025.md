@@ -1,3 +1,30 @@
+## Meeting Notes 2025-04-06
+
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, Gizem Çaylak, Viktor Palmkvist, John Wikman, Oscar Eriksson, Tim Virgoulay, Oscar Eriksson, Erik Danielsson, David Broman.
+
+**Pull Request**
+- Viktor, should be merged from top to bottom.
+  - https://github.com/miking-lang/miking/pull/911
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/912
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/914
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/915
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/916
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/917
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/918
+    - We like, merge.
+  - https://github.com/miking-lang/miking/pull/913
+    - Add test, then we like merge.
+  - https://github.com/miking-lang/miking-dppl/pull/192
+    - We like, merge. It should be merged with [898](https://github.com/miking-lang/miking/pull/898).
+
 ## Meeting Notes 2025-02-27
 
 Note-taker: Gizem Caylak
