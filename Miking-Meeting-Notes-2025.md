@@ -1,3 +1,30 @@
+## Meeting Notes 2025-03-13
+
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, Tim Virgoulay, David Broman, John Wikman, Viktor Palmkvist, Oscar Eriksson
+
+**Pull Request**
+- Viktor:
+  - ProbTime: https://github.com/miking-lang/ProbTime/pull/4
+    - We decided not to merge this but keep it as a draft
+  - Merge the following two PRs together:
+    - https://github.com/miking-lang/miking/pull/898
+    - https://github.com/miking-lang/miking-dppl/pull/192
+- Oscar:
+  - https://github.com/miking-lang/miking/pull/919
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/920
+    - We like, merge
+- Viktor:
+  - https://github.com/miking-lang/miking/pull/921
+  - https://github.com/miking-lang/miking-dppl/pull/194
+    - We like, merge the above two together
+  - https://github.com/miking-lang/miking/pull/922
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/923
+    - We like, merge
+
 ## Meeting Notes 2025-03-06
 
 Note-taker: Oscar Eriksson
