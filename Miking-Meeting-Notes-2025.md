@@ -2,7 +2,7 @@
 
 Note-taker: Lars Hummelgren
 
-Participants: Lars Hummelgren, Tim Virgoulay, David Broman, John Wikman, Viktor Palmkvist, Oscar Eriksson
+Participants: Lars Hummelgren, Tim Virgoulay, David Broman, John Wikman, Viktor Palmkvist, Oscar Eriksson, Gizem Çaylak
 
 **Pull Request**
 - Viktor:
