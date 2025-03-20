@@ -1,3 +1,37 @@
+## Meeting Notes 2025-03-20
+
+Note-taker: John Wikman
+
+Participants: Gizem Çaylak, Viktor Palmkvist, William Muth, Oscar Eriksson, Lars Hummelgren, John Wikman, Anders Ågren Thuné, David Broman
+
+**Pull Request**
+- Oscar:
+  - https://github.com/miking-lang/miking-dppl/pull/195
+    - We like, merge
+- William:
+  - https://github.com/miking-lang/miking/pull/925
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/926
+    - We like, but need an extra PR afterwards to fix the git ignore commit.
+    - Also the lint should be added to the make test.
+    - Ping David when these are done.
+  - https://github.com/miking-lang/miking-lang.github.io/pull/33
+    - We like, merge
+- Viktor:
+  - https://github.com/miking-lang/miking/pull/928
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/931
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/930
+    - We like, merge
+- John:
+  - https://github.com/miking-lang/miking/pull/929
+    - We like, merge
+    - Need to update the documentation to not refer to ipopt anymore.
+  - https://github.com/miking-lang/miking/pull/933
+    - We like the updates to bool.mc and sys.mc, but split the update to test-spec.mc into a separate PR.
+    - Ping David once this is done, then merge.
+
 ## Meeting Notes 2025-03-13
 
 Note-taker: Lars Hummelgren
