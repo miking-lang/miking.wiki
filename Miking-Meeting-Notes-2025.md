@@ -1,3 +1,34 @@
+## Meeting Notes 2025-03-27
+
+Note-taker: Viktor Palmkvist
+
+Participants: Gizem Çaylak, David Broman, Lars Hummelgren, Tim Virgoulay, John Wikman, William Muth, Oscar Eriksson
+
+**Pull Request**
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/196
+  - We like
+- William: https://github.com/miking-lang/miking/pull/934
+  - We like
+- William: https://github.com/miking-lang/miking-lang.github.io/pull/35
+  - Remove instead of comment out, then we like
+- William: https://github.com/miking-lang/miking-lang.github.io/pull/34
+  - Update node version in github action, then we like
+- William: https://github.com/miking-lang/miking/pull/935
+  - Make interactive the default, have `make test-all` run in non-interactive mode, then we like
+- Viktor: https://github.com/miking-lang/miking/pull/936
+  - We like
+
+From last meeting, but wasn't in the meeting notes
+- Viktor: https://github.com/miking-lang/miking/pull/932
+  - We like
+
+**Discussion:**
+
+When the test suite has a test case that is expected to fail and
+ does indeed fail it prints "FAIL", which can be interpreted as "
+the test failed, which is a thing we don't want". William will
+ make an issue.
+
 ## Meeting Notes 2025-03-20
 
 Note-taker: John Wikman
