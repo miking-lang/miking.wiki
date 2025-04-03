@@ -1,3 +1,22 @@
+## Meeting Notes 2025-04-03
+
+Note-taker: Lars Hummelgren
+
+Participants: Gizem Çaylak, David Broman, Lars Hummelgren, Tim Virgoulay, John Wikman, William Muth, Oscar Eriksson, Anders Ågren Thuné
+
+**Pull Request**
+- John
+  - https://github.com/miking-lang/miking/pull/938
+    - We like
+- William
+  - https://github.com/miking-lang/miking/pull/939
+    - We like
+  - https://github.com/miking-lang/miking/pull/940
+    - Pass `-j` flag to Tup, then we like
+- Viktor
+  - https://github.com/miking-lang/miking-dppl/pull/197
+    - We like
+
 ## Meeting Notes 2025-03-27
 
 Note-taker: Viktor Palmkvist
