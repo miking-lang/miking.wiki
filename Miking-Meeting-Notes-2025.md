@@ -1,3 +1,30 @@
+## Meeting Notes 2025-04-10
+
+Note-taker: John Wikman
+
+Participants: David Broman, Viktor Palmkvist, Benjamin Lion, Tim Virgoulay, Anders Ågren Thuné, Lars Hummelgren, Oscar Eriksson, John Wikman, Gizem Çaylak
+
+**Pull Request**
+
+- Viktor
+  - https://github.com/miking-lang/miking/pull/941
+    - We like!!
+  - https://github.com/miking-lang/miking/pull/942
+    - Add some info about the performance impact of this. Then we like if the impact is insignificant.
+  - https://github.com/miking-lang/miking/pull/943
+    - We like, but make sure that this behavior is well documented.
+    - Used by miking-dppl#198
+- Gizem
+  - https://github.com/miking-lang/miking-dppl/pull/199
+    - We like, merge before miking-dppl#198
+- Viktor
+  - https://github.com/miking-lang/miking-dppl/pull/198
+    - We like
+
+**Discussion**
+
+Anders showed a demo of a type-correct translation of MExpr to OCaml. Also showed a demo of copatterns on records.
+
 ## Meeting Notes 2025-04-03
 
 Note-taker: Lars Hummelgren
