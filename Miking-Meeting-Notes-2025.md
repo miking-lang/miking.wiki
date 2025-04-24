@@ -1,3 +1,34 @@
+## Meeting Notes 2025-04-24
+
+Note-taker: Viktor Palmkvist
+
+Participants: Gizem Çaylak, Tim Virgoulay, Lars Hummelgren, David Broman, John Wikman, Viktor Palmkvist
+
+**Pull Request**
+
+- Tim: https://github.com/miking-lang/miking/pull/944
+  - We like
+- Tim: https://github.com/miking-lang/miking-dppl/pull/202
+  - `DsNegDistBinomial` -> `DsDistNegBinomial`. Wait with the change until we have tests that can catch this.
+  - Then we like
+- Tim: https://github.com/miking-lang/miking-dppl/pull/203
+  - We like, but includes 202, so it will likely need rebasing after that
+- Gizem: https://github.com/miking-lang/miking/pull/945
+  - Move `linspace` to math, then we like
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/204
+  - We like
+- Gizem: https://github.com/miking-lang/miking-dppl/pull/205
+  - We like
+- Viktor: https://github.com/miking-lang/miking-dppl/pull/200
+  - We like
+- Viktor: https://github.com/miking-lang/miking-dppl/pull/201
+  - Viktor needs to make some updates, then we like
+
+**Discussion**
+- Tim would like to sort distributions by name in the files they're defined in. We like this idea.
+- Tim would also like to look into consistency of naming of distribution parameters, and probably make a proposal for renaming consistently.
+
+
 ## Meeting Notes 2025-04-10
 
 Note-taker: John Wikman
