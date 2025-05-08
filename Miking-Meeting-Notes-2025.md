@@ -1,3 +1,19 @@
+## Meeting Notes 2025-05-08
+
+Note-taker: Gizem Çaylak
+
+Participants: Gizem Çaylak, Lars Hummelgren, David Broman, John Wikman, Viktor Palmkvist, Oscar Eriksson
+
+**Pull Request**
+
+- Viktor: https://github.com/miking-lang/miking/pull/948
+  - We like, merge
+- Viktor: https://github.com/miking-lang/miking/pull/947
+  - We like, merge
+- Viktor: https://github.com/miking-lang/miking/pull/946
+  - We like, merge
+
+
 ## Meeting Notes 2025-04-24
 
 Note-taker: Viktor Palmkvist
