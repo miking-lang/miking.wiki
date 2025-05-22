@@ -10,7 +10,7 @@ Participants: Gizem Çaylak, Lars Hummelgren, David Broman, John Wikman, Viktor 
   - https://github.com/miking-lang/miking/pull/949
     - We like, merge.
   - https://github.com/miking-lang/miking-dppl/pull/206
-    - We like, merge after 949. 
+    - We like, merge after Miking PR 949. 
 
 **Discussion**
 - Viktor demonstrated a script that generates Dockerfiles from installations instructions written in markdown.
