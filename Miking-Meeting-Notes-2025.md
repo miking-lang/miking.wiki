@@ -1,3 +1,21 @@
+## Meeting Notes 2025-05-22
+
+Note-taker: Oscar Eriksson
+
+Participants: Gizem Çaylak, Lars Hummelgren, David Broman, John Wikman, Viktor Palmkvist, Oscar Eriksson, David Broman
+
+**Pull Request**
+
+- Viktor 
+  - https://github.com/miking-lang/miking/pull/949
+    - We like, merge.
+  - https://github.com/miking-lang/miking-dppl/pull/206
+    - We like, merge after 949. 
+
+**Discussion**
+- Viktor demonstrated a script that generates Dockerfiles from installations instructions written in markdown.
+- We discussed packaging of Miking and its related DSLs, in particular TreePPL. We discussed separating it into system packages for Miking and a PIP package for TreePPL, or bundling everything into a PIP package. 
+
 ## Meeting Notes 2025-05-08
 
 Note-taker: Gizem Çaylak
