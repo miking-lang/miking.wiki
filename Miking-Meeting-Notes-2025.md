@@ -1,3 +1,24 @@
+## Meeting Notes 2025-06-12
+
+Note-taker: Gizem Çaylak
+
+Participants: Gizem Çaylak, David Broman, John Wikman, Viktor Palmkvist, Oscar Eriksson, Tim Virgoulay, Martin Zivojinovic
+
+**Pull Request**
+
+- Viktor 
+  - https://github.com/miking-lang/miking/pull/950
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/207
+    - Once 950 merged, this one needs to be updated (currently, pointing to Viktor's git fork). Viktor will ping.
+
+- Gizem
+  - https://github.com/miking-lang/miking-dppl/pull/208
+    - We liked, merge
+
+**Discussion**
+- Martin demonstrated his initial implementation to create documentation.
+
 ## Meeting Notes 2025-05-22
 
 Note-taker: Oscar Eriksson
