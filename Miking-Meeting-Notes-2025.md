@@ -1,3 +1,22 @@
+## Meeting Notes 2025-08-21
+
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, John Wikman, Viktor Palmkvist, Tim Virgoulay, Martin Zivojinovic, Gizem Çaylak
+
+**Pull Request**
+- Viktor
+  - https://github.com/miking-lang/miking/pull/951
+    - Decl rewrite, will look at examples next time David joins
+  - https://github.com/miking-lang/miking-dppl/pull/209
+    - Fixes in Miking DPPL based on #951
+  - https://github.com/miking-lang/mi-ocaml/pull/7
+    - Updates to make mi-ocaml work again
+    - Needed because of previous changes (i.e., not only #951)
+
+**Discussion**
+- Martin presented his work on creating documentation.
+
 ## Meeting Notes 2025-06-12
 
 Note-taker: Gizem Çaylak
