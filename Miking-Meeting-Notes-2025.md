@@ -1,3 +1,24 @@
+## Meeting Notes 2025-08-28
+
+Note-taker: Viktor Palmkvist
+
+Participants: Lars Hummelgren, Viktor Palmkvist, Gizem Çaylak, Oscar Eriksson, Anders Ågren Thuné, Erik Danielsson
+
+**Pull Request**
+- Erik: https://github.com/miking-lang/miking/pull/953
+  - We like
+- Erik: https://github.com/miking-lang/miking-dppl/pull/210
+  - We like
+- Viktor: https://github.com/miking-lang/miking/pull/951
+  - We like
+- Viktor: https://github.com/miking-lang/miking-dppl/pull/209
+  - We like
+- Viktor: https://github.com/miking-lang/mi-ocaml/pull/7
+  - We like
+  
+Suggested test and merge queue: `mi/950 mi/951,dppl/209,mi-ml/7,tppl/105 mi/953,dppl/210`\
+(950 was previously accepted, but hasn't been merged yet)
+
 ## Meeting Notes 2025-08-21
 
 Note-taker: Lars Hummelgren
