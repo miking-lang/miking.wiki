@@ -1,3 +1,11 @@
+## Meeting Notes 2025-09-04
+
+Note-taker: John Wikman
+
+Participants: Lars Hummelgren, Viktor Palmkvist, Oscar Eriksson, Anders Ågren Thuné, Wiktor Dobrosierdow, John Wikman
+
+Wiktor Dobrosierdow presented his proof-of-concept implementation for externals.
+
 ## Meeting Notes 2025-08-28
 
 Note-taker: Viktor Palmkvist
