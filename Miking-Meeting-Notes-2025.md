@@ -4,7 +4,8 @@ Note-taker: John Wikman
 
 Participants: Lars Hummelgren, Viktor Palmkvist, Oscar Eriksson, Anders Ågren Thuné, Wiktor Dobrosierdow, John Wikman
 
-Wiktor Dobrosierdow presented his proof-of-concept implementation for externals.
+Wiktor Dobrosierdow presented his proof-of-concept implementation for externals:
+ - https://github.com/JadedTuna/miking/tree/externals-poc
 
 ## Meeting Notes 2025-08-28
 
