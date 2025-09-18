@@ -1,3 +1,11 @@
+## Meeting Notes 2025-09-18
+
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, Viktor Palmkvist, Oscar Eriksson, John Wikman, David Broman
+
+We merged https://github.com/miking-lang/miking/pull/955 and briefly discussed when we should get started with the Miking paper again.
+
 ## Meeting Notes 2025-09-04
 
 Note-taker: John Wikman
