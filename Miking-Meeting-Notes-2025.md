@@ -1,3 +1,25 @@
+## Meeting Notes 2025-09-25
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, Oscar Eriksson, Gizem Caylak, David Broman, Lars Hummelgren, Martin Zivojinovic
+
+**PRs**
+- Martin: https://github.com/miking-lang/miking/pull/956
+  - Check effect on bootstrapping time
+  - Change some `switch`es to `sem` functions
+  - Change `sons` to `children`
+  - Then we like
+  - For later
+    - `Code...` -> `Show Implementation`
+    - `Tests...` -> `Show Tests`
+    - Look into getting a file and its language fragments as a folder and sub-entries when it's presented in Docusaurus
+    - Flag to not include `Code` in the generated documentation
+    - Some way to include markdown in comments (flag? marker in the file?)
+- Martin: https://github.com/miking-lang/miking-lang.github.io/pull/36
+  - We will wait to merge this for further updates to the generator, but it's looking *very* promising
+
+
 ## Meeting Notes 2025-09-18
 
 Note-taker: Oscar Eriksson
