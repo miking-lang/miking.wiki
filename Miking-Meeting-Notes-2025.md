@@ -1,3 +1,22 @@
+## Meeting Notes 2025-10-16
+
+Note-taker: Gizem Caylak
+
+Participants: Viktor Palmkvist, Gizem Caylak, David Broman, Lars Hummelgren, John Wikman, Erik Danielsson
+
+**PRs**
+- Erik: https://github.com/miking-lang/miking-dppl/pull/211
+  - We liked it, but fix the error first (talking to Oscar) and ping David
+- Viktor: https://github.com/miking-lang/miking/pull/957
+  - We liked, merge
+- Viktor: https://github.com/miking-lang/miking/pull/958
+  - We liked but add tests, then ping David. 
+- Viktor: https://github.com/miking-lang/miking/pull/959
+  - We liked, merge
+- Lars: https://github.com/miking-lang/miking/pull/960
+  - We liked, merge
+
+
 ## Meeting Notes 2025-09-25
 
 Note-taker: Viktor Palmkvist
