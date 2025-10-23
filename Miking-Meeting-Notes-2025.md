@@ -1,3 +1,17 @@
+## Meeting Notes 2025-10-23
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, David Broman, Lars Hummelgren, John Wikman, Anders Ågren Thuné, Oscar Eriksson
+
+**PRs**
+- Lars: https://github.com/miking-lang/miking-dppl/pull/212
+  - We like
+- Lars: https://github.com/miking-lang/miking/pull/961
+  - We like
+- Oscar: https://github.com/miking-lang/miking-dppl/pull/213
+  - We like
+
 ## Meeting Notes 2025-10-16
 
 Note-taker: Gizem Caylak
