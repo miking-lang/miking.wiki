@@ -1,3 +1,20 @@
+## Meeting Notes 2025-10-30
+
+Note-taker: John Wikman
+
+Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson
+
+**PRs**
+- Lars: https://github.com/miking-lang/miking/pull/962
+  - We like
+- Lars: https://github.com/miking-lang/miking/pull/963
+  - We like
+- Lars: https://github.com/miking-lang/miking-dppl/pull/214
+  - We like
+
+**Discussions**
+- Oscar: The possibility of using a float2uniquestring with a specified precision. This should be used for unique representations on floats in codegen. Should have the property of being the identity function when composed with string2float.
+
 ## Meeting Notes 2025-10-23
 
 Note-taker: Viktor Palmkvist
