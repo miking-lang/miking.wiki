@@ -5,7 +5,7 @@ Note-taker: Oscar Eriksson
 Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson, Gizem Caylak, Viktor Palmqvist, Tim Virgoulay
 
 **PRs**
-- Tim (presented by Viktor): hhttps://github.com/miking-lang/miking-dppl/pull/215
+- Tim (presented by Viktor): https://github.com/miking-lang/miking-dppl/pull/215
   - We like
 
 **Discussions**
