@@ -1,3 +1,16 @@
+## Meeting Notes 2025-11-06
+
+Note-taker: Oscar Eriksson
+
+Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson, Gizem Caylak, Viktor Palmqvist, Tim Virgoulay
+
+**PRs**
+- Tim (presented by Viktor): hhttps://github.com/miking-lang/miking-dppl/pull/215
+  - We like
+
+**Discussions**
+We discussed returning a system F representation from the type checker to make it easier to preserve types in transformations after type-checking. We agreed that this would be a good idea, but we left it for the future.
+
 ## Meeting Notes 2025-10-30
 
 Note-taker: John Wikman
