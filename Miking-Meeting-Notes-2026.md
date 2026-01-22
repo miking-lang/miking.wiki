@@ -1,0 +1,29 @@
+## Meeting Notes 2026-01-22
+
+Note-taker: Oscar Eriksson
+
+Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmqvist, Tim Virgoulay
+
+**PRs**
+- Viktor
+  - https://github.com/miking-lang/miking/pull/964
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/966
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/970
+    - Add one test, then we'll like, merge
+  - https://github.com/miking-lang/miking/pull/971
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/972
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/973
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/974
+    - Add a small example, add info-ty fields to lambdas, and add an AST builder that omits them. We like, merge
+- Tim
+  - https://github.com/miking-lang/miking-dppl/pull/216
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/217
+    - Add a comment in the relevant places that says distributions should be in alphabetical order. Then, we like, merge 
+
+**Discussions**
