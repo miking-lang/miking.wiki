@@ -19,6 +19,8 @@ Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson, Viktor
   - https://github.com/miking-lang/miking/pull/973
     - We like, merge
   - https://github.com/miking-lang/miking/pull/974
+    - Use consistent naming with here and there, then we like, merge
+  - https://github.com/miking-lang/miking/pull/965
     - Add a small example, add info-ty fields to lambdas, and add an AST builder that omits them. We like, merge
 - Tim
   - https://github.com/miking-lang/miking-dppl/pull/216
