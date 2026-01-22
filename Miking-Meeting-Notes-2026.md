@@ -24,6 +24,6 @@ Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson, Viktor
   - https://github.com/miking-lang/miking-dppl/pull/216
     - We like, merge
   - https://github.com/miking-lang/miking-dppl/pull/217
-    - Add a comment in the relevant places that says distributions should be in alphabetical order. Then, we like, merge 
+    - Add a comment in the relevant places that says distributions should be in alphabetical order. We like but wait until #220 is merged. 
 
 **Discussions**
