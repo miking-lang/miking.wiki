@@ -2,7 +2,7 @@
 
 Note-taker: Oscar Eriksson
 
-Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmqvist, Tim Virgoulay
+Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson, Viktor Palmkvist, Tim Virgoulay
 
 **PRs**
 - Viktor
@@ -26,6 +26,6 @@ Participants: John Wikman, David Broman, Lars Hummelgren, Oscar Eriksson, Viktor
   - https://github.com/miking-lang/miking-dppl/pull/216
     - We like, merge
   - https://github.com/miking-lang/miking-dppl/pull/217
-    - Add a comment in the relevant places that says distributions should be in alphabetical order. We like but wait until #220 is merged. 
+    - Add a comment in the relevant places that says distributions should be in alphabetical order. We like but potentially wait until #220 is merged. 
 
 **Discussions**
