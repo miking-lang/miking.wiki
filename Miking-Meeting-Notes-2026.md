@@ -1,3 +1,25 @@
+## Meeting Notes 2026-01-29
+
+Note-taker: John Wikman
+
+Participants: John Wikman, Lars Hummelgren, Viktor Palmkvist, Tim Virgoulay, Anders Ågren Thuné
+
+**PRs**
+- Viktor
+  - https://github.com/miking-lang/miking/pull/969 (Gizem)
+    - Change name to "treeInferenceCategorical", then we like.
+  - https://github.com/miking-lang/miking-dppl/pull/220 (Gizem)
+    - Need to be updated to follow the naming of miking-lang/miking#969
+    - Then we like.
+  - https://github.com/miking-lang/miking-dppl/pull/221
+    - We wait.
+
+**Previous PRs**
+- Tim
+  - https://github.com/miking-lang/miking-dppl/pull/217
+    - Merge after #220
+
+
 ## Meeting Notes 2026-01-22
 
 Note-taker: Oscar Eriksson
