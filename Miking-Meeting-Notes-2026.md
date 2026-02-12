@@ -1,3 +1,17 @@
+## Meeting Notes 2026-02-12
+
+Note-taker: Viktor Palmkvist
+
+Participants: John Wikman, Lars Hummelgren, Tim Virgoulay, David Broman, Anders Ågren Thuné, Oscar Eriksson
+
+*Discussion*
+- We decided to remove the constraint programming library for now,
+  since testing it is difficult. We will add an issue pointing to the
+  old implementation for the eventuality of someone wanting the same
+  functionality.
+- `TmOpaque`. Lots of discussion, some progress on the concept, but
+  not quite enough to _fully_ nail down the design.
+
 ## Meeting Notes 2026-01-29
 
 Note-taker: John Wikman
