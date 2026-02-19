@@ -1,3 +1,28 @@
+## Meeting Notes 2026-02-19
+
+Note-taker: Viktor Palmkvist
+
+Participants: John Wikman, Lars Hummelgren, Tim Virgoulay, Oscar Eriksson, Martin Zivojinovic
+
+*PRs*
+- Martin: https://github.com/miking-lang/miking/pull/975
+  - Update to use `Name` instead of `String` for name resolution.
+  - Ensure constructors are not duplicated in later language fragment (`TyUnknown` in `MExprPrettyPrint`).
+  - Then we like.
+- John: https://github.com/miking-lang/miking-docker/pull/18
+  - Double-check it runs on arm mac, then we like.
+- Viktor: https://github.com/miking-lang/miking-docker/pull/18
+  - We like.
+- Tim: https://github.com/miking-lang/miking-dppl/pull/222
+  - We like.
+- Tim: https://github.com/miking-lang/miking-dppl/pull/223
+  - Fix generated default function to actually do a global move given latest changes.
+  - Ensure the non-cps version is up-to-date.
+  - Rename test file to `resampleBehavior.mc`.
+  - Change line 291 to say `mcmc`, not `mcmc-lw`.
+  - Then wait for corresponding fix in treeppl.
+  - Then we like.
+
 ## Meeting Notes 2026-02-12
 
 Note-taker: Viktor Palmkvist
