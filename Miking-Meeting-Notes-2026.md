@@ -11,7 +11,7 @@ Participants: John Wikman, Lars Hummelgren, Tim Virgoulay, Oscar Eriksson, Marti
   - Then we like.
 - John: https://github.com/miking-lang/miking-docker/pull/18
   - Double-check it runs on arm mac, then we like.
-- Viktor: https://github.com/miking-lang/miking-docker/pull/18
+- Viktor: https://github.com/miking-lang/miking/pull/976
   - We like.
 - Tim: https://github.com/miking-lang/miking-dppl/pull/222
   - We like.
