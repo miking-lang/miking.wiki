@@ -1,3 +1,13 @@
+## Meeting Notes 2026-02-26
+
+Note-taker: Oscar Eriksson
+
+Participants: John Wikman, Lars Hummelgren, Viktor Palmkvist, David Broman
+
+*Discussion*
+
+We discussed Viktor's proposal for a composable invariant validator via attribute grammars.
+
 ## Meeting Notes 2026-02-19
 
 Note-taker: Viktor Palmkvist
