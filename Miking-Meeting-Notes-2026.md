@@ -1,3 +1,21 @@
+## Meeting Notes 2026-03-12
+
+Note-taker: Lars Hummelgren
+
+Participants: Lars Hummelgren, Tim Virgoulay, Viktor Palmkvist, Oscar Eriksson, John Wikman, David Broman
+
+**Discussion**
+- Status of #975 (https://github.com/miking-lang/miking/pull/975)
+  - Not really ready with respect to previous comments
+  - Merge anyway because it's self-contained, and leave fixes to later PRs
+- Moving CorePPL command-line flags into the infer constructs
+  - Make CorePPL an actual core language
+  - Have library functions/higher-level languages that provide a nicer interface
+- Viktor:
+  - https://github.com/miking-lang/miking-dppl/pull/224
+  - https://github.com/miking-lang/miking/pull/981
+  - We like, merge
+
 ## Meeting Notes 2026-03-05
 
 Note-taker: David Broman
