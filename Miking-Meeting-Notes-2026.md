@@ -1,3 +1,15 @@
+## Meeting Notes 2026-03-26
+
+Note-taker: Oscar Eriksson
+
+Participants: Lars Hummelgren, Tim Virgoulay, Viktor Palmkvist, Oscar Eriksson, John Wikman
+
+**Discussion**
+
+Viktor showed his WIP on refactoring the test-spec generation to use semantic functions. The current problem is that the pattern analysis becomes too expensive when compiling the code.
+
+Viktor discussed his ideas that sems and cosems should be the same thing. It looks promising!
+
 ## Meeting Notes 2026-03-12
 
 Note-taker: Lars Hummelgren
