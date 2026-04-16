@@ -1,3 +1,26 @@
+## Meeting Notes 2026-04-16
+
+Note-taker: David Broman
+
+Participants: David Broman, Tim Virgoulay, Viktor Palmkvist, Oscar Eriksson, John Wikman
+
+*PRs*
+
+- https://github.com/miking-lang/miking/pull/982
+  We like
+- https://github.com/miking-lang/miking/pull/983
+  Add utests and documentation, then we like
+- https://github.com/miking-lang/miking/pull/984
+  We like
+- https://github.com/miking-lang/miking/pull/988
+  We like
+- https://github.com/miking-lang/miking-dppl/pull/226
+  We like
+- https://github.com/miking-lang/miking/pull/986
+  Run tests, and we like
+  
+
+
 ## Meeting Notes 2026-03-26
 
 Note-taker: Oscar Eriksson
