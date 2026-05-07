@@ -1,3 +1,29 @@
+## Meeting Notes 2026-05-07
+
+Note-taker: John Wikman
+
+Participants: David Broman, Tim Virgoulay, Viktor Palmkvist, Oscar Eriksson, John Wikman
+
+*PRs*
+
+- Viktor
+  - https://github.com/miking-lang/miking/pull/989
+    We like
+  - https://github.com/miking-lang/miking/pull/990
+    We like
+  - https://github.com/miking-lang/miking/pull/991
+    We like, but Viktor needs to fix this first
+  - https://github.com/miking-lang/miking-dppl/pull/227
+    We like
+  - https://github.com/miking-lang/miking-dppl/pull/228
+    We like, but Viktor will first check if we can use the reset state functionality
+  - https://github.com/miking-lang/miking-dppl/pull/229
+    We like
+- Oscar
+  - https://github.com/miking-lang/miking/pull/988
+    We like
+
+
 ## Meeting Notes 2026-04-16
 
 Note-taker: David Broman
