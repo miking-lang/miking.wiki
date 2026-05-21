@@ -1,3 +1,20 @@
+## Meeting Notes 2026-05-21
+
+Note-taker: John Wikman
+
+Participants: Viktor Palmkvist, John Wikman
+
+*PRs*
+
+- Viktor
+  - https://github.com/miking-lang/miking-lang.github.io/pull/39
+    Change "recent mac" to "Apple Silicon mac", then we like
+  - https://github.com/miking-lang/miking-dppl/pull/231
+    We like
+  - https://github.com/miking-lang/miking-dppl/pull/230
+    We like
+    - TODO: While this fixes an important bugs, but there might still be bugs in other places. Looks if for similar bugs in other places and try to construct a test case that reproduces the bug.
+
 ## Meeting Notes 2026-05-07
 
 Note-taker: John Wikman
