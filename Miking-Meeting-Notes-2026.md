@@ -1,3 +1,29 @@
+## Meeting Notes 2026-05-28
+
+Note-taker: John Wikman
+
+Participants: Viktor Palmkvist, John Wikman, David Broman, David Turesson, Tim Virgoulay
+
+*PRs*
+
+- Viktor
+  - https://github.com/miking-lang/miking/pull/992
+     - We like
+  - https://github.com/miking-lang/miking/pull/993
+     - Use sysWithTempdir, then we like
+  - https://github.com/miking-lang/miking/pull/994
+     - We like
+  - https://github.com/miking-lang/miking-dppl/pull/232
+     - We like, but check with Oscar first
+  - https://github.com/miking-lang/miking-dppl/pull/233
+     - We like
+  - https://github.com/miking-lang/miking-dppl/pull/234
+     - First check with treeppl, then we like
+  - https://github.com/miking-lang/miking-dppl/pull/235
+     - We like
+  - https://github.com/miking-lang/miking-dppl/pull/236
+     - We like
+
 ## Meeting Notes 2026-05-21
 
 Note-taker: John Wikman
