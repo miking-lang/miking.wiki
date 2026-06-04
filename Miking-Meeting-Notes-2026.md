@@ -1,3 +1,23 @@
+## Meeting Notes 2026-06-04
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, John Wikman, David Broman, David Turesson, Oscar Eriksson
+
+*PRs*
+- Viktor
+  - https://github.com/miking-lang/miking/pull/995
+    - We like
+  - https://github.com/miking-lang/miking/pull/996
+    - We like
+  - https://github.com/miking-lang/miking/pull/997
+    - We like
+  - https://github.com/miking-lang/miking/pull/998
+    - We like
+- Oscar
+  - https://github.com/miking-lang/miking-dppl/pull/237
+    - We like
+
 ## Meeting Notes 2026-05-28
 
 Note-taker: John Wikman
