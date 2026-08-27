@@ -1,3 +1,48 @@
+## Meeting Notes 2026-08-27
+
+Note-taker: Oscar Eriksson
+
+Participants: Viktor Palmkvist, John Wikman, David Broman, Tim Virgoulay, Anders Ågren Thuné, Oscar Eriksson
+
+*PRs*
+- Tim
+  - https://github.com/miking-lang/miking-dppl/pull/245
+    - We like, merge
+- Viktor
+  - https://github.com/miking-lang/miking/pull/1001
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1002
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1006
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/246
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1009
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/242
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1003
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1008
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1004
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/247
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/239
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/243
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/241
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/240
+    - We like, merge
+
+*draft PRs*
+  - https://github.com/miking-lang/miking/pull/1005
+    - Look at the sem name in pattern error messages
+    - We like the changes and think it is time to merge this and also remove the optional flag ASAP.
+
 ## Meeting Notes 2026-06-04
 
 Note-taker: Viktor Palmkvist
