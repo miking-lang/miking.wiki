@@ -1,3 +1,21 @@
+## Meeting Notes 2026-09-10
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, John Wikman, David Broman, Tim Virgoulay, Oscar Eriksson, Erik Danielsson, David Turesson, Zirong Chen
+
+*PRs*
+- Viktor
+  - https://github.com/miking-lang/miking-dppl/pull/248
+    - Change coreppl extension to `.dppl` (double-check with Gizem)
+    - Oscar will look at the AD part
+    - then we like
+- David T
+  - https://github.com/miking-lang/miking/pull/1007
+    - double check that bootstrapping works
+    - then we like
+
+
 ## Meeting Notes 2026-08-27
 
 Note-taker: Oscar Eriksson
