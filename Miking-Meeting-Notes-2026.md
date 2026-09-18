@@ -1,3 +1,14 @@
+## Meeting Notes 2026-09-17
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, John Wikman, David Broman, Tim Virgoulay, Oscar Eriksson, Erik Danielsson, David Turesson
+
+Discussion:
+David T demoed the new JS backend, also discussion on how we might use it for bootstrapping later, in particular how to avoid mega-diffs when the JS version of the compiler is committed.
+
+Also a bit of looking at a faster interpreter for Miking, originally by Oscar, also interesting.
+
 ## Meeting Notes 2026-09-10
 
 Note-taker: Viktor Palmkvist
