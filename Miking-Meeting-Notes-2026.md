@@ -1,3 +1,15 @@
+## Meeting Notes 2026-09-24
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, John Wikman, David Broman, Tim Virgoulay, Erik Danielsson, David Turesson
+
+PRs:
+
+- Updates for https://github.com/miking-lang/miking/pull/1007:
+    - For info fields we always want to supply _something_, but for syntactic sugar it'll not uphold the info-reparse invariant. We're leaning towards explicitly marking `Info` that does not explicitly connected to syntax, but there's some space here to figure out the right way to do it.
+    - We decided to disallow writing `= |` without the space.
+
 ## Meeting Notes 2026-09-17
 
 Note-taker: Viktor Palmkvist
