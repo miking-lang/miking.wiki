@@ -1,3 +1,14 @@
+## Meeting Notes 2026-10-01
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, Oscar Eriksson
+
+PRs:
+- Oscar: https://github.com/miking-lang/miking/pull/1013
+  - Check what the difference would be if using a cons-list for the stack trace
+  - Then we like
+
 ## Meeting Notes 2026-09-24
 
 Note-taker: Viktor Palmkvist
