@@ -2,7 +2,7 @@
 
 Note-taker: Viktor Palmkvist
 
-Participants: Viktor Palmkvist, Oscar Eriksson
+Participants: Viktor Palmkvist, Oscar Eriksson, David Turesson
 
 PRs:
 - Oscar: https://github.com/miking-lang/miking/pull/1013
