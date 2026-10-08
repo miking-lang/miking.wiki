@@ -13,7 +13,7 @@ PRs:
   - https://github.com/miking-lang/miking-dppl/pull/250
     - We like, merge
   - https://github.com/miking-lang/miking/pull/1015
-    - check the comment and possibly crash on ill-formed "matrices", then we like, merge
+    - Check the comment and possibly crash on ill-formed "matrices", then we like, merge
   - https://github.com/miking-lang/miking/pull/1019
     - We like, merge
   - https://github.com/miking-lang/miking/pull/1018
