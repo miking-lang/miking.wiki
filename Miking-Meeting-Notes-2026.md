@@ -1,3 +1,30 @@
+## Meeting Notes 2026-10-08
+
+Note-taker: Oscar Eriksson
+
+Participants: Viktor Palmkvist, Oscar Eriksson, David Turesson, Tim Virgoulay, Erik Danielsson
+
+PRs:
+- Erik: https://github.com/miking-lang/miking-dppl/pull/251
+  - Remove the intermediate step function, then we like, merge
+- Viktor:
+  - https://github.com/miking-lang/miking/pull/1014
+    - We like, merge
+  - https://github.com/miking-lang/miking-dppl/pull/250
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1015
+    - check the comment and possibly crash on ill-formed "matrices", then we like, merge
+  - https://github.com/miking-lang/miking/pull/1019
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1018
+    - We like, merge
+  - https://github.com/miking-lang/miking/pull/1016
+    - Change to TmVar"Special" and at the same time revisit recursive bodies with type instantiations, then we like
+  - https://github.com/miking-lang/miking/pull/1020 (draft)
+    - We are all positive about the changed type errors.
+  - https://github.com/miking-lang/miking/pull/1017
+    - We like, merge 
+
 ## Meeting Notes 2026-10-01
 
 Note-taker: Viktor Palmkvist
