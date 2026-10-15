@@ -1,3 +1,13 @@
+## Meeting Notes 2026-10-15
+
+Note-taker: Viktor Palmkvist
+
+Participants: Viktor Palmkvist, Oscar Eriksson, Tim Virgoulay, Erik Danielsson, David Broman
+
+PRs:
+- Viktor: https://github.com/miking-lang/miking/pull/1021
+  - We like
+
 ## Meeting Notes 2026-10-08
 
 Note-taker: Oscar Eriksson
