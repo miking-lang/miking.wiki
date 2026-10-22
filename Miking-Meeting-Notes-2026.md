@@ -1,3 +1,13 @@
+## Meeting Notes 2026-10-22
+
+Note-taker: John Wikman
+
+Participants: Tim Virgoulay, Erik Danielsson, John Wikman, Oscar Eriksson
+
+PRs:
+- Tim: https://github.com/miking-lang/miking-dppl/pull/252
+  - Want to do some cleanup and improve error messages, then we like.
+
 ## Meeting Notes 2026-10-15
 
 Note-taker: Viktor Palmkvist
