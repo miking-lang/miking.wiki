@@ -1,3 +1,21 @@
+## Meeting Notes 2026-11-05
+
+Note-taker: Oscar Eriksson
+
+Participants: Tim Virgoulay, Erik Danielsson, Viktor Palmkvist, Oscar Eriksson, David Turesson
+
+PRs:
+- Viktor: 
+    - https://github.com/miking-lang/miking/pull/1024
+      - We like, merge
+    - https://github.com/miking-lang/miking/pull/1025
+      - We like, merge
+- David:
+    - https://github.com/miking-lang/miking/pull/1026
+      - Try to make createList crash, then we like, merge. In a future PR, consider converting data to externals for non-base types.
+      
+We like the mi-stats repository. We will move this repo to the Tree PPL organization, and they will maintain it. The Miking organization will fork it and follow the upstream Tree PPL changes until it decides otherwise (we can of course fork it to the Tree PPL organization as well; the key thing is that the Tree PPL organization maintains it and the Miking organization follows).
+
 ## Meeting Notes 2026-10-22
 
 Note-taker: John Wikman
