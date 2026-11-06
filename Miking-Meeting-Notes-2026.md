@@ -16,6 +16,8 @@ PRs:
       
 We like the mi-stats repository. We will move this repo to the Tree PPL organization, and they will maintain it. The Miking organization will fork it and follow the upstream Tree PPL changes until it decides otherwise (we can of course fork it to the Tree PPL organization as well; the key thing is that the Tree PPL organization maintains it and the Miking organization follows).
 
+After some offline discussion we decided to put mi-stats under the Miking organization with the Tree PPL organization as maintainers.
+
 ## Meeting Notes 2026-10-22
 
 Note-taker: John Wikman
