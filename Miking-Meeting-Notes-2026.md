@@ -1,3 +1,21 @@
+## Meeting Notes 2026-11-19
+
+Note-taker: Viktor Palmkvist
+
+Participants: Tim Virgoulay, Erik Danielsson, Viktor Palmkvist, Oscar Eriksson
+
+PRs:
+- Gizem:
+  - https://github.com/miking-lang/miking/pull/1010
+    - We like
+- Viktor:
+  - https://github.com/miking-lang/miking-dppl/pull/253
+    - We like
+  - https://github.com/treeppl/treeppl/pull/179
+    - We like
+  - https://github.com/miking-lang/miking/pull/1027
+    - Rename to `TySharedUnknown`, then we like
+
 ## Meeting Notes 2026-11-05
 
 Note-taker: Oscar Eriksson
