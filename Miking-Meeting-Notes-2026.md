@@ -1,3 +1,25 @@
+## Meeting Notes 2026-12-03
+
+Note-taker: Oscar Eriksson
+
+Participants: Tim Virgoulay, Viktor Palmkvist, Oscar Eriksson, David Turesson
+
+PRs:
+- Viktor:
+  - https://github.com/miking-lang/miking/pull/1030
+    - We like, merge
+- David:
+  - https://github.com/miking-lang/miking/pull/1028
+    - We like, merge
+  - https://github.com/miking-lang/miking-lang.github.io/pull/40
+    - Change getting miking via a submodule to pulling the source directly. Test compiling and running the tests in the examples directory. Then we like, merge
+- Oscar:
+  - https://github.com/miking-lang/miking/pull/1031
+    - Reintroduce the checkmark offset. Then we like, merge.
+- Erik (via Tim):
+  - https://github.com/miking-lang/miking-dppl/pull/255
+    - Add relevant utests (test support and so on) in runtime-dists.mc, then we like, merge. 
+
 ## Meeting Notes 2026-11-19
 
 Note-taker: Viktor Palmkvist
