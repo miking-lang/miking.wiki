@@ -1,3 +1,26 @@
+## Meeting Notes 2026-12-10
+
+Note-taker: Viktor Palmkvist
+
+Participants: Tim Virgoulay, Viktor Palmkvist, Oscar Eriksson, David Turesson
+
+PRs:
+- David:
+  - https://github.com/miking-lang/miking/pull/1012
+    - Look into making the checking script just `sh`
+    - Try building on Mac
+    - Possible future feature (not in this PR): a flag that makes error messages in the compiled program not contain Info
+    - Then we like
+- Viktor, Tim, Erik:
+  - many mi-stats PRs
+    - Likely future work to look at performance
+    - Edge cases will be documented, at least on the treeppl webpage, maybe on the miking one as well
+    - We like, merge with just the distributions
+    
+Discussion:
+Probably remove `vec-ext.mc` and `mat-ext.mc` (after some benchmarking), replace with new implementations in mi-stats. Leave the cblas bindings for now.
+
+
 ## Meeting Notes 2026-12-03
 
 Note-taker: Oscar Eriksson
